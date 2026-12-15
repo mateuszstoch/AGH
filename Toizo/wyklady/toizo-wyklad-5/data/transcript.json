@@ -1,0 +1,3782 @@
+[
+  {
+    "start": 7.06,
+    "end": 24.06,
+    "text": "Więc kilka spraw organizacyjnych. O ile wiem, nie sprawdzałem tego jeszcze dokładnie, ale przynajmniej rozmowy, które odbyłem z władzami wskazują na to, że jak najbardziej możemy sobie zrobić półtora godziny na kolokwium."
+  },
+  {
+    "start": 24.06,
+    "end": 32.06,
+    "text": "Więc ten problem z zeszłego tygodnia mam nadzieję, że jest rozwiązany. Jeszcze będę musiał zweryfikować, rezerwując sale, wyznaczając termin."
+  },
+  {
+    "start": 32.06,
+    "end": 34.06,
+    "text": "więc o tyle dobrze."
+  },
+  {
+    "start": 34.06,
+    "end": 38.06,
+    "text": "Druga kwestia na niektórych zajęciach"
+  },
+  {
+    "start": 38.06,
+    "end": 41.06,
+    "text": "w przyszłości dzisiaj pojawiła się wątpliwość dotycząca działania"
+  },
+  {
+    "start": 41.06,
+    "end": 43.06,
+    "text": "strony random org,"
+  },
+  {
+    "start": 43.06,
+    "end": 46.06,
+    "text": "który czasem używamy do losowania"
+  },
+  {
+    "start": 46.06,
+    "end": 49.06,
+    "text": "osób idących do tablicy."
+  },
+  {
+    "start": 49.06,
+    "end": 53.06,
+    "text": "Więc przede wszystkim random org to nie jest pseudo losowe, to jest true random nas."
+  },
+  {
+    "start": 53.06,
+    "end": 58.06,
+    "text": "W sensie jest to oparte jednak na jakichś tam rzeczach"
+  },
+  {
+    "start": 58.06,
+    "end": 71.06,
+    "text": "jak widzimy atmospheric noise, czyli to nie jest tak po prostu zwykły wyłaniem funkcji random z cepa i to na 3 czegoś tam."
+  },
+  {
+    "start": 71.06,
+    "end": 78.06,
+    "text": "No i w szczególności jeśli mam, nie wiem, zakres 1 do 4 losuje sobie, no teraz wyszło 4, losuje pon..."
+  },
+  {
+    "start": 78.06,
+    "end": 86.06,
+    "text": "OK, oczywiście jak widać jak losuje sobie co jakiś czas wychodzą inne liczby, 2 i 3 też się pewnie kiedyś pojawi."
+  },
+  {
+    "start": 86.06,
+    "end": 98.58,
+    "text": "Jak widać powtarza się to. Jak zmienię zakres na np. do 5 pojawiają się inne liczby."
+  },
+  {
+    "start": 98.58,
+    "end": 109.91,
+    "text": "Jak zmienię teraz zakres do 3. Co prawda złośliwość rzeczy martwych powoduje, że pewnie wyjdzie 3, tak."
+  },
+  {
+    "start": 109.91,
+    "end": 115.91,
+    "text": "Ale jeśli powtórzę losowanie, wychodzi 2, jak widać."
+  },
+  {
+    "start": 115.91,
+    "end": 121.91,
+    "text": "Tak naprawdę ciągi powtarzające się to nie jest jakoś kompletnie nieprawdopodobna rzecz, to jest dość naturalne."
+  },
+  {
+    "start": 121.91,
+    "end": 129.91,
+    "text": "Jak widać działa, jak zmienię teraz na cztery, to jak widać nie wyszło cztery."
+  },
+  {
+    "start": 129.91,
+    "end": 133.91,
+    "text": "Tak więc to działa."
+  },
+  {
+    "start": 133.91,
+    "end": 142.91,
+    "text": "Powiem tak, rozważam ewentualne inne metody losowania, ale nie jestem jeszcze do tego przekonany."
+  },
+  {
+    "start": 142.91,
+    "end": 154.31,
+    "text": "Więc tak powiem, wątpliwości są brane pod uwagę, ale na razie tak jednak ten random org tak naprawdę działa i można go sobie też samemu protestować."
+  },
+  {
+    "start": 157.59,
+    "end": 172.13,
+    "text": "OK. Przechodząc do części merytorycznej wykładu, potrzebujemy Harolda i niech będzie to pan Eliasz Gran, Haroldie, czy jesteś z nami?"
+  },
+  {
+    "start": 172.13,
+    "end": 174.13,
+    "text": "Halo, słuchajmy?"
+  },
+  {
+    "start": 174.13,
+    "end": 176.13,
+    "text": "Tak jest."
+  },
+  {
+    "start": 176.13,
+    "end": 180.13,
+    "text": "Czy to mnie przeszkadza random org?"
+  },
+  {
+    "start": 180.13,
+    "end": 182.13,
+    "text": "Czy wierzę w to?"
+  },
+  {
+    "start": 182.13,
+    "end": 184.13,
+    "text": "Nie, nie. Wierzę w random org."
+  },
+  {
+    "start": 184.13,
+    "end": 185.13,
+    "text": "Ok."
+  },
+  {
+    "start": 185.13,
+    "end": 189.13,
+    "text": "Czy to było takie pytanie oczywiście gdzieś tam na marginesie?"
+  },
+  {
+    "start": 189.13,
+    "end": 191.13,
+    "text": "A czy byłeś na poprzednim wykładzie?"
+  },
+  {
+    "start": 191.13,
+    "end": 194.54,
+    "text": "Nie byłem, ale obejrzałem nagrania."
+  },
+  {
+    "start": 194.54,
+    "end": 196.54,
+    "text": "Ok."
+  },
+  {
+    "start": 198.54,
+    "end": 201.54,
+    "text": "To jak zapewne pamiętasz,"
+  },
+  {
+    "start": 201.54,
+    "end": 222.54,
+    "text": "Mieliśmy twierdzenie rejsa, czyli w tydzień rejsa mamy własność języków jakoś tam z RE i o ile ta własność nie była zbiorą pustym i nie była całym RE, no to język polegający na stwierdzeniu, czy język posiada własność ową jest nierozstrzygalna, czyli to rozumiem, że kojarzysz."
+  },
+  {
+    "start": 222.54,
+    "end": 223.54,
+    "text": "Tak."
+  },
+  {
+    "start": 223.54,
+    "end": 252.23,
+    "text": "No to przechodzimy do dzisiejszego wykładu, czyli wykład piąty z Toizo i dzisiejszy wykład zaczniemy od wypisania szeregu języków"
+  },
+  {
+    "start": 252.23,
+    "end": 259.23,
+    "text": "i będziemy się chcieli dowiedzieć, czy można do nich zastosować twierdzenie RAISA."
+  },
+  {
+    "start": 259.23,
+    "end": 273.54,
+    "text": "czyli przykłady związane z twierdzeniem RISO."
+  },
+  {
+    "start": 273.54,
+    "end": 279.54,
+    "text": "Czyli celem będzie zweryfikowanie, czy do danego twierdzenia można zastosować twierdzenie RISO."
+  },
+  {
+    "start": 279.54,
+    "end": 285.54,
+    "text": "Czyli chciałbym, żebyś tych języków będzie kilka, o każdym z nich udzielił odpowiedzi,"
+  },
+  {
+    "start": 285.54,
+    "end": 291.54,
+    "text": "czy da się, czy nie ewentualnie uzasadnił, żebyśmy upewnili się, że to wszystko dobrze rozumiemy."
+  },
+  {
+    "start": 291.54,
+    "end": 297.54,
+    "text": "Mamy język L0 i niech to będzie zbiór opisów maszyn M."
+  },
+  {
+    "start": 297.54,
+    "end": 307.27,
+    "text": "Takichże M akceptuje Epsion."
+  },
+  {
+    "start": 307.27,
+    "end": 325.41,
+    "text": "Dalej L1 ogół takich maszyn M, że LM jest nieskończony."
+  },
+  {
+    "start": 325.41,
+    "end": 357.54,
+    "text": "OK, l2 ogół maszyn m takich, że lm to sigma gwiazdka l3, niech to będzie ogół par m1, m2 taki, że lm1 zawiera się w lm2."
+  },
+  {
+    "start": 357.54,
+    "end": 396.46,
+    "text": "Dalej, L4 ogól maszyn M takich, że LM należy do R. L5 ogól maszyn M takich, że M rozstrzyga o swoim języku."
+  },
+  {
+    "start": 396.46,
+    "end": 412.5,
+    "text": "Okej, może takie 6 języków nam wystarczy i po kolei będziemy się nimi zajmować, no to tak, L0."
+  },
+  {
+    "start": 412.5,
+    "end": 418.5,
+    "text": "Czy można zastosować twierdzenie rajsa, czy niespecjalnie?"
+  },
+  {
+    "start": 418.5,
+    "end": 424.9,
+    "text": "No czy nie jestem do końca przekonany co do pierwszego?"
+  },
+  {
+    "start": 424.9,
+    "end": 435.34,
+    "text": "I się wydaje, że może tu jest nietrygalna własność, w sensie, że akceptuje Epsilon."
+  },
+  {
+    "start": 436.34,
+    "end": 449.34,
+    "text": "W tym wypadku jest język nierozstrzygalny. Możemy sobie wziąć własność L0 składającą się z takich języków L, że Epsilon należy do L."
+  },
+  {
+    "start": 452.26,
+    "end": 457.26,
+    "text": "Możemy tutaj nawet L zawarte, powiedzmy, sigma gwiazdka."
+  },
+  {
+    "start": 461.62,
+    "end": 464.32,
+    "text": "Okej, czy teraz to widzisz?"
+  },
+  {
+    "start": 464.32,
+    "end": 468.19,
+    "text": "Chyba to."
+  },
+  {
+    "start": 468.19,
+    "end": 472.28,
+    "text": "Okej, L1?"
+  },
+  {
+    "start": 472.28,
+    "end": 477.58,
+    "text": "Mi się wydaje, że też tutaj to jest nietywialna własność."
+  },
+  {
+    "start": 477.58,
+    "end": 480.18,
+    "text": "Czyli jest nierozstrzygalne?"
+  },
+  {
+    "start": 480.18,
+    "end": 488.48,
+    "text": "No tutaj w zielibyśmy L1 po prostu zbiór języków nieskończonych."
+  },
+  {
+    "start": 488.48,
+    "end": 504.53,
+    "text": "Jeszcze tam do tego L0 mam pytanie czy to L w język on należy do jakby zbioru wszystkiego czy jak?"
+  },
+  {
+    "start": 504.53,
+    "end": 508.53,
+    "text": "To znaczy nie rozumiem."
+  },
+  {
+    "start": 508.53,
+    "end": 513.53,
+    "text": "Ja rozumiem w symbolu, co jest tutaj napisane raczej to na górze."
+  },
+  {
+    "start": 513.53,
+    "end": 516.53,
+    "text": "No to zawiera się lub równy sigma gwiazdka."
+  },
+  {
+    "start": 516.53,
+    "end": 520.53,
+    "text": "Aha, dobrze. A dlaczego może być równy?"
+  },
+  {
+    "start": 520.53,
+    "end": 523.94,
+    "text": "A dlaczego nie?"
+  },
+  {
+    "start": 523.94,
+    "end": 533.71,
+    "text": "Nie, nie rozumiem."
+  },
+  {
+    "start": 533.71,
+    "end": 545.63,
+    "text": "Ok, jak zapisujemy zbiór, np. zapisujemy zbiór liczb naturalnych, takich że np. N jest barzysta."
+  },
+  {
+    "start": 545.63,
+    "end": 559.14,
+    "text": "No to tak samo, czyli tutaj pisze w ogóle jakie obiekty rozważam, a tutaj precyzuje warunek."
+  },
+  {
+    "start": 559.14,
+    "end": 577.15,
+    "text": "Więc tak samo tutaj napisałem, to jest w zasadzie jedno, tak samo tutaj, czyli rozważam języki, ale zawarte w sigma gwiazdka, takie, że słowo ustę należy do L."
+  },
+  {
+    "start": 577.15,
+    "end": 579.15,
+    "text": "Okej."
+  },
+  {
+    "start": 579.15,
+    "end": 591.99,
+    "text": "Na, czym jest to w zasadzie rodzaj notacji matematycznej, która jest dość standardowa i powiedziałbym, że na tym etapie spodziewałbym się jej znajomości."
+  },
+  {
+    "start": 591.99,
+    "end": 596.15,
+    "text": "Tak, tak, ja rozumiem, tylko nie zrozumiałam samego symbolu do końca."
+  },
+  {
+    "start": 600.06,
+    "end": 605.54,
+    "text": "Okej, L2. Możemy zastosować twierdzenie Risa czy nie?"
+  },
+  {
+    "start": 606.74,
+    "end": 610.86,
+    "text": "Możemy, bo nawet był przykąd nam w zeszłym wykładzie."
+  },
+  {
+    "start": 611.78,
+    "end": 615.26,
+    "text": "Tak, czyli nierozstrzygalny własność L2."
+  },
+  {
+    "start": 615.86,
+    "end": 618.26,
+    "text": "To jest po prostu jeden język Sigma Gwiazdka."
+  },
+  {
+    "start": 620.22,
+    "end": 623.02,
+    "text": "Okej, L3. Możemy zastosować twierdzenie Risa czy nie?"
+  },
+  {
+    "start": 623.02,
+    "end": 627.81,
+    "text": "I bo też, tak?"
+  },
+  {
+    "start": 627.81,
+    "end": 629.81,
+    "text": "Nie, tu odwiedź, akurat, czy nie?"
+  },
+  {
+    "start": 629.81,
+    "end": 634.81,
+    "text": "To akurat jest język nierozstrzygalny."
+  },
+  {
+    "start": 634.81,
+    "end": 642.77,
+    "text": "Gubię się gdzieś, gdzie jest?"
+  },
+  {
+    "start": 642.77,
+    "end": 651.33,
+    "text": "Ok, to znalazłem, tylko że niewiele mi to daje, bo i tak muszę to zmazać."
+  },
+  {
+    "start": 651.33,
+    "end": 662.67,
+    "text": "Zacząłem widzieć."
+  },
+  {
+    "start": 662.67,
+    "end": 678.97,
+    "text": "Jest to nierozstrzygalne, ale nie można zastosować twierdzenia Reissa."
+  },
+  {
+    "start": 678.97,
+    "end": 689.97,
+    "text": "A nie można zastosować dlatego, że w twierdzeniu RAISA mamy języki postaci, no po prostu musi być ta maszyna na początku, a tutaj mamy dwie maszyny."
+  },
+  {
+    "start": 689.97,
+    "end": 697.97,
+    "text": "Czyli po prostu, no nie pasuje, nie pasuje nam to w ogóle składniowo. Czy widzisz ta Haroldia?"
+  },
+  {
+    "start": 697.97,
+    "end": 700.97,
+    "text": "Okej."
+  },
+  {
+    "start": 700.97,
+    "end": 704.97,
+    "text": "Dobrze, co w przypadku języka L4?"
+  },
+  {
+    "start": 704.97,
+    "end": 714.97,
+    "text": "Tutaj to w sumie nie jest tylko w sumie problem stopu, w pewnym sensie to chyba da się rozstrzygnąć."
+  },
+  {
+    "start": 714.97,
+    "end": 716.97,
+    "text": "Blisko, ale nie do końca."
+  },
+  {
+    "start": 716.97,
+    "end": 719.97,
+    "text": "Natomiast można zostać twierdzeniem rajca jak najbardziej."
+  },
+  {
+    "start": 719.97,
+    "end": 722.97,
+    "text": "No bo to jest kod maszyny, więc można."
+  },
+  {
+    "start": 722.97,
+    "end": 726.97,
+    "text": "Znaczy, jeżeli zgadza się format języka."
+  },
+  {
+    "start": 726.97,
+    "end": 734.97,
+    "text": "I tutaj wystarczy jako ten, te własność L4 wziąć po prostu z biur języków rozstrzygalnych."
+  },
+  {
+    "start": 734.97,
+    "end": 741.97,
+    "text": "Prawda, to jest wprost w zasadzie zapisane jak w CDR."
+  },
+  {
+    "start": 741.97,
+    "end": 745.25,
+    "text": "Zgadzasz się?"
+  },
+  {
+    "start": 745.25,
+    "end": 746.25,
+    "text": "No tak."
+  },
+  {
+    "start": 746.25,
+    "end": 748.25,
+    "text": "A L5?"
+  },
+  {
+    "start": 748.25,
+    "end": 763.22,
+    "text": "No to to w sumie też nie jest w pewnym sensie, nie da się zredukować też do problemu stopu."
+  },
+  {
+    "start": 763.22,
+    "end": 767.22,
+    "text": "nie jest równoważne z tym poprzednim, tylko do pełnienia?"
+  },
+  {
+    "start": 767.22,
+    "end": 772.22,
+    "text": "Okej, to oczywiście język sam w sobie jest nierozstrzygalny,"
+  },
+  {
+    "start": 772.22,
+    "end": 779.22,
+    "text": "natomiast nie wynika to stwierdzenia rejsa, czyli nierozstrzygalne,"
+  },
+  {
+    "start": 779.22,
+    "end": 789.46,
+    "text": "ale nie można zastosować stwierdzenia rejsa."
+  },
+  {
+    "start": 789.46,
+    "end": 795.09,
+    "text": "I to może być na pierwszy rzut okań nie do końca oczywiste,"
+  },
+  {
+    "start": 795.09,
+    "end": 797.09,
+    "text": "czemu go nie można zastosować."
+  },
+  {
+    "start": 797.09,
+    "end": 803.49,
+    "text": "Natomiast zwróćmy uwagę, że jeśli wezmę sobie jakąś maszynę mprim, x"
+  },
+  {
+    "start": 803.49,
+    "end": 809.65,
+    "text": "i tam maszyna będzie po prostu odrzucać wszystkie słowa."
+  },
+  {
+    "start": 809.65,
+    "end": 824.24,
+    "text": "Teraz wezmę maszynę mbisx, której kod będzie 4i równy 1 do nieskończoność, pas."
+  },
+  {
+    "start": 824.24,
+    "end": 825.44,
+    "text": "Czyli nic nie rób."
+  },
+  {
+    "start": 825.44,
+    "end": 827.44,
+    "text": "Po prostu wejdź w pęte nieskończono."
+  },
+  {
+    "start": 827.44,
+    "end": 835.9,
+    "text": "To językiem maszyny Mprim, jest jaki język?"
+  },
+  {
+    "start": 835.9,
+    "end": 843.05,
+    "text": "Tutaj jest R chyba po prostu."
+  },
+  {
+    "start": 843.05,
+    "end": 845.05,
+    "text": "R to jest zbiór języków."
+  },
+  {
+    "start": 845.05,
+    "end": 850.05,
+    "text": "Ale jak i konkretnie to jest język?"
+  },
+  {
+    "start": 850.05,
+    "end": 857.69,
+    "text": "Jak odrzuca wszystko?"
+  },
+  {
+    "start": 857.69,
+    "end": 865.69,
+    "text": "No to sigma gwiazga tylko, że na odwrót."
+  },
+  {
+    "start": 865.69,
+    "end": 867.69,
+    "text": "Czyli zbiór pustych?"
+  },
+  {
+    "start": 867.69,
+    "end": 868.69,
+    "text": "Tak."
+  },
+  {
+    "start": 868.69,
+    "end": 870.69,
+    "text": "Ok."
+  },
+  {
+    "start": 870.69,
+    "end": 877.48,
+    "text": "No a w przypadku maszyny Mbis, to jaki to jest język?"
+  },
+  {
+    "start": 877.48,
+    "end": 883.77,
+    "text": "No to to już..."
+  },
+  {
+    "start": 883.77,
+    "end": 885.77,
+    "text": "No to nie rozstrzyga o nich, w sumie."
+  },
+  {
+    "start": 885.77,
+    "end": 888.77,
+    "text": "No ale jaki język akceptuje?"
+  },
+  {
+    "start": 888.77,
+    "end": 896.12,
+    "text": "No każda maszyna akceptuje jakiś język."
+  },
+  {
+    "start": 896.12,
+    "end": 898.12,
+    "text": "To jaki to jest język dla masz na język?"
+  },
+  {
+    "start": 898.12,
+    "end": 901.12,
+    "text": "No to w sumie, to chyba można powiedzieć, że z tym puste też?"
+  },
+  {
+    "start": 901.12,
+    "end": 903.12,
+    "text": "Dokładnie, tak."
+  },
+  {
+    "start": 903.12,
+    "end": 907.12,
+    "text": "Więc mamy, i tu mamy zbiór pusty, tylko że"
+  },
+  {
+    "start": 907.12,
+    "end": 910.12,
+    "text": "Mprim rozstrzyga o swoim języku,"
+  },
+  {
+    "start": 910.12,
+    "end": 920.58,
+    "text": "a Mbis nie rozstrzyga o swoim języku."
+  },
+  {
+    "start": 920.58,
+    "end": 930.66,
+    "text": "Prawda?"
+  },
+  {
+    "start": 930.66,
+    "end": 933.66,
+    "text": "Ale jak spojrzymy na twierdzenie Raissa,"
+  },
+  {
+    "start": 933.66,
+    "end": 939.2,
+    "text": "twierdzenie Raissa dotyczy"
+  },
+  {
+    "start": 939.2,
+    "end": 951.2,
+    "text": "języków postaci,"
+  },
+  {
+    "start": 951.2,
+    "end": 961.2,
+    "text": "powiedzmy jakichś tam b własność l takich ża jest to opis maszyny m takiej ża język tej maszyny"
+  },
+  {
+    "start": 961.2,
+    "end": 965.2,
+    "text": "należy do maty własność l, prawda?"
+  },
+  {
+    "start": 965.2,
+    "end": 1001.01,
+    "text": "No i teraz zwróćmy uwagę, że to, co tutaj musi zachodzić, to gdyby L5 dało się opisać jakąś własnością L-pisana,"
+  },
+  {
+    "start": 1001.01,
+    "end": 1032.89,
+    "text": "To albo opis M-Prem i opis M-Bis należałby do tego języka BL, albo oba by nie należały."
+  },
+  {
+    "start": 1032.89,
+    "end": 1040.73,
+    "text": "Prawda? No bo skoro ich języki, wszystko ten warunek opisujący zależy tylko od LM."
+  },
+  {
+    "start": 1040.73,
+    "end": 1047.45,
+    "text": "LM jest w obu przypadkach takie samo, czyli albo oba należą, albo oba nie należą."
+  },
+  {
+    "start": 1047.45,
+    "end": 1058.45,
+    "text": "Tymczasem Mprem rozstrzyga o swoim języku, więc należy, a Mbis nie rozstrzyga o swoim języku, więc nie należy."
+  },
+  {
+    "start": 1058.45,
+    "end": 1062.45,
+    "text": "Dlatego nie da się sformułować takiej własności, no nie da się zastosować twierdzenia rejsa."
+  },
+  {
+    "start": 1062.45,
+    "end": 1070.45,
+    "text": "To jest taki, no bardziej zawiły, bardziej wyredny przypadek, w którym właśnie twierdzenia rejsa nie da się zastosować,"
+  },
+  {
+    "start": 1070.45,
+    "end": 1076.45,
+    "text": "bo nie da się sformułować takiej własności, dlatego że możemy mieć maszyny, które akceptują ten sam język,"
+  },
+  {
+    "start": 1076.45,
+    "end": 1078.45,
+    "text": "ale jedna należy do języka o drugenie."
+  },
+  {
+    "start": 1078.45,
+    "end": 1081.8,
+    "text": "Czy to do ciebie trafia Haraldzie?"
+  },
+  {
+    "start": 1081.8,
+    "end": 1083.8,
+    "text": "Jest zrozumiałe."
+  },
+  {
+    "start": 1083.8,
+    "end": 1085.8,
+    "text": "Dobrze."
+  },
+  {
+    "start": 1085.8,
+    "end": 1087.8,
+    "text": "To wybierz jakąś niewielką liczba."
+  },
+  {
+    "start": 1087.8,
+    "end": 1091.11,
+    "text": "No to dwa."
+  },
+  {
+    "start": 1091.11,
+    "end": 1093.11,
+    "text": "Dobrze."
+  },
+  {
+    "start": 1093.11,
+    "end": 1095.11,
+    "text": "To będzie rzut w górę o dwa."
+  },
+  {
+    "start": 1095.11,
+    "end": 1097.11,
+    "text": "Raz, dwa Bartłomiej Sromek."
+  },
+  {
+    "start": 1097.11,
+    "end": 1099.11,
+    "text": "Czy jesteś z nami nowy Haraldzie?"
+  },
+  {
+    "start": 1099.11,
+    "end": 1105.14,
+    "text": "Widzę, że jest włączony mikrofon, ale nie słyszę nic."
+  },
+  {
+    "start": 1105.14,
+    "end": 1107.14,
+    "text": "Halo?"
+  },
+  {
+    "start": 1107.14,
+    "end": 1113.17,
+    "text": "Halo?"
+  },
+  {
+    "start": 1113.17,
+    "end": 1115.17,
+    "text": "Dobrze, wciąż nie słuchajcie, więc chyba jakieś problemy techniczne."
+  },
+  {
+    "start": 1115.17,
+    "end": 1118.17,
+    "text": "więc chyba jakieś problemy techniczne. Jeszcze jeden krok w górę."
+  },
+  {
+    "start": 1118.17,
+    "end": 1120.17,
+    "text": "Pani Alicja Janik."
+  },
+  {
+    "start": 1120.17,
+    "end": 1122.17,
+    "text": "Hermiano, czy jesteś z nami?"
+  },
+  {
+    "start": 1122.17,
+    "end": 1123.17,
+    "text": "Jestem."
+  },
+  {
+    "start": 1123.17,
+    "end": 1127.17,
+    "text": "Czy dla Ciebie to było też zrozumiałe to, co mówiliśmy tutaj pole?"
+  },
+  {
+    "start": 1128.17,
+    "end": 1130.17,
+    "text": "Tak, raczej tak."
+  },
+  {
+    "start": 1130.17,
+    "end": 1132.17,
+    "text": "Ok, no to przechodzimy dalej."
+  },
+  {
+    "start": 1132.17,
+    "end": 1134.17,
+    "text": "Przepraszam."
+  },
+  {
+    "start": 1134.17,
+    "end": 1135.17,
+    "text": "Tak?"
+  },
+  {
+    "start": 1135.17,
+    "end": 1138.17,
+    "text": "Masz takie pytanie do tego języka czwartego?"
+  },
+  {
+    "start": 1138.17,
+    "end": 1139.17,
+    "text": "4?"
+  },
+  {
+    "start": 1139.17,
+    "end": 1141.17,
+    "text": "4, tak."
+  },
+  {
+    "start": 1141.17,
+    "end": 1144.91,
+    "text": "Bo tutaj użyliśmy twierdzenia Reis'a, jakby używając własności,"
+  },
+  {
+    "start": 1144.99,
+    "end": 1149.69,
+    "text": "która jest zbiorem języku rozstrzygalnych."
+  },
+  {
+    "start": 1150.31,
+    "end": 1153.01,
+    "text": "A pamiętam, że w definicji twierdzenia Reis'a mieliśmy,"
+  },
+  {
+    "start": 1153.05,
+    "end": 1156.83,
+    "text": "że te własności są pod zbiorem tych języków."
+  },
+  {
+    "start": 1156.87,
+    "end": 1158.51,
+    "text": "A, dobra, racja, przepraszam."
+  },
+  {
+    "start": 1158.55,
+    "end": 1159.55,
+    "text": "A nie, R, tak."
+  },
+  {
+    "start": 1160.55,
+    "end": 1163.43,
+    "text": "Ale no, R jest też pod zbiorem R."
+  },
+  {
+    "start": 1163.47,
+    "end": 1164.39,
+    "text": "Tak, tak, tak, tak."
+  },
+  {
+    "start": 1164.43,
+    "end": 1166.75,
+    "text": "No, zresztą przyznam, że tutaj też byłem troszkę nieformalny,"
+  },
+  {
+    "start": 1166.79,
+    "end": 1170.43,
+    "text": "bo to i na przykład L0 zapisałem języki, ale takie, że Epsilon należy do L."
+  },
+  {
+    "start": 1170.43,
+    "end": 1178.93,
+    "text": "więc gdyby chcielibyśmy być superproprawnym, to powinienem to w zasadzie zrobić jeszcze przeciętę z r."
+  },
+  {
+    "start": 1178.93,
+    "end": 1189.98,
+    "text": "I tak samo zresztą tutaj też nie przestrzegają tego, bo tak powiem było to w miarę jasne, mam nadzieję."
+  },
+  {
+    "start": 1189.98,
+    "end": 1200.26,
+    "text": "OK, przechodzimy dalej i chcemy sobie zdefiniować pojęcie trudności języków."
+  },
+  {
+    "start": 1200.26,
+    "end": 1205.16,
+    "text": "Ostatnio definiowaliśmy redukcję, teraz wykorzystamy je do zdefiniowania"
+  },
+  {
+    "start": 1205.16,
+    "end": 1209.46,
+    "text": "dwóch dość ważnych pojęć, a w zasadzie nawet rodziny pojęć."
+  },
+  {
+    "start": 1209.46,
+    "end": 1227.61,
+    "text": "Więc przede wszystkim powiemy, czy mówimy, mówimy, że język B jest RE trudne,"
+  },
+  {
+    "start": 1227.61,
+    "end": 1241.52,
+    "text": "Jeśli dla każdego, dla każdego, a należącego do RE,"
+  },
+  {
+    "start": 1241.52,
+    "end": 1253.06,
+    "text": "zachodzi to, że a redukuje się do B."
+  },
+  {
+    "start": 1253.06,
+    "end": 1261.06,
+    "text": "Innymi słowy, język jest RE trudny, jeśli każdy język z klasy RE się do niego redukuje."
+  },
+  {
+    "start": 1261.06,
+    "end": 1266.06,
+    "text": "Czyli innymi słowy cokolwiek, co nam się wymarzy w klasie RE,"
+  },
+  {
+    "start": 1266.06,
+    "end": 1269.96,
+    "text": "Można zredukować do tego jednego, jedynego języka B."
+  },
+  {
+    "start": 1269.96,
+    "end": 1272.96,
+    "text": "Czy definicja jest do przyjęcia Hermiano?"
+  },
+  {
+    "start": 1272.96,
+    "end": 1278.13,
+    "text": "Tak, tak, raczej tak."
+  },
+  {
+    "start": 1278.13,
+    "end": 1284.13,
+    "text": "Ok, to nie musi być oczywiste, że taki język istnieje, ale gdyby istniał, to wiadomo, jakie musi mieć własności."
+  },
+  {
+    "start": 1286.13,
+    "end": 1290.63,
+    "text": "I druga definicja, która jest bardzo bliska, to jest z kolei R.S. upewność."
+  },
+  {
+    "start": 1292.13,
+    "end": 1299.13,
+    "text": "I mówimy, że język B, język B"
+  },
+  {
+    "start": 1299.23,
+    "end": 1321.45,
+    "text": "jest R e zupełne, jeśli jest R e trudne oraz należy do R e."
+  },
+  {
+    "start": 1321.45,
+    "end": 1328.3,
+    "text": "Czyli jeśli jest tak trudne, że wszystko z R e można do niego sprowadzić,"
+  },
+  {
+    "start": 1328.3,
+    "end": 1332.3,
+    "text": "a jednocześnie sam należy do R e, to jest wtedy R e zupełne."
+  },
+  {
+    "start": 1332.3,
+    "end": 1337.3,
+    "text": "I pokażemy sobie od razu przykład RS u pewności."
+  },
+  {
+    "start": 1337.3,
+    "end": 1344.67,
+    "text": "Możemy zapisać twierdzenia."
+  },
+  {
+    "start": 1344.67,
+    "end": 1360.94,
+    "text": "Język H, nasz problem stopu, postaci opis maszyn M oraz słów X takich, że M akceptuje."
+  },
+  {
+    "start": 1360.94,
+    "end": 1373.21,
+    "text": "X jest RE, zupełne, ok, dowód."
+  },
+  {
+    "start": 1373.21,
+    "end": 1382.05,
+    "text": "Pierwsza rzutką powinna już pokazać, to ha, to, czy zauważyć, ha należy do RE."
+  },
+  {
+    "start": 1382.05,
+    "end": 1392.05,
+    "text": "I teraz pytanie, czy jest to dla ciebie wystarczająco oczywiste, że nie musimy tego jakkolwiek bardziej uzasadniać, czy coś jednak, czy coś usłyszeć?"
+  },
+  {
+    "start": 1392.05,
+    "end": 1399.75,
+    "text": "To, że h należ do re, to jest raczej oczywiste."
+  },
+  {
+    "start": 1399.75,
+    "end": 1401.75,
+    "text": "Dokładnie tak, świetnie."
+  },
+  {
+    "start": 1401.75,
+    "end": 1408.05,
+    "text": "Czyli pierwszy warunek z upośredniości mamy język h należ do re."
+  },
+  {
+    "start": 1408.05,
+    "end": 1423.41,
+    "text": "To drugi warunek, chcemy pokazać, że każdy język a należący do re, redukuje się do h."
+  },
+  {
+    "start": 1423.41,
+    "end": 1429.95,
+    "text": "to chcemy pokazać."
+  },
+  {
+    "start": 1429.95,
+    "end": 1433.95,
+    "text": "No to bierzemy sobie jakiś język A należący do RE."
+  },
+  {
+    "start": 1434.95,
+    "end": 1438.95,
+    "text": "To jest skoro on należy do RE to istnieje jakaś maszyna, która go akceptuje."
+  },
+  {
+    "start": 1438.95,
+    "end": 1449.46,
+    "text": "Czyli MA maszyna akceptująca."
+  },
+  {
+    "start": 1449.46,
+    "end": 1451.46,
+    "text": "No wiadomo musi istnieć."
+  },
+  {
+    "start": 1451.46,
+    "end": 1462.46,
+    "text": "I teraz pokazujemy, pokazujemy funkcję F realizującą"
+  },
+  {
+    "start": 1462.46,
+    "end": 1470.26,
+    "text": "to, że a redukuje się do h i ta funkcja będzie bardzo łatwa w tym wypadku,"
+  },
+  {
+    "start": 1470.26,
+    "end": 1474.76,
+    "text": "ponieważ możemy powiedzieć, że funkcja f mając na wyjście słowo x,"
+  },
+  {
+    "start": 1474.76,
+    "end": 1479.76,
+    "text": "czyli innym się zadajemy sobie pytanie, czy x należy do a i mamy to zamienić na pytanie,"
+  },
+  {
+    "start": 1479.76,
+    "end": 1485.76,
+    "text": "czy coś tam należy do h i to coś tam w tym wypadku wystarczy,"
+  },
+  {
+    "start": 1485.76,
+    "end": 1490.76,
+    "text": "że zrobimy, że to jest ma z x."
+  },
+  {
+    "start": 1490.76,
+    "end": 1500.5,
+    "text": "No i mam nadzieję, że jest tutaj dość oczywiste, że jest to poprawna redukcja."
+  },
+  {
+    "start": 1500.5,
+    "end": 1506.51,
+    "text": "Poprawność redukcji wynika z definicji H."
+  },
+  {
+    "start": 1506.51,
+    "end": 1512.33,
+    "text": "Wynika z definicji H."
+  },
+  {
+    "start": 1512.33,
+    "end": 1521.02,
+    "text": "No bo jeśli X należy do A, no to MAX akceptuje."
+  },
+  {
+    "start": 1521.02,
+    "end": 1524.02,
+    "text": "Jeśli X nie należy do A, to MAX nie akceptuje."
+  },
+  {
+    "start": 1524.02,
+    "end": 1529.02,
+    "text": "No bo taka, no to jest chyba rzeczywiście jakie mam nadzieję w miarę narzucające się."
+  },
+  {
+    "start": 1529.02,
+    "end": 1535.48,
+    "text": "Czy przekonujecie to Hermiano?"
+  },
+  {
+    "start": 1535.48,
+    "end": 1537.48,
+    "text": "O, przepływam."
+  },
+  {
+    "start": 1537.48,
+    "end": 1544.48,
+    "text": "Świetnie. Czyli w ten sposób pokazaliśmy sobie nasz pierwszy język RS zupełny."
+  },
+  {
+    "start": 1544.48,
+    "end": 1550.48,
+    "text": "A jak mamy już pierwszy język RS zupełny, to się bardzo dobrze składa,"
+  },
+  {
+    "start": 1550.48,
+    "end": 1560.48,
+    "text": "bo możemy na tej podstawie dużo łatwiej dowodzić zupełności czy RS zupełności innych języków."
+  },
+  {
+    "start": 1560.48,
+    "end": 1582.86,
+    "text": "Czyli mamy taki wniosek, sposób na dowodzenie RE zupełności."
+  },
+  {
+    "start": 1582.86,
+    "end": 1597.23,
+    "text": "I teraz tak, powiedzmy, że mamy jakiś język, niekto będzie X, język RE zupełny."
+  },
+  {
+    "start": 1597.23,
+    "end": 1605.51,
+    "text": "W chwilowo jest to jeden taki język, jaki mamy, to jest H, ale oczywiście za jakiś czas może będziemy mieć więcej."
+  },
+  {
+    "start": 1605.51,
+    "end": 1608.51,
+    "text": "I Y to jest jakiś język,"
+  },
+  {
+    "start": 1608.51,
+    "end": 1624.78,
+    "text": "jakiś język, którego RE zupełność chcemy pokazać."
+  },
+  {
+    "start": 1624.78,
+    "end": 1627.06,
+    "text": "Co robimy?"
+  },
+  {
+    "start": 1627.06,
+    "end": 1636.34,
+    "text": "Po pierwsze pokazujemy,"
+  },
+  {
+    "start": 1636.34,
+    "end": 1644.3,
+    "text": "I to na ogół jest dość łatwe, że y należy do re."
+  },
+  {
+    "start": 1644.3,
+    "end": 1647.3,
+    "text": "Jakoś tam musimy sobie z tym poradzić."
+  },
+  {
+    "start": 1647.3,
+    "end": 1650.3,
+    "text": "To na ogół jest dość łatwe, ale nie zawsze."
+  },
+  {
+    "start": 1650.3,
+    "end": 1664.65,
+    "text": "A druga rzecz pokazujemy, że x redukuje się do y."
+  },
+  {
+    "start": 1664.65,
+    "end": 1672.09,
+    "text": "I teraz, jeśli zrobimy te dwie rzeczy, to mamy Y należy do RE, tak jak jest w warunku RS upowności."
+  },
+  {
+    "start": 1672.09,
+    "end": 1681.19,
+    "text": "Język RS upołnie redukuje się do Y, ale to w szczególności oznacza, że jak weźmiemy jakichkolwiek inny język np. Z,"
+  },
+  {
+    "start": 1681.19,
+    "end": 1701.19,
+    "text": "A, czyli jeśli będziemy mieli jakieś tam np. z należące do re, to wiemy, że z redukuje się do x, no bo x jest już rezupełne, więc każdy się tak redukuje."
+  },
+  {
+    "start": 1701.19,
+    "end": 1705.69,
+    "text": "A teraz zastosujemy tutaj przechodniość, więc z redukuje się to y,"
+  },
+  {
+    "start": 1705.69,
+    "end": 1710.69,
+    "text": "czyli każdy język z re redukuje się do y."
+  },
+  {
+    "start": 1712.19,
+    "end": 1722.48,
+    "text": "I w ten sposób mamy udowodnioną rezu pewność tutaj i zastanawiam się,"
+  },
+  {
+    "start": 1722.48,
+    "end": 1743.01,
+    "text": "może nie chcę tego mazać, ale chcę, żeby to zostało jako uzasadnienie czemu to jest poprawna, uzasadnienie poprawności."
+  },
+  {
+    "start": 1747.06,
+    "end": 1749.06,
+    "text": "Czy to do ciebie fermionotrafia?"
+  },
+  {
+    "start": 1749.06,
+    "end": 1766.52,
+    "text": "Mam problem, bo skoro x tradukuje się do y to nie bardzo wiem dlaczego nam to mówi, że y jest rs-upełne."
+  },
+  {
+    "start": 1766.52,
+    "end": 1768.52,
+    "text": "To spróbujmy to jeszcze przez to przejść."
+  },
+  {
+    "start": 1768.52,
+    "end": 1775.52,
+    "text": "Czyli tak, x to jest język, o którym wiemy już, że to jest język rs-upełny, czyli w szczególności możemy użyć naszego h."
+  },
+  {
+    "start": 1775.52,
+    "end": 1779.52,
+    "text": "I grek to jest to, czego rezupełność chcemy udowodnić."
+  },
+  {
+    "start": 1779.52,
+    "end": 1786.52,
+    "text": "Żeby udowodnić rezupełność, to musimy pokazać, że język należy do re, prawda?"
+  },
+  {
+    "start": 1786.52,
+    "end": 1788.52,
+    "text": "I jest re trudny."
+  },
+  {
+    "start": 1788.52,
+    "end": 1791.52,
+    "text": "Czyli krok pierwszy pokazujemy, że ig należy do re."
+  },
+  {
+    "start": 1791.52,
+    "end": 1796.52,
+    "text": "No to jest wprost z definicji, prawda? To nie budzi wątpliwości, prawda?"
+  },
+  {
+    "start": 1796.52,
+    "end": 1797.52,
+    "text": "Tak, tak."
+  },
+  {
+    "start": 1797.52,
+    "end": 1800.52,
+    "text": "I teraz chcemy pokazać, że jest re trudny."
+  },
+  {
+    "start": 1800.52,
+    "end": 1807.28,
+    "text": "Czyli, że każdy A należący do RE redukuje się do tego naszego języka, prawda?"
+  },
+  {
+    "start": 1807.28,
+    "end": 1812.96,
+    "text": "Ok, dobra. Czyli w takim razie, skoro X już jest RE zupełny, to każdy..."
+  },
+  {
+    "start": 1812.96,
+    "end": 1813.92,
+    "text": "Dokładnie, do każdego..."
+  },
+  {
+    "start": 1813.92,
+    "end": 1818.16,
+    "text": "A, gdy rady się do niego redukuje i skoro on się redukuje do Y, to Y też jest rady zupełne."
+  },
+  {
+    "start": 1818.16,
+    "end": 1819.24,
+    "text": "Dokładnie tak."
+  },
+  {
+    "start": 1819.24,
+    "end": 1827.72,
+    "text": "A intuicyjnie można też o tym pomyśleć w ten sposób, że X już jest taki najtrudniejszy język w razie RE,"
+  },
+  {
+    "start": 1827.72,
+    "end": 1837.72,
+    "text": "Więc jak chcemy pokazać, że Y też jest taki najtrudniejszy, to Y jest niełatwiejszy niż X."
+  },
+  {
+    "start": 1838.72,
+    "end": 1839.72,
+    "text": "Tak można też na to spojrzeć."
+  },
+  {
+    "start": 1840.72,
+    "end": 1842.72,
+    "text": "Czyli rozumiem, że wątpliwości się rozwiały."
+  },
+  {
+    "start": 1843.72,
+    "end": 1845.72,
+    "text": "Świetnie."
+  },
+  {
+    "start": 1846.72,
+    "end": 1851.72,
+    "text": "I teraz pojęcia trudności i zupełności można w zasadzie stosować dla dowolnych klasy."
+  },
+  {
+    "start": 1851.72,
+    "end": 1870.12,
+    "text": "klasy, czyli taka, no taka obserwacja, a trochę definicja. Obserwacja, pojęcia, trudności i"
+  },
+  {
+    "start": 1871.32,
+    "end": 1893.71,
+    "text": "zupełności można stosować dla dowolnych klas, klas nie tylko RE, nie tylko RE. Czyli w szczególności"
+  },
+  {
+    "start": 1893.71,
+    "end": 1906.33,
+    "text": "Możemy sobie wyobrazić na przykład klasę, tutaj mamy, niech to będzie nasze re, ale mamy też kore."
+  },
+  {
+    "start": 1906.33,
+    "end": 1927.77,
+    "text": "Teraz gdzieś w tym re te nasze zupełne oznaczamy jako re.com, tak samo możemy mieć zupełne jako kore.com, czyli to są języki kore zupełna."
+  },
+  {
+    "start": 1927.77,
+    "end": 1938.4,
+    "text": "Tutaj mamy też klasę R i nawiasy mówiąc, czy jest dla ciebie jasne czym są języki kore z upałna?"
+  },
+  {
+    "start": 1938.4,
+    "end": 1941.4,
+    "text": "To będą takie, które..."
+  },
+  {
+    "start": 1941.4,
+    "end": 1945.4,
+    "text": "Czyli należą do kore oraz każdy język z kore się do niego redubuje."
+  },
+  {
+    "start": 1945.4,
+    "end": 1948.4,
+    "text": "Tak, tak, tak, czyli tak jak z R tylko."
+  },
+  {
+    "start": 1948.4,
+    "end": 1954.4,
+    "text": "I tak samo możemy zdefiniować klasę R kom, czyli R z upałna."
+  },
+  {
+    "start": 1954.4,
+    "end": 1973.95,
+    "text": "To jest zbiór takich języków L, że L należy do R i każdy język z L jest R."
+  },
+  {
+    "start": 1973.95,
+    "end": 1993.28,
+    "text": "Muszę to zmazać i napisać. Redukuje się do L."
+  },
+  {
+    "start": 1993.28,
+    "end": 2010.2,
+    "text": "I teraz na wiosny moment pytanie, czy masz jakiś pomysł, jak można dokładnie opisać klasę R.com czy Rzupełna, jakie tam języki się w tej klasie występują?"
+  },
+  {
+    "start": 2010.2,
+    "end": 2046.99,
+    "text": "No to tutaj odpowiedź jest taka, ona jest łatwa, ale zwodnicza, ponieważ to jest prawie że całe r, bo intuicyjnie wydawałoby się, że możemy wziąć cały, cały zbiór r, dlatego, że języki w r są tak łatwe, że redukcja może tak naprawdę wykonać całe obliczanie."
+  },
+  {
+    "start": 2046.99,
+    "end": 2053.99,
+    "text": "Czyli gdybyśmy chcieli zredukować język jakiś tam z klasy R do jakiegoś innego języka z klasy R,"
+  },
+  {
+    "start": 2053.99,
+    "end": 2058.99,
+    "text": "to ta redukcja może sobie tak naprawdę problem, który dostaje na wejściu rozwiązać"
+  },
+  {
+    "start": 2058.99,
+    "end": 2063.99,
+    "text": "i odpowiednio zwrócić ustaloną instancję tego języka, do którego redukujemy,"
+  },
+  {
+    "start": 2063.99,
+    "end": 2069.99,
+    "text": "która dla tej odpowiedzi brzmi tak albo, a jak się określa, a jak odpowiedź ma być nie,"
+  },
+  {
+    "start": 2069.99,
+    "end": 2072.99,
+    "text": "no to instancję, której odpowiedź brzmi nie."
+  },
+  {
+    "start": 2072.99,
+    "end": 2075.99,
+    "text": "Czy widzisz, co mam na myśli?"
+  },
+  {
+    "start": 2075.99,
+    "end": 2077.99,
+    "text": "Ale tak."
+  },
+  {
+    "start": 2077.99,
+    "end": 2081.99,
+    "text": "I teraz problem polega na tym, że to nie zadziała tylko w dwóch przypadkach."
+  },
+  {
+    "start": 2081.99,
+    "end": 2085.99,
+    "text": "Nie zadziała dla języka pustego i dla sigma gwiazdka."
+  },
+  {
+    "start": 2085.99,
+    "end": 2093.99,
+    "text": "No bo wtedy nie mamy tego, no bo potrzebujemy tych dwóch instancji, które odpowiednio jedno jest na tak, drugie jest na nie."
+  },
+  {
+    "start": 2093.99,
+    "end": 2099.99,
+    "text": "A tymczasem zbiór pusty ma tylko instancje na nie, a sigma gwiazdka ma tylko instancje na tak."
+  },
+  {
+    "start": 2099.99,
+    "end": 2104.49,
+    "text": "Czyli innymi swoje języki, r zupełne, są niespecjalnie przydatne,"
+  },
+  {
+    "start": 2104.49,
+    "end": 2106.99,
+    "text": "bo to jest całe r poza tymi dwoma zbiorami."
+  },
+  {
+    "start": 2107.99,
+    "end": 2109.49,
+    "text": "Okej, to przyjmujesz?"
+  },
+  {
+    "start": 2109.49,
+    "end": 2110.49,
+    "text": "Tak."
+  },
+  {
+    "start": 2110.49,
+    "end": 2111.49,
+    "text": "Świetnie."
+  },
+  {
+    "start": 2111.49,
+    "end": 2115.49,
+    "text": "Dobrze, wybieramy następną osobę, wybierz jakąś trochę większą liczbę."
+  },
+  {
+    "start": 2115.49,
+    "end": 2117.49,
+    "text": "Siedem?"
+  },
+  {
+    "start": 2117.49,
+    "end": 2119.49,
+    "text": "Dobrze, siedem, rzut w dół."
+  },
+  {
+    "start": 2119.49,
+    "end": 2125.49,
+    "text": "Raz, dwa, trzy, cztery, pięć, sześć, siedem."
+  },
+  {
+    "start": 2125.49,
+    "end": 2128.99,
+    "text": "I to jest Krzysztof Lach, nowych Haroldzie, czy jesteś z nami?"
+  },
+  {
+    "start": 2128.99,
+    "end": 2134.7,
+    "text": "Krzysztof Lach."
+  },
+  {
+    "start": 2134.7,
+    "end": 2136.7,
+    "text": "Jestem, przesyłaśmy?"
+  },
+  {
+    "start": 2136.7,
+    "end": 2138.7,
+    "text": "Troszkę słaba, ale słychać."
+  },
+  {
+    "start": 2138.7,
+    "end": 2141.7,
+    "text": "Czy dla ciebie to było też teraz zrozumiałe?"
+  },
+  {
+    "start": 2141.7,
+    "end": 2145.7,
+    "text": "Myślę, że mniej więcej tak."
+  },
+  {
+    "start": 2145.7,
+    "end": 2150.7,
+    "text": "Ok. To w takim razie naszym następnym,"
+  },
+  {
+    "start": 2150.7,
+    "end": 2152.7,
+    "text": "tym czym coś się zajmiemy przez,"
+  },
+  {
+    "start": 2152.7,
+    "end": 2157.7,
+    "text": "no zobaczymy czy resztę wykładu to może nie, ale przez dużą część wykładu,"
+  },
+  {
+    "start": 2157.7,
+    "end": 2161.7,
+    "text": "to chciałbym pokazać przykład języka zupełnego akurat dla CORA,"
+  },
+  {
+    "start": 2161.7,
+    "end": 2170.1,
+    "text": "który przynajmniej na pierwszy rzut oka nie będzie związany,"
+  },
+  {
+    "start": 2170.1,
+    "end": 2173.8,
+    "text": "znaczy oczywiście w jakim stopniu musi być związany z maszynami Turinga,"
+  },
+  {
+    "start": 2173.8,
+    "end": 2182.2,
+    "text": "ale przynajmniej może tak na samym początku ten związek będzie mniej oczywisty."
+  },
+  {
+    "start": 2182.2,
+    "end": 2187.3,
+    "text": "Czy brałeś już kiedyś w remoncie mieszkania?"
+  },
+  {
+    "start": 2187.3,
+    "end": 2191.65,
+    "text": "Tak, luźno."
+  },
+  {
+    "start": 2191.65,
+    "end": 2193.65,
+    "text": "Ok, wystarczy."
+  },
+  {
+    "start": 2193.65,
+    "end": 2196.65,
+    "text": "Więc będziemy mieli problem układania płytek na podłodze."
+  },
+  {
+    "start": 2196.65,
+    "end": 2208.83,
+    "text": "Problem układania płytek."
+  },
+  {
+    "start": 2208.83,
+    "end": 2211.83,
+    "text": "Nie wiem, jest to..."
+  },
+  {
+    "start": 2211.83,
+    "end": 2215.83,
+    "text": "Niech to będzie układanie płytek w kuchni."
+  },
+  {
+    "start": 2215.83,
+    "end": 2218.83,
+    "text": "I tak się składa, że akurat mamy kuchnię nieskończoną."
+  },
+  {
+    "start": 2218.83,
+    "end": 2224.83,
+    "text": "Przy obecnych cenach metarażu jest to trudne, ale wyobraźmy sobie, że tak jest."
+  },
+  {
+    "start": 2224.83,
+    "end": 2237.91,
+    "text": "Mamy dane kafelki. Zawsze tutaj robię jakiś błąd językowy, ale nigdy nie pamiętam jaki, więc niestety pewnie go zrobię ponownie."
+  },
+  {
+    "start": 2237.91,
+    "end": 2246.91,
+    "text": "Mamy dane kafelki o rozmiarze 1 na 1. I te kafelki to są właśnie takie kwadraciki,"
+  },
+  {
+    "start": 2246.91,
+    "end": 2256.67,
+    "text": "tylko podzielone na cztery części i każda część ma jakiś wzorek. Czyli np. tutaj mamy wzorek taki, tutaj np."
+  },
+  {
+    "start": 2256.67,
+    "end": 2262.51,
+    "text": "taki, tutaj np. w kółeczka. Jaki wzorek tutaj zrobimy?"
+  },
+  {
+    "start": 2262.51,
+    "end": 2280.55,
+    "text": "Ok, więc może być kratka, potem mamy jakiś kolejny kawalek, tutaj na przykład może być tak, że"
+  },
+  {
+    "start": 2280.55,
+    "end": 2290.98,
+    "text": "na przykład niektóre się powtarzają, bo czemu nie, nie ma żadnego obowiązku i tak dalej."
+  },
+  {
+    "start": 2290.98,
+    "end": 2297.08,
+    "text": "Tech kafelków mamy ilość tam, ale skończoną liczbę rodzajów i np."
+  },
+  {
+    "start": 2297.18,
+    "end": 2302.68,
+    "text": "ostatni, niech będzie jakiś taki."
+  },
+  {
+    "start": 2310.81,
+    "end": 2313.81,
+    "text": "Ok, czyli mamy takie wzorki, czy kolory, czy obojęta."
+  },
+  {
+    "start": 2314.81,
+    "end": 2317.91,
+    "text": "Dodatkowo jedna spłyta jest wyrówniona."
+  },
+  {
+    "start": 2318.71,
+    "end": 2319.61,
+    "text": "Tak, słucham."
+  },
+  {
+    "start": 2320.01,
+    "end": 2323.71,
+    "text": "Mam takie pytanie, czy dobrze rozumiem na intuicję ten slajd,"
+  },
+  {
+    "start": 2323.81,
+    "end": 2326.71,
+    "text": "czy dwa slajdy temu, sposób na dowodzenie RS-u pełności?"
+  },
+  {
+    "start": 2326.81,
+    "end": 2329.61,
+    "text": "To jest pytanie nie stricte, o jakby matematyczny sens,"
+  },
+  {
+    "start": 2329.61,
+    "end": 2339.61,
+    "text": "jest tylko takie intuicyjne rozumienie, że w tym dowodzie potrzebujemy, żeby był jakiś ten problem x, o którym wiemy, że jest rezu pełny."
+  },
+  {
+    "start": 2339.61,
+    "end": 2349.61,
+    "text": "Czy można to rozumieć w taki sposób, że w takim razie rezu pełność i te problemy to jest taki worek i możemy do tego woreka dokładać kolejne problemy tylko na podstawie tego,"
+  },
+  {
+    "start": 2349.61,
+    "end": 2354.61,
+    "text": "że są powiedzmy w jakiejś relacji podobieństwa do elementów, które już tam są?"
+  },
+  {
+    "start": 2354.61,
+    "end": 2363.61,
+    "text": "W jakimś sensie tak, no bo wiadomo, że z definicji wszystkie problemy R zupałna, one się do siebie nawzajem redukują."
+  },
+  {
+    "start": 2364.61,
+    "end": 2368.61,
+    "text": "Więc można powiedzieć, że tak one są w tym sensie do siebie bardzo podobne."
+  },
+  {
+    "start": 2369.61,
+    "end": 2370.61,
+    "text": "Ok, bardzo dziękuję."
+  },
+  {
+    "start": 2371.61,
+    "end": 2382.66,
+    "text": "Ok, czyli mamy dane kafelki, oczywiście skończenie wiele i pytanie brzmi."
+  },
+  {
+    "start": 2382.66,
+    "end": 2400.65,
+    "text": "Pytanie, czy urywając takich kafelek, takich kafelek, czy kafelków, nie wiem,"
+  },
+  {
+    "start": 2400.65,
+    "end": 2415.6,
+    "text": "można pokryć całą przestrzeń z kwadrat, czyli całkowitych,"
+  },
+  {
+    "start": 2415.6,
+    "end": 2419.6,
+    "text": "według następujących zasad."
+  },
+  {
+    "start": 2419.6,
+    "end": 2427.92,
+    "text": "według zasad, i zasady są takie, każdą kafelkę można użyć dowolnie wiele razy,"
+  },
+  {
+    "start": 2427.92,
+    "end": 2451.82,
+    "text": "można użyć dowolnie wiele razy, kafelki, które się stykają muszą się stykać brzegami o tych samych kolorach,"
+  },
+  {
+    "start": 2451.82,
+    "end": 2494.08,
+    "text": "kawelki muszą się stykać brzegami o tych samych kolorach, kawelków nie wolno obracać, nie wolno obracać i wyróżniona kawelka jest na pozycji 0,0."
+  },
+  {
+    "start": 2494.08,
+    "end": 2501.81,
+    "text": "Próżniona kafelka,"
+  },
+  {
+    "start": 2503.81,
+    "end": 2514.06,
+    "text": "Felek jest na pozycji 00."
+  },
+  {
+    "start": 2516.06,
+    "end": 2519.06,
+    "text": "Czy zadanie jest dla ciebie jasne, Harodzie?"
+  },
+  {
+    "start": 2519.06,
+    "end": 2521.06,
+    "text": "Czy wiadomo, o co chodzi w tym układaniu kafelek?"
+  },
+  {
+    "start": 2523.79,
+    "end": 2524.79,
+    "text": "Myślę, że tak."
+  },
+  {
+    "start": 2525.79,
+    "end": 2528.79,
+    "text": "Czyli możemy sobie zdefiniować język kafelek?"
+  },
+  {
+    "start": 2528.79,
+    "end": 2531.79,
+    "text": "w związku z pytaniem jednym, jeżeli mogę."
+  },
+  {
+    "start": 2531.79,
+    "end": 2532.79,
+    "text": "Tak."
+  },
+  {
+    "start": 2532.79,
+    "end": 2536.79,
+    "text": "Mianowicie stykają się brzegami o tych samych kolorach."
+  },
+  {
+    "start": 2536.79,
+    "end": 2538.79,
+    "text": "Mamy na myśli wzory tutaj?"
+  },
+  {
+    "start": 2538.79,
+    "end": 2540.79,
+    "text": "Tak, te wzorki kolory."
+  },
+  {
+    "start": 2545.39,
+    "end": 2547.39,
+    "text": "Może dopiszmy to."
+  },
+  {
+    "start": 2547.39,
+    "end": 2552.46,
+    "text": "Wzorkach."
+  },
+  {
+    "start": 2552.46,
+    "end": 2561.02,
+    "text": "Teraz definiujemy język"
+  },
+  {
+    "start": 2561.02,
+    "end": 2563.02,
+    "text": "i nazwijmy go sobie kafelki."
+  },
+  {
+    "start": 2563.02,
+    "end": 2571.14,
+    "text": "I tutaj mamy opis kafelek K1"
+  },
+  {
+    "start": 2571.14,
+    "end": 2573.14,
+    "text": "do"
+  },
+  {
+    "start": 2573.14,
+    "end": 2583.14,
+    "text": "do KN i teraz każde KI to jest opis kafelki i za danymi kafelkami da się wypełnić całą przestrzeń."
+  },
+  {
+    "start": 2585.87,
+    "end": 2595.22,
+    "text": "Czyli każde KI to opis kafelki."
+  },
+  {
+    "start": 2597.22,
+    "end": 2603.22,
+    "text": "Czyli tak naprawdę cztery liczby, które mówią jaki wzorek czy kolor mamy na każdym z brzegów."
+  },
+  {
+    "start": 2603.22,
+    "end": 2622.82,
+    "text": "I tymi kawelkami można pokryć z kwadrat zgodnie z zasadami."
+  },
+  {
+    "start": 2622.82,
+    "end": 2626.82,
+    "text": "Zgodnie z zasadami."
+  },
+  {
+    "start": 2626.82,
+    "end": 2628.82,
+    "text": "Słucham?"
+  },
+  {
+    "start": 2628.82,
+    "end": 2632.82,
+    "text": "To też chodzi do obsory?"
+  },
+  {
+    "start": 2632.82,
+    "end": 2637.82,
+    "text": "Nie, każdą kawelkę. Czyli mamy tutaj ileś tam typów kawelek."
+  },
+  {
+    "start": 2637.82,
+    "end": 2641.82,
+    "text": "I chodzi o to, że każdej z nich możemy używać dowolnie wiele razy."
+  },
+  {
+    "start": 2641.82,
+    "end": 2651.72,
+    "text": "Ok."
+  },
+  {
+    "start": 2651.72,
+    "end": 2662.32,
+    "text": "Mamy określony język i teraz pokażemy sobie, że język kafelki jest kore trudne."
+  },
+  {
+    "start": 2662.32,
+    "end": 2675.32,
+    "text": "Jeszcze pytanie, czy jak gdyby jest powiedziane, że to są wszystkie możliwe kombinacje tych wzorków na kafelkach, czy to może być dowolna ilość tych..."
+  },
+  {
+    "start": 2675.32,
+    "end": 2680.0,
+    "text": "To znaczy, mamy zadane kafelki i one niektóre kombinacje mają, a niektórych nie."
+  },
+  {
+    "start": 2680.72,
+    "end": 2681.32,
+    "text": "Okej, dobra."
+  },
+  {
+    "start": 2681.32,
+    "end": 2684.52,
+    "text": "Więc możemy używać, możemy używać tylko tego, co mamy na wejście."
+  },
+  {
+    "start": 2685.8,
+    "end": 2686.56,
+    "text": "Dobra, dobra."
+  },
+  {
+    "start": 2689.36,
+    "end": 2705.74,
+    "text": "Czyli twierdzenie kafelki jest KRE trudne, dowód."
+  },
+  {
+    "start": 2708.54,
+    "end": 2712.74,
+    "text": "Czy chcesz być z Harolidzie dalej Harolidzie, ale nie, będzie jeszcze przez moment, a potem zadamy dopiero to pytanie."
+  },
+  {
+    "start": 2712.74,
+    "end": 2750.12,
+    "text": "Ok, chcemy pokazać core trudność i teraz tak, żeby pokazać core trudność, czyli w tym celu, w tym celu pokażemy, pokażemy, że dopełnienie, czy dopełnienie, może inaczej, albo inaczej, zrobimy to sobie troszeczkę inaczej."
+  },
+  {
+    "start": 2751.12,
+    "end": 2781.45,
+    "text": "Zdefiniujemy sobie język k i niech to będzie prawie że problem stopu, ale nie do końca, to będzie mx takie, że m nie kończy działania na wejściu x, m nie kończy działania na wejściu x."
+  },
+  {
+    "start": 2781.45,
+    "end": 2796.45,
+    "text": "I teraz mam nadzieję, że jest dla ciebie halodzie w miarę jasna, że k należy do k re, ale wynika to także z tego faktu, że po prostu dopełnienie k należy do re."
+  },
+  {
+    "start": 2796.45,
+    "end": 2806.45,
+    "text": "prawda, bo dopełnienie k to jest mx takie, że m kończy działanie na wejściu x. Czyli to jest prawie, że problem stop. Czy jest to dla ciebie jasne?"
+  },
+  {
+    "start": 2806.45,
+    "end": 2808.45,
+    "text": "Tak, jest."
+  },
+  {
+    "start": 2808.45,
+    "end": 2830.63,
+    "text": "Druga rzecz, którą tutaj zauważamy, k jest ko rezu pełne. I znowu, bo dopełnienie k jest rezu pełne."
+  },
+  {
+    "start": 2830.63,
+    "end": 2840.11,
+    "text": "I to jest może trochę mniej oczywista rzecz, dlatego tutaj zrobimy mały komentarz."
+  },
+  {
+    "start": 2840.11,
+    "end": 2856.46,
+    "text": "Mianowicie zwróćmy uwagę, że jeśli A redukuje się do B, to z tego wynika, że dopełnienie A redukuje się do dopełnienia B."
+  },
+  {
+    "start": 2856.46,
+    "end": 2871.46,
+    "text": "Bo jak przyłomimy nasz rysunek, mieliśmy tutaj a, b i redukcja szła z a do b i spoza a poza b, jakaś redukcja f."
+  },
+  {
+    "start": 2871.46,
+    "end": 2883.07,
+    "text": "No i teraz jeśli zrobimy to, jeśli wyobrazimy sobie teraz, jak by to miało wyglądać tutaj,"
+  },
+  {
+    "start": 2883.07,
+    "end": 2894.09,
+    "text": "to znowu mamy teraz A do pełnienia w tym miejscu i B do pełnienia w tym miejscu,"
+  },
+  {
+    "start": 2894.09,
+    "end": 2901.09,
+    "text": "ale znowu redukcja z języka do języka, ale i ze środka do środka."
+  },
+  {
+    "start": 2901.09,
+    "end": 2906.09,
+    "text": "Czyli jak widać ta sama redukcja tak naprawdę zachowuje nam te własności,"
+  },
+  {
+    "start": 2906.09,
+    "end": 2936.15,
+    "text": "które są potrzebne. Czyli ta sama redukcja, która pokazuje, a redukuje się do b, daje też, daje też dopełnienie a, redukuje się do dopełnienia b. Czy widzisz to, Haroldzia?"
+  },
+  {
+    "start": 2936.15,
+    "end": 2944.15,
+    "text": "A dlaczego to nie jest, czemu to nie działa w obie strony? Czy tylko tego nie pokazujemy teraz?"
+  },
+  {
+    "start": 2944.15,
+    "end": 2947.15,
+    "text": "Znaczy w obie strony w sensie, że..."
+  },
+  {
+    "start": 2947.15,
+    "end": 2949.15,
+    "text": "Wtedy i tylko wtedy."
+  },
+  {
+    "start": 2949.15,
+    "end": 2951.15,
+    "text": "Tak, oczywiście, że działa w obie strony."
+  },
+  {
+    "start": 2951.15,
+    "end": 2955.15,
+    "text": "Bo jeśli weźmiemy teraz do pełnienia A to to jest A."
+  },
+  {
+    "start": 2955.15,
+    "end": 2957.15,
+    "text": "No właśnie, dobra."
+  },
+  {
+    "start": 2957.15,
+    "end": 2959.15,
+    "text": "Tak, tak, tak."
+  },
+  {
+    "start": 2959.15,
+    "end": 2963.15,
+    "text": "Ok, i teraz zwróćmy uwagę,"
+  },
+  {
+    "start": 2963.15,
+    "end": 2978.86,
+    "text": "że to z kolei oznacza, że jak wyobrazimy sobie te klasy re i tutaj mamy re zupełna,"
+  },
+  {
+    "start": 2978.86,
+    "end": 2990.61,
+    "text": "no to jak mamy tutaj jakiś język, no to do niego się redukują wszystkie z klasy re, prawda?"
+  },
+  {
+    "start": 2990.61,
+    "end": 2995.11,
+    "text": "I niech to będzie jakiś język a."
+  },
+  {
+    "start": 2995.11,
+    "end": 3001.11,
+    "text": "Troszkę to jest nieczytelne, ale mam nadzieję, że wystarczająco dobra."
+  },
+  {
+    "start": 3001.11,
+    "end": 3007.52,
+    "text": "Dobra. Jeśli tutaj z kolei będziemy mieli kore.com i tutaj kore."
+  },
+  {
+    "start": 3008.82,
+    "end": 3013.52,
+    "text": "No to jak weźmiemy sobie to a, to ono teraz będzie tutaj a do pełnienia."
+  },
+  {
+    "start": 3014.72,
+    "end": 3017.72,
+    "text": "I do pełnienia tych wszystkich języków będą też tutaj,"
+  },
+  {
+    "start": 3017.72,
+    "end": 3019.92,
+    "text": "one się też będą redukować do niego, tak samo."
+  },
+  {
+    "start": 3020.42,
+    "end": 3024.62,
+    "text": "Czyli jeśli tutaj było jakieś powiedzmy b, które się redukuje do a,"
+  },
+  {
+    "start": 3024.92,
+    "end": 3028.12,
+    "text": "to tutaj będzie jakieś do pełnienie b, które redukuje się do do pełnienia a."
+  },
+  {
+    "start": 3028.12,
+    "end": 3034.12,
+    "text": "Prawda? Czyli jeśli język był rs-upełny, to jego dopełnienie jest ko rs-upełne."
+  },
+  {
+    "start": 3034.12,
+    "end": 3038.12,
+    "text": "Czy to jest też dla ciebie jasne, Harodzie?"
+  },
+  {
+    "start": 3038.12,
+    "end": 3040.12,
+    "text": "Tak, jasne."
+  },
+  {
+    "start": 3040.12,
+    "end": 3044.12,
+    "text": "Ok, jasne. No a teraz język mx, czyli m nie kończy działania."
+  },
+  {
+    "start": 3044.12,
+    "end": 3047.12,
+    "text": "Czyli katastrof z kolei język, który kończy działania."
+  },
+  {
+    "start": 3047.12,
+    "end": 3051.12,
+    "text": "To to już jest praktycznie to samo, co akceptuje."
+  },
+  {
+    "start": 3051.12,
+    "end": 3057.12,
+    "text": "Czyli praktycznie nasz problem w stopu, no formalnie też by trzeba pokazać redukcję z jednego do drugiego, ale byłoby to bardzo łatwe."
+  },
+  {
+    "start": 3057.12,
+    "end": 3067.12,
+    "text": "Ale mam nadzieję, że to jest wystarczająco, żebyś uwierzył, że przyjął, że dopełnienie k jest rezu pełne, a co za tym idzie, k jest rezu pełne."
+  },
+  {
+    "start": 3067.12,
+    "end": 3070.12,
+    "text": "Czy możemy to przyjąć?"
+  },
+  {
+    "start": 3070.12,
+    "end": 3072.12,
+    "text": "Myślę, że możemy."
+  },
+  {
+    "start": 3072.12,
+    "end": 3081.53,
+    "text": "Okej, no to w takim razie redukujemy język k do języka kafelki."
+  },
+  {
+    "start": 3081.53,
+    "end": 3101.06,
+    "text": "I znowu, ok, mam mysz, muszę sobie przenieść trochę, żeby mieć czysty ekran, redukujemy k do kafelki."
+  },
+  {
+    "start": 3101.06,
+    "end": 3126.14,
+    "text": "I teraz przenoszę się z wykonywaniem tej redukcji na drugą stronę ekranu, czyli definiuje f, czyli funkcję redukcji."
+  },
+  {
+    "start": 3126.14,
+    "end": 3133.74,
+    "text": "redupcji, to ja dostaję jakąś maszynę M słowo X i stworzy tam jakiś zbiórka"
+  },
+  {
+    "start": 3133.74,
+    "end": 3147.88,
+    "text": "felek, gdzie? I teraz tak. Moja maszyna M na wejście, no to znowu po, rozprędziłem się,"
+  },
+  {
+    "start": 3147.88,
+    "end": 3158.1,
+    "text": "nie taki nawias chcę, czyli jest to sigma gamma w funkcję przejścia"
+  },
+  {
+    "start": 3158.1,
+    "end": 3171.1,
+    "text": "stan startowy akceptujący, odrzucający blank, czyli to jest maszyna, z którą pracuje, to sigma jest tak naprawdę ustalona, bo muszę mieć jakieś ustalone alfabet, na którym pracuję."
+  },
+  {
+    "start": 3171.1,
+    "end": 3179.1,
+    "text": "Narystuję strzałkę, że ten dowód się tutaj dopiero przeciąga."
+  },
+  {
+    "start": 3179.1,
+    "end": 3193.61,
+    "text": "Czyli mam taką maszynę i tworzę następujące kawelki."
+  },
+  {
+    "start": 3193.61,
+    "end": 3196.61,
+    "text": "I tworzę kawelki."
+  },
+  {
+    "start": 3196.61,
+    "end": 3202.5,
+    "text": "I teraz będziemy robić dwie rzeczy naraz."
+  },
+  {
+    "start": 3202.5,
+    "end": 3211.5,
+    "text": "Z jednej strony będę pokazywał przykład, jak od razu układamy te kawelki w przestrzeni,"
+  },
+  {
+    "start": 3211.5,
+    "end": 3218.22,
+    "text": "a z drugiej strony będę opisywał, jakie te kawelki są."
+  },
+  {
+    "start": 3218.22,
+    "end": 3221.22,
+    "text": "Ok, i teraz tak."
+  },
+  {
+    "start": 3221.22,
+    "end": 3231.26,
+    "text": "Pierwsza kawelka, którą tworzę, to będzie kawelka postaci..."
+  },
+  {
+    "start": 3231.26,
+    "end": 3260.26,
+    "text": "A oczywiście mam też to słowo x, zapisz mnie jako x1 to xm i tak, będę miał kafelkę i to jest moja kafelka startowa, która będzie miała tutaj x1, tutaj x1, tutaj symbol n, tutaj p1, a tutaj koło tego x1 jeszcze dołożę sobie,"
+  },
+  {
+    "start": 3261.26,
+    "end": 3267.73,
+    "text": "QS pod nim, to jest moja kafelka startowa."
+  },
+  {
+    "start": 3267.73,
+    "end": 3275.99,
+    "text": "No więc mam obowiązek od razu ułożyć te kafelkę na pozycji 0,0."
+  },
+  {
+    "start": 3275.99,
+    "end": 3283.99,
+    "text": "Czyli mam P1, tutaj N, X1, tutaj X1 QS."
+  },
+  {
+    "start": 3283.99,
+    "end": 3290.99,
+    "text": "Troszkę niewyraźnie, ale wystarczająco mam nadzieję."
+  },
+  {
+    "start": 3290.99,
+    "end": 3313.27,
+    "text": "Teraz kolejne kawelki, które dokładam, to będą kawelki postaci takiej, tej X i, X i, tutaj P i minus 1, Pi i należy od 2 do m."
+  },
+  {
+    "start": 3313.27,
+    "end": 3335.27,
+    "text": "Takie kawelki sobie dokładam. Następnie tworzę jeszcze kawelkę Pm, tutaj po prostu P, a tutaj blank, blank, oprócz tego kawelka po prostu P, P, blank, blank."
+  },
+  {
+    "start": 3335.27,
+    "end": 3379.91,
+    "text": "I teraz jak ułożę te kafelki sobie tutaj w jedyny sposób jaki da się je ułożyć no to będę miał tutaj odpowiednio x1, nie x1 tylko p1, niech będzie powiedzmy, p1, p2, tej x2, x2, x3, x3, p3, p4 i tak dalej, aż gdzieś tutaj będzie w końcu kafelka."
+  },
+  {
+    "start": 3379.91,
+    "end": 3399.38,
+    "text": "PM, P, XM, XM, a po niej mogą być już tylko kafelki, które mają tutaj P, P, blank, blank."
+  },
+  {
+    "start": 3399.38,
+    "end": 3415.02,
+    "text": "Oczywiście tutaj zrobiłem blank, ja powinno być XM i w sumie powinieneś było mnie okrzyczeć haroldzie."
+  },
+  {
+    "start": 3415.02,
+    "end": 3419.02,
+    "text": "Chociaż, a nie, nie, dobrze zrobiłem, tutaj są już blanki."
+  },
+  {
+    "start": 3419.02,
+    "end": 3430.02,
+    "text": "Tak, bo zwróćmy uwagę, że jak tutaj mamy P1, to na tej, to tutaj już było X1, czyli PM było na płytkę wcześniej."
+  },
+  {
+    "start": 3430.02,
+    "end": 3446.57,
+    "text": "Ok, czyli tak naprawdę zapędziłem się rysując przykład. Czyli XM tam było wcześniej, a tutaj już będą blanki."
+  },
+  {
+    "start": 3446.57,
+    "end": 3457.57,
+    "text": "tutaj jest P1, P1, później z P2 i P3 tam nie powinno być zamiast P3, P2, P2, P3, tak oczywiście powinno być tak."
+  },
+  {
+    "start": 3457.57,
+    "end": 3474.2,
+    "text": "Dlaczego my w pierwszym kafelce mamy na razie bo tak, a za chwilę się to stanie jasne."
+  },
+  {
+    "start": 3474.2,
+    "end": 3488.2,
+    "text": "Bo teraz dokładamy sobie jeszcze kolejną kafelkę i to będzie kafelka, która ma tutaj n, tutaj mamy n i blank, blank."
+  },
+  {
+    "start": 3488.2,
+    "end": 3492.2,
+    "text": "I to jest dokładnie kafelka, którą dokładamy z tej strony."
+  },
+  {
+    "start": 3492.2,
+    "end": 3505.79,
+    "text": "I oczywiście zamiast n moglibyśmy mieć p0 i wszędzie powtarzać p0, ale jest n jak negatywna, czyli wchodzimy na negatywną część układu współrzędnych."
+  },
+  {
+    "start": 3505.79,
+    "end": 3508.79,
+    "text": "No i możemy to tak układać sobie w nieskończoność."
+  },
+  {
+    "start": 3508.79,
+    "end": 3512.79,
+    "text": "Ok, czyli w ten sposób możemy ułożyć sobie pierwszy wiersz."
+  },
+  {
+    "start": 3512.79,
+    "end": 3515.79,
+    "text": "Czy widzisz to Harodzie?"
+  },
+  {
+    "start": 3515.79,
+    "end": 3517.79,
+    "text": "No tak, tak."
+  },
+  {
+    "start": 3517.79,
+    "end": 3525.44,
+    "text": "Czyli w ten sposób powstał nam pierwszy wiersz."
+  },
+  {
+    "start": 3525.44,
+    "end": 3534.31,
+    "text": "A co ważne, to co nam się..."
+  },
+  {
+    "start": 3534.31,
+    "end": 3540.31,
+    "text": "Tutaj akurat będę zakładam sobie dla uproszczenia, że mam taśmy nieskończono w obie strony."
+  },
+  {
+    "start": 3540.31,
+    "end": 3548.83,
+    "text": "I w szczególności to, co mi się napisało, co mi się ułożyło na tej części kafelek,"
+  },
+  {
+    "start": 3548.83,
+    "end": 3556.83,
+    "text": "to wygląda jak zawartość taśmę, łącznie z pozycją głowicy, bo tutaj mamy to QS,"
+  },
+  {
+    "start": 3556.83,
+    "end": 3564.83,
+    "text": "które mówi mi, że głowica patrzy na symbol X1, no i jesteśmy w stanie QS."
+  },
+  {
+    "start": 3564.83,
+    "end": 3570.83,
+    "text": "czyli mam taki map coś, co wygląda tak naprawdę jak konfiguracja maszyny Turinga z taśmą nieskończoną w obie strony."
+  },
+  {
+    "start": 3570.83,
+    "end": 3580.17,
+    "text": "I to był też, mamy to ułożone w ten sposób, że nie da się inaczej tego wszystkiego zrobić."
+  },
+  {
+    "start": 3580.17,
+    "end": 3590.17,
+    "text": "I teraz potrzebujemy sobie dołożyć kafelki tak, żeby dało się, układając kolejny wiersz, wykonać ruch maszyny."
+  },
+  {
+    "start": 3590.17,
+    "end": 3597.77,
+    "text": "I wobec czego dokładamy zestaw kafelek następująco."
+  },
+  {
+    "start": 3597.77,
+    "end": 3608.42,
+    "text": "Po pierwsze, dokładamy kafelkę kopiującą, czyli mamy jakiś symbol S, symbol S."
+  },
+  {
+    "start": 3608.42,
+    "end": 3612.42,
+    "text": "S należy do alfabetu roboczego, czyli to jest kafelka kopiująca,"
+  },
+  {
+    "start": 3612.42,
+    "end": 3618.42,
+    "text": "czyli za każdym razem, jak mamy tylko symbol, to możemy go skopiować."
+  },
+  {
+    "start": 3618.42,
+    "end": 3624.42,
+    "text": "Czyli w szczególności możemy sobie tutaj przed tego blanka skopiować."
+  },
+  {
+    "start": 3624.42,
+    "end": 3634.42,
+    "text": "kawelką kopiującą, tak samo to, co się tutaj dzieje, też kawelki kopiujące nam to mogą jak najbardziej"
+  },
+  {
+    "start": 3634.42,
+    "end": 3650.13,
+    "text": "ładnie wszystko skopiować, tak dalej i X2 sobie też możemy skopiować. Natomiast,"
+  },
+  {
+    "start": 3650.13,
+    "end": 3657.13,
+    "text": "no tego, powiedzmy, blanka kolejnego po tej stronie też kawelka kopiująca może skopiować."
+  },
+  {
+    "start": 3657.13,
+    "end": 3661.13,
+    "text": "Tam jest X2 czy X3?"
+  },
+  {
+    "start": 3661.13,
+    "end": 3665.13,
+    "text": "X3, tak to jest X3."
+  },
+  {
+    "start": 3665.13,
+    "end": 3683.58,
+    "text": "Natomiast tutaj mamy głowice i chcielibyśmy pewnie wykonać jakiś nią ruch."
+  },
+  {
+    "start": 3683.58,
+    "end": 3688.58,
+    "text": "I w tym celu potrzebujemy kafelki do wykonywania ruchów"
+  },
+  {
+    "start": 3688.58,
+    "end": 3691.58,
+    "text": "i robimy to następująco."
+  },
+  {
+    "start": 3691.58,
+    "end": 3697.58,
+    "text": "Stworzymy sobie taką, dla każdego możliwego ruchu"
+  },
+  {
+    "start": 3697.58,
+    "end": 3704.58,
+    "text": "Będziemy mieli parę kafelek, czyli jeśli jest sytuacja taka, że funkcja przejścia mówi,"
+  },
+  {
+    "start": 3704.58,
+    "end": 3715.58,
+    "text": "widząc symbol S w stanie Q, jeśli mam zapisać S' przejść do Q' i przestrząć się w prawo,"
+  },
+  {
+    "start": 3715.58,
+    "end": 3718.58,
+    "text": "to po prostu sobie kafelki następujące."
+  },
+  {
+    "start": 3718.58,
+    "end": 3726.02,
+    "text": "I tutaj jeszcze dodatkowo mam S' należące do gamma, bo tak naprawdę tych kafelek będę miał więcej."
+  },
+  {
+    "start": 3726.02,
+    "end": 3736.02,
+    "text": "czyli tak, jeśli widzę symbol S i jestem w stanie Q, to powinienem go zamienić na symbol S'"
+  },
+  {
+    "start": 3736.02,
+    "end": 3743.02,
+    "text": "i przechodząc do stanu Q' powinienem się przesunąć w prawo."
+  },
+  {
+    "start": 3743.02,
+    "end": 3748.02,
+    "text": "I teraz tutaj w tej kafelce dokładam sobie Q' bo się przesunąłem w prawo,"
+  },
+  {
+    "start": 3748.02,
+    "end": 3755.02,
+    "text": "ale tutaj mogę mieć dowolny symbol, więc dlatego muszę mieć tyle wersji tej kafelki co symboli."
+  },
+  {
+    "start": 3755.02,
+    "end": 3762.02,
+    "text": "Ale razem te dwa typy kafelek pozwalają mi, jeśli tu akurat byłby ruch w prawo,"
+  },
+  {
+    "start": 3762.02,
+    "end": 3769.02,
+    "text": "to mogę zrealizować w ten sposób ruch w prawo, bo mam x1 qs."
+  },
+  {
+    "start": 3769.02,
+    "end": 3772.02,
+    "text": "Tutaj na przykład zapiszę jakiś symbol a."
+  },
+  {
+    "start": 3772.02,
+    "end": 3777.02,
+    "text": "Przejdę na np. jakiegoś tam, nie wiem, q7 krok,"
+  },
+  {
+    "start": 3777.02,
+    "end": 3786.52,
+    "text": "Tutaj też będzie Q7 krok, X2, X2 U7."
+  },
+  {
+    "start": 3786.52,
+    "end": 3793.02,
+    "text": "No i w ten sposób zrealizowałem przesunięcie głowicy o tą jedną pozycję."
+  },
+  {
+    "start": 3793.02,
+    "end": 3806.3,
+    "text": "I znowu ten wiersz górny ułożony kawalek opisuje mi konfigurację maszyny"
+  },
+  {
+    "start": 3806.3,
+    "end": 3809.3,
+    "text": "po wykonaniu jednego kroku."
+  },
+  {
+    "start": 3809.3,
+    "end": 3814.3,
+    "text": "Ale oczywiście mogłem mieć też krok w lewo i gdyby był krok w lewo,"
+  },
+  {
+    "start": 3814.3,
+    "end": 3818.3,
+    "text": "to potrzebuję mieć kafelki zbudowane trochę inaczej."
+  },
+  {
+    "start": 3818.3,
+    "end": 3823.7,
+    "text": "Oczywiście bardzo podobnie."
+  },
+  {
+    "start": 3823.7,
+    "end": 3830.46,
+    "text": "Wówczas mam kafelki takie."
+  },
+  {
+    "start": 3830.46,
+    "end": 3838.28,
+    "text": "Może spróbuję to jakoś zaznaczyć, że opis na górze jest dla tych powyżej."
+  },
+  {
+    "start": 3838.28,
+    "end": 3848.28,
+    "text": "Jeśli teraz mamy funkcję przejścia, która mówi widząc symbol S w stanie Q chce zapisać esprim, kuprim i przejść w lewo,"
+  },
+  {
+    "start": 3848.28,
+    "end": 3855.28,
+    "text": "no to tym razem mówię, że jeśli widziałem symbol S i byłem w stanie Q,"
+  },
+  {
+    "start": 3855.28,
+    "end": 3862.28,
+    "text": "no to wstawiam sobie esprim, przesuwam się tym razem kuprim w lewo,"
+  },
+  {
+    "start": 3862.28,
+    "end": 3872.28,
+    "text": "No i tutaj mam kłupni w lewo, no i było to jakieś SBIS, jest SBIS, no i tutaj oczywiście SBIS też należy do gamma."
+  },
+  {
+    "start": 3872.28,
+    "end": 3888.66,
+    "text": "Czyli w ten sposób oczywiście, w ten sposób mogę sobie realizować kolejne, kolejne kroki maszyny, a jednocześnie też kawelki kopiujące, mówią, że z kolei dół wypełnię sobie tak bezproblemowo."
+  },
+  {
+    "start": 3888.66,
+    "end": 3903.43,
+    "text": "Po prostu robiąc kopię tego, co tam było, czyli to, co się wszystko dzieje poniżej osi yx, w zasadzie nie specjalnie mnie interesuje."
+  },
+  {
+    "start": 3907.92,
+    "end": 3912.92,
+    "text": "A pytanie w tych kafelkach, tam jak jest to SBIS, to nie powinno być jeszcze tego kupli?"
+  },
+  {
+    "start": 3914.92,
+    "end": 3915.92,
+    "text": "Już moment."
+  },
+  {
+    "start": 3916.92,
+    "end": 3918.92,
+    "text": "Dopiszę, już patrzę."
+  },
+  {
+    "start": 3924.32,
+    "end": 3926.32,
+    "text": "Rozumiałem, że patrzymy na te przejścia tutaj, tak?"
+  },
+  {
+    "start": 3927.32,
+    "end": 3928.32,
+    "text": "Tak, po przejściu."
+  },
+  {
+    "start": 3929.32,
+    "end": 3931.32,
+    "text": "Tak, tak, tak, oczywiście tak."
+  },
+  {
+    "start": 3931.32,
+    "end": 3939.44,
+    "text": "Okej, to rozumiem wszystko, dziękuję."
+  },
+  {
+    "start": 3939.44,
+    "end": 3943.65,
+    "text": "Tak, dziękuję bardzo."
+  },
+  {
+    "start": 3943.65,
+    "end": 3947.65,
+    "text": "I teraz, to jest cała redukcja."
+  },
+  {
+    "start": 3947.65,
+    "end": 3954.65,
+    "text": "Teraz jest kluczowa sprawa, że narysowałem też te strzałki tutaj."
+  },
+  {
+    "start": 3954.65,
+    "end": 3956.65,
+    "text": "Bo gdyby..."
+  },
+  {
+    "start": 3956.65,
+    "end": 3959.65,
+    "text": "Jeszcze miałem pytanie do..."
+  },
+  {
+    "start": 3959.65,
+    "end": 3964.65,
+    "text": "Prim, przeskupimy, rozumiemy, jakby w sumie tak..."
+  },
+  {
+    "start": 3964.65,
+    "end": 3969.65,
+    "text": "Nieokreśloną ilość kaffelek do tylu stanów, ile chcemy właśnie, że możemy wpisać..."
+  },
+  {
+    "start": 3969.65,
+    "end": 3972.65,
+    "text": "Znaczy, idea jest taka."
+  },
+  {
+    "start": 3972.65,
+    "end": 3977.65,
+    "text": "Dla każdego symbolu i stanu, SQ, mam jakiś wynik funkcji przejścia."
+  },
+  {
+    "start": 3977.65,
+    "end": 3983.65,
+    "text": "Więc zależnie od tego, czyli jak mam symbol i stan i wychodzi mi w wyniku funkcji przejścia, jest taki,"
+  },
+  {
+    "start": 3983.65,
+    "end": 3987.65,
+    "text": "to dokładam takie kawelki, a jak wynik funkcji przejścia jest taki,"
+  },
+  {
+    "start": 3987.65,
+    "end": 3989.65,
+    "text": "to dokładam takie kawelki."
+  },
+  {
+    "start": 3989.65,
+    "end": 3992.65,
+    "text": "Okej, czyli to definiujemy, można powiedzieć,"
+  },
+  {
+    "start": 3992.65,
+    "end": 3994.65,
+    "text": "wcześniej w tej funkcji przejścia."
+  },
+  {
+    "start": 3994.65,
+    "end": 3997.65,
+    "text": "Nasza funkcja przejścia definiuje jakie kawelki dokładam."
+  },
+  {
+    "start": 3997.65,
+    "end": 3999.65,
+    "text": "No tak, dobra, dobra."
+  },
+  {
+    "start": 3999.65,
+    "end": 4001.65,
+    "text": "Tak."
+  },
+  {
+    "start": 4001.65,
+    "end": 4004.65,
+    "text": "No i teraz jest tutaj kluczowa sprawa,"
+  },
+  {
+    "start": 4004.65,
+    "end": 4007.65,
+    "text": "gdybym nie miał tych strzałek"
+  },
+  {
+    "start": 4007.65,
+    "end": 4010.65,
+    "text": "czy tych kawelkach, które zbudowałem,"
+  },
+  {
+    "start": 4010.65,
+    "end": 4023.8,
+    "text": "To, tutaj to może sławiej widać, ale dałoby się połączyć te dwie kafelki ze sobą i stworzyć dwie głowice."
+  },
+  {
+    "start": 4023.8,
+    "end": 4027.8,
+    "text": "Ale ponieważ mamy te strzałki, no to one do siebie nie pasują."
+  },
+  {
+    "start": 4027.8,
+    "end": 4034.8,
+    "text": "Wobec czego tych kafelek nie da się połączyć, wobec czego nigdy sobie głowicy nie rozmioramy, więc wszystko będzie się zachowywać dobrze."
+  },
+  {
+    "start": 4034.8,
+    "end": 4039.8,
+    "text": "No i teraz mam nadzieję, że widać, że jak mamy tak zbudowane kafelki,"
+  },
+  {
+    "start": 4039.8,
+    "end": 4048.3,
+    "text": "To jedyny sposób na układanie naszego rozwiązania, czyli dokładanie kolejnych kawalek,"
+  },
+  {
+    "start": 4048.3,
+    "end": 4052.3,
+    "text": "to jest tak naprawdę wykonywanie kolejnych kroków naszej maszyny M."
+  },
+  {
+    "start": 4052.3,
+    "end": 4059.3,
+    "text": "No i teraz jeśli M nie kończy działania, to znaczy, że możemy dobudowywać kawelki w nieskończoność,"
+  },
+  {
+    "start": 4059.3,
+    "end": 4062.3,
+    "text": "a co za tym idzie, możemy pokrać cały Z-kwadrat."
+  },
+  {
+    "start": 4062.3,
+    "end": 4069.3,
+    "text": "No bo ten pierwszy wiersz na części pozytywnej możemy zbudować łatwo."
+  },
+  {
+    "start": 4069.3,
+    "end": 4073.46,
+    "text": "dokończyć go w stronę negatywną tymi kafelkami można bez problemu."
+  },
+  {
+    "start": 4073.46,
+    "end": 4076.32,
+    "text": "Wszystko wypełnić w dół kafelkami kupującymi się da."
+  },
+  {
+    "start": 4076.32,
+    "end": 4082.56,
+    "text": "A jedyny sposób, żeby wypełniać przestrzeń w górę to jest wykonywanie kolejnych kroków maszyny."
+  },
+  {
+    "start": 4082.56,
+    "end": 4087.3,
+    "text": "Jeśli masz na nigdy nie kończy działania to znaczy, że możemy wypełnić całą przestrzeń w górę."
+  },
+  {
+    "start": 4087.3,
+    "end": 4092.56,
+    "text": "A jeśli masz na kiedyś kończyć działanie to znaczy w pewnym momencie nie da się dołożyć kolejne kafelki."
+  },
+  {
+    "start": 4092.56,
+    "end": 4097.96,
+    "text": "No i nie da się wypełnić przestrzeni za składrod."
+  },
+  {
+    "start": 4097.96,
+    "end": 4100.96,
+    "text": "Czy ten dowód cię przekonuje, Harodzie?"
+  },
+  {
+    "start": 4104.45,
+    "end": 4111.45,
+    "text": "Myślę, że tak, jak się tylko zastanawiam, to wynika,"
+  },
+  {
+    "start": 4111.45,
+    "end": 4116.45,
+    "text": "jakby to, że my możemy wypełnić go do nieskończoności,"
+  },
+  {
+    "start": 4116.45,
+    "end": 4119.45,
+    "text": "to wynika z definicji jako tak o tych kafelek."
+  },
+  {
+    "start": 4119.45,
+    "end": 4120.45,
+    "text": "Dokładnie."
+  },
+  {
+    "start": 4120.45,
+    "end": 4125.45,
+    "text": "I teraz pokazujemy, w jaki sposób możemy do tego dojść"
+  },
+  {
+    "start": 4125.45,
+    "end": 4128.45,
+    "text": "i w ten sposób ten kor trudny udowadniamy."
+  },
+  {
+    "start": 4128.45,
+    "end": 4168.43,
+    "text": "To znaczy spróbuję to zapisać przynajmniej częściowo, czyli jeśli m nie kończy działania na x, to możemy układać kolejne wiersze nieskończoność, symulując kroki."
+  },
+  {
+    "start": 4168.43,
+    "end": 4195.37,
+    "text": "A jeśli m kończy działanie na x, to w pewnym momencie nie będzie się dało dołożyć kolejne kawelki."
+  },
+  {
+    "start": 4195.37,
+    "end": 4218.2,
+    "text": "Dołożyć kolejnej kawelki. Tu gdzieś kawelka. Czy to wystarcza? Czy jeszcze wątpliwość jest?"
+  },
+  {
+    "start": 4218.2,
+    "end": 4228.2,
+    "text": "Tak do, trochę może nie wiem czy to nie jest do to się nici, redukcji w sumie trochę, ale tak jakby uogulniamy,"
+  },
+  {
+    "start": 4229.2,
+    "end": 4236.2,
+    "text": "właśnie uogulniamy język k do zasad tych kafelek, czy..."
+  },
+  {
+    "start": 4236.2,
+    "end": 4247.2,
+    "text": "Redukujemy k do kafelek, bo wiemy, że k jest kolor ezupałny,"
+  },
+  {
+    "start": 4247.2,
+    "end": 4252.2,
+    "text": "czyli dostajemy dowolne wejście dla problemu k, maszynę m i słowo x"
+  },
+  {
+    "start": 4252.2,
+    "end": 4255.2,
+    "text": "i tworzymy takie kafelki, jak nam się podoba."
+  },
+  {
+    "start": 4255.2,
+    "end": 4259.2,
+    "text": "Więc tworzymy takie kafelki, żeby one wymuszały to,"
+  },
+  {
+    "start": 4259.2,
+    "end": 4263.2,
+    "text": "że układając kafelki, wykonuje się obliczenie, takie jak m na x."
+  },
+  {
+    "start": 4263.2,
+    "end": 4277.28,
+    "text": "Czyli jaki będzie wynik dla tej ostatniej warstwy, która akceptuje, będzie jakiś QA i co, i dalej się już nie da nic dołożyć, to tutaj..."
+  },
+  {
+    "start": 4277.28,
+    "end": 4292.36,
+    "text": "No tak, no bo nie będzie żadnej kafelki, którą można dołożyć tam QA czy QY na dole, czy QN nawet jeśli odrzuci."
+  },
+  {
+    "start": 4292.36,
+    "end": 4302.36,
+    "text": "Ja mam jeszcze pytanie w takim razie, bo to nasze z kwadrat, nasza przestrzeń, którą spełniamy, jest ograniczona, tak, jest skończona."
+  },
+  {
+    "start": 4302.36,
+    "end": 4309.36,
+    "text": "Właśnie nie jest, znaczy jest z natury rzeczy nie skończona, no mamy odmieniu z niej skończona."
+  },
+  {
+    "start": 4309.36,
+    "end": 4319.74,
+    "text": "Wówczas to jest faktycznie mogę, taśma nie skończona, tak jakby w drugiej stronie w jakimś tam stanie i dzięki tym regułom, które mam lokalnie,"
+  },
+  {
+    "start": 4319.74,
+    "end": 4326.74,
+    "text": "jestem w stanie sobie przed tymi kartelkami rozszerzyć to na dowolną odległość i zawsze będę miał na sposób, tak?"
+  },
+  {
+    "start": 4326.74,
+    "end": 4328.74,
+    "text": "Pod warunkiem w maszynanie kończy działania."
+  },
+  {
+    "start": 4328.74,
+    "end": 4329.74,
+    "text": "Tak."
+  },
+  {
+    "start": 4329.74,
+    "end": 4336.74,
+    "text": "że nie kończy działania i najpierw w lewo i w prawo, potem w dół tymi kopiującymi i jedyny problem będzie w górę."
+  },
+  {
+    "start": 4336.74,
+    "end": 4342.74,
+    "text": "Tak, a w górę wykonuje właśnie, w każdym wierszu wykonuje po prostu, symuluje jeden klock maszyny."
+  },
+  {
+    "start": 4342.74,
+    "end": 4343.74,
+    "text": "Dobrze."
+  },
+  {
+    "start": 4343.74,
+    "end": 4344.74,
+    "text": "Dobrze, dzięki słowo."
+  },
+  {
+    "start": 4344.74,
+    "end": 4354.74,
+    "text": "Czyli innymi słowy, ta redukcja polega na tym, że przez dobieranie dobre układanie kafelek zmusiłem niejako rzeczywistość do wykonywania obliczenia na maszynie touring'a."
+  },
+  {
+    "start": 4354.74,
+    "end": 4358.44,
+    "text": "Tak, mój izek, dziękuję."
+  },
+  {
+    "start": 4358.44,
+    "end": 4367.44,
+    "text": "A to, że nie można dołożyć tej kafelki akceptującej, wynika z tego, że ta funkcja przejścia jakby nie definiuje już przejścia systemu akceptującego, tak?"
+  },
+  {
+    "start": 4367.44,
+    "end": 4369.44,
+    "text": "No, chociaż tak."
+  },
+  {
+    "start": 4369.44,
+    "end": 4371.44,
+    "text": "Ok, dziękuję."
+  },
+  {
+    "start": 4371.44,
+    "end": 4377.88,
+    "text": "Ok."
+  },
+  {
+    "start": 4377.88,
+    "end": 4388.88,
+    "text": "To taki, czy jeśli to jest jasne, to tak naprawdę chcielibyśmy mieć troszkę silniejsze twierdzenie."
+  },
+  {
+    "start": 4388.88,
+    "end": 4390.88,
+    "text": "Możemy zmienić Harolda, co prawda już."
+  },
+  {
+    "start": 4390.88,
+    "end": 4396.88,
+    "text": "Zbliżamy się do końca zajęć, ale 15 minut tam jeszcze zostało, więc coś tam jeszcze damy radę zrobić."
+  },
+  {
+    "start": 4396.88,
+    "end": 4400.88,
+    "text": "Harold, możesz się odezwać, żebym zobaczył?"
+  },
+  {
+    "start": 4400.88,
+    "end": 4403.88,
+    "text": "Tak, tak."
+  },
+  {
+    "start": 4403.88,
+    "end": 4405.88,
+    "text": "Ok, dobrze, mam."
+  },
+  {
+    "start": 4405.88,
+    "end": 4408.88,
+    "text": "I potrzebuję od ciebie jakąś liczbę."
+  },
+  {
+    "start": 4408.88,
+    "end": 4410.88,
+    "text": "Sześć."
+  },
+  {
+    "start": 4410.88,
+    "end": 4416.53,
+    "text": "Sześć. Znowu będziesz od dół."
+  },
+  {
+    "start": 4416.53,
+    "end": 4419.53,
+    "text": "Raz, dwa, trzy, cztery, pięć, sześć."
+  },
+  {
+    "start": 4419.53,
+    "end": 4422.53,
+    "text": "Pan Mateusz Śnieżek jest następnym Haroldem."
+  },
+  {
+    "start": 4422.53,
+    "end": 4461.38,
+    "text": "Dobrze, ok. I to chcielibyśmy tak naprawdę pokazać, nie chcę tego koloru, chcielibyśmy pokazać, że kafelki jest, czy język kafelki jest KRE zupełne."
+  },
+  {
+    "start": 4461.38,
+    "end": 4476.12,
+    "text": "Mamy już KRE-trudność, potrzebujemy pokazać przynależność do KRE."
+  },
+  {
+    "start": 4476.12,
+    "end": 4491.84,
+    "text": "Trzebujemy pokazać, że kafelki należy do KRE."
+  },
+  {
+    "start": 4491.84,
+    "end": 4495.84,
+    "text": "Okazuje się, że to wymaga zaskakująco dużo pracy."
+  },
+  {
+    "start": 4495.84,
+    "end": 4531.31,
+    "text": "To jest dość zawiła, dość zawiła i stworzymy sobie osobną, stworzymy całą nową, całą metodologię, jak sobie radzić z takimi problemami."
+  },
+  {
+    "start": 4531.31,
+    "end": 4554.14,
+    "text": "Czyli na chwilę zostawiamy kawalki i chcemy się teraz zajęć problemem pokazywania przynależności do RE-KORE, a za jakiś czas okaże się także, że do całego szeregu jeszcze innych klas."
+  },
+  {
+    "start": 4554.14,
+    "end": 4572.88,
+    "text": "Więc weźmy sobie jakiś język L1, L1 i niech to będzie zbiór opisów maszyn M takich, że LM jest niepusty."
+  },
+  {
+    "start": 4572.88,
+    "end": 4585.12,
+    "text": "Ok, wezmę sobie także L2 i niech to będzie zbiór opis Zufmachine M1, M2."
+  },
+  {
+    "start": 4585.12,
+    "end": 4595.88,
+    "text": "Takichże nie istnieje napis."
+  },
+  {
+    "start": 4595.88,
+    "end": 4614.06,
+    "text": "X akceptowane zarówno przez M1 jak i M2."
+  },
+  {
+    "start": 4614.06,
+    "end": 4625.44,
+    "text": "Innymi słowy, gdybyśmy chcieli być trochę mniej,"
+  },
+  {
+    "start": 4625.44,
+    "end": 4633.44,
+    "text": "jakoś tak chce, nie wiem, trochę bardziej zapisywać to formułami,"
+  },
+  {
+    "start": 4633.44,
+    "end": 4644.84,
+    "text": "Czyli nie istnieje napisy akceptowane przez obie te maszyny, czyli LM1, przecięte z LM2, to jest zbiór pusty."
+  },
+  {
+    "start": 4644.84,
+    "end": 4648.84,
+    "text": "Okej, oba języki są dla ciebie jasne, Harold, gdzie?"
+  },
+  {
+    "start": 4648.84,
+    "end": 4650.84,
+    "text": "Ale tak, jasne."
+  },
+  {
+    "start": 4650.84,
+    "end": 4656.7,
+    "text": "Ok, to do której klasy według ciebie należy L1?"
+  },
+  {
+    "start": 4656.7,
+    "end": 4665.07,
+    "text": "L1?"
+  },
+  {
+    "start": 4665.07,
+    "end": 4667.07,
+    "text": "Mhm."
+  },
+  {
+    "start": 4667.07,
+    "end": 4674.32,
+    "text": "No można w ogóle..."
+  },
+  {
+    "start": 4674.32,
+    "end": 4676.32,
+    "text": "To po RE?"
+  },
+  {
+    "start": 4676.32,
+    "end": 4680.02,
+    "text": "Ja bym powiedział, że raczej RE, bo LM różna od zbioru pustego,"
+  },
+  {
+    "start": 4680.04,
+    "end": 4681.02,
+    "text": "tak, RE."
+  },
+  {
+    "start": 4681.04,
+    "end": 4685.32,
+    "text": "To oznacza tak naprawdę, że po prostu maszyna M coś akceptuje."
+  },
+  {
+    "start": 4688.01,
+    "end": 4693.58,
+    "text": "Prawda? Czyli możemy powiedzieć L1 należy do RE,"
+  },
+  {
+    "start": 4696.24,
+    "end": 4700.6,
+    "text": "bo mogę sobie stworzyć maszyna i to będzie maszyna N,"
+  },
+  {
+    "start": 4702.28,
+    "end": 4707.52,
+    "text": "która dostaje na wejściu, no to, co dostaje L1, czyli skąd jest maszyna M."
+  },
+  {
+    "start": 4708.16,
+    "end": 4711.68,
+    "text": "I teraz ona ma sprawdzić, czy ta maszyna coś akceptuje."
+  },
+  {
+    "start": 4711.68,
+    "end": 4751.94,
+    "text": "Czyli mógłbym wewstać jakiś 4k równe 1 do nieskończoności i teraz tak 4x należące do sigma o długości najwyżej k i teraz jeśli mx akceptuje k krokach to mogę dać akcept, a reżekta nigdy nie będzie, bo pentel jest i tak nieskończona."
+  },
+  {
+    "start": 4751.94,
+    "end": 4766.94,
+    "text": "No i teraz widzę, jeśli masz na m cokolwiek akceptuje, to w pewnym momencie spojrzę na wystarczająco duże k, że w ogóle rozważę to słowo, które ona akceptuje i k w pewnym momencie będzie też wystarczająco duże, że ta symulacja mx zakończy się i zaakceptuje."
+  },
+  {
+    "start": 4766.94,
+    "end": 4772.94,
+    "text": "No teraz, jeśli m nie akceptuje niczego, no to w oczywisty sposób maja maszna się zawiesi i nie przyjmę."
+  },
+  {
+    "start": 4772.94,
+    "end": 4780.94,
+    "text": "Czyli tam masz na n rzeczywiście świadczy o tym, że język L1 należy do re. Widzisz to Haroldzie?"
+  },
+  {
+    "start": 4780.94,
+    "end": 4782.94,
+    "text": "Tak, tak, widzę już."
+  },
+  {
+    "start": 4782.94,
+    "end": 4788.94,
+    "text": "W przypadku L2 mamy, to jest akurat język skor."
+  },
+  {
+    "start": 4788.94,
+    "end": 4801.68,
+    "text": "I tutaj sposób dowodzenia byłby taki, że żeby to pokazać, żeby to pokazać,"
+  },
+  {
+    "start": 4801.68,
+    "end": 4818.28,
+    "text": "zdefiniowałbym dopełnienie L2 i stworzył dla niego maszyna."
+  },
+  {
+    "start": 4818.28,
+    "end": 4825.54,
+    "text": "Stworzył dla niego maszyna."
+  },
+  {
+    "start": 4825.54,
+    "end": 4831.54,
+    "text": "I ta maszyna byłaby, tutaj to dopełnienie to byłoby, że przecięcie tych języków jest niepusta,"
+  },
+  {
+    "start": 4831.54,
+    "end": 4837.54,
+    "text": "więc to byłaby prawie, że taka maszyna jak tutaj tylko dostawałabym na wyjściu dwie maszyny i by musiał sprawdzać,"
+  },
+  {
+    "start": 4837.54,
+    "end": 4842.54,
+    "text": "że zarówno M1 jak i M2 akceptują w tych kakrowach."
+  },
+  {
+    "start": 4842.54,
+    "end": 4845.54,
+    "text": "Prawda, czyli mógłbym to zrobić, byłoby to nieprzyjemne."
+  },
+  {
+    "start": 4845.54,
+    "end": 4848.54,
+    "text": "Czy, no, trzeba by się trochę napracować."
+  },
+  {
+    "start": 4848.54,
+    "end": 4851.54,
+    "text": "Zgadasz się, Haroldio?"
+  },
+  {
+    "start": 4851.54,
+    "end": 4853.54,
+    "text": "Tak, tak."
+  },
+  {
+    "start": 4853.54,
+    "end": 4863.95,
+    "text": "Wobec czego sformułuje twierdzenie, które bardzo to ułatwia."
+  },
+  {
+    "start": 4865.95,
+    "end": 4869.95,
+    "text": "Czyli możemy sobie zapisać twierdzenie następujące."
+  },
+  {
+    "start": 4869.95,
+    "end": 4896.68,
+    "text": "Język A należy do R E, należy do R E. Wtedy i tylko wtedy, gdy istnieje język B rozstrzygalny,"
+  },
+  {
+    "start": 4896.68,
+    "end": 4908.1,
+    "text": "Takie, że język A mogę zapisać w postaci, jest to ogól słów X, należący do sigma gwiazdka."
+  },
+  {
+    "start": 4909.94,
+    "end": 4915.5,
+    "text": "Takie, że istnieje Y, należący do sigma gwiazdka."
+  },
+  {
+    "start": 4918.99,
+    "end": 4923.79,
+    "text": "Takie, że para XY należy do B."
+  },
+  {
+    "start": 4933.1,
+    "end": 4937.7,
+    "text": "I teraz mamy dwie rzeczy, które możemy zrobić, a czas mamy na jedną."
+  },
+  {
+    "start": 4937.7,
+    "end": 4942.7,
+    "text": "Mogę albo udowodnić to twierdzenie, albo mogę pokazać czemu ono jest fajne, żeby"
+  },
+  {
+    "start": 4942.7,
+    "end": 4946.7,
+    "text": "żeby udowodnić przynależność do RE na przykładzie języka L1."
+  },
+  {
+    "start": 4946.7,
+    "end": 4950.7,
+    "text": "Jedną z tych rzeczy zrobię teraz drugą za tydzień, pytanie, którą wolisz."
+  },
+  {
+    "start": 4950.7,
+    "end": 4956.03,
+    "text": "Czyli dowód czy wykorzystanie tego twierdzenia?"
+  },
+  {
+    "start": 4956.03,
+    "end": 4959.03,
+    "text": "To można wykorzystać w stanie."
+  },
+  {
+    "start": 4959.03,
+    "end": 4961.03,
+    "text": "Ok, to wracamy tutaj."
+  },
+  {
+    "start": 4961.03,
+    "end": 4966.03,
+    "text": "I teraz zwróćmy uwagę, że mogę sobie"
+  },
+  {
+    "start": 4966.03,
+    "end": 4988.15,
+    "text": "zapisać mu język L1 w następujący sposób. L1 to jest ogól maszyn M."
+  },
+  {
+    "start": 4988.15,
+    "end": 4995.15,
+    "text": "Takich ra Lm jest niepusty, jest niepusty, no to na razie po prostu przepisałem."
+  },
+  {
+    "start": 4995.15,
+    "end": 5005.15,
+    "text": "Ale to jest ogół takich maszyn m, czyli jeśli on jest niepusty, to znaczy, że istnieje jakieś słowo, które on akceptuje."
+  },
+  {
+    "start": 5005.15,
+    "end": 5017.28,
+    "text": "Czyli istnieje x należące do sigma gwiazdka, takie że mx akceptuje."
+  },
+  {
+    "start": 5017.28,
+    "end": 5029.57,
+    "text": "Jeszcze nie mogę wykorzystać tego twierdzenia tutaj szego, bo co prawda mam, istnieje tak jak miało być, ale to x, y należy do b."
+  },
+  {
+    "start": 5029.57,
+    "end": 5038.07,
+    "text": "Tutaj x to jest tak naprawdę m, to jest tam ten x, ale to jest nierozstrzygalny warunek jeszcze, ale mogę to napisać dalej."
+  },
+  {
+    "start": 5038.07,
+    "end": 5055.67,
+    "text": "Więc to się równa. Ogół takich maszyn m, że istnieje x należące do sigma gestka i istnieje liczba kroków, która jest liczbą naturalną."
+  },
+  {
+    "start": 5055.67,
+    "end": 5078.42,
+    "text": "Taką, że Mx akceptuje w krokach i teraz to, co mogę powiedzieć, to mam doprowadziłem ten język do postaci,"
+  },
+  {
+    "start": 5078.42,
+    "end": 5082.82,
+    "text": "która jest podobna do tego, co mam w stwierdzeniu, tylko twierdzenie miało to tylko jedno istnieje,"
+  },
+  {
+    "start": 5082.82,
+    "end": 5085.82,
+    "text": "ale i tutaj był warunek rozstrzygalny."
+  },
+  {
+    "start": 5088.82,
+    "end": 5095.82,
+    "text": "I teraz mam tutaj warunek rozstrzygalny, no bo mając mx oraz k mogę sprawdzić, że mx akceptuje w kakrokach,"
+  },
+  {
+    "start": 5095.82,
+    "end": 5099.82,
+    "text": "ale tutaj mam dwa istnieje i to jeszcze jedno po liczbach."
+  },
+  {
+    "start": 5099.82,
+    "end": 5105.82,
+    "text": "Więc normalnie powiedziałbym, że na tym etapie stwierdzam, że to istnieje, to jest praktycznie to samo co to istnieje,"
+  },
+  {
+    "start": 5105.82,
+    "end": 5111.82,
+    "text": "więc już na tym etapie normalnie w przyszłości powiemy sobie, że to wystarcza,"
+  },
+  {
+    "start": 5111.82,
+    "end": 5115.98,
+    "text": "żeby powiedzieć, że na podstawie tego twierdzenia L1 należy do RE."
+  },
+  {
+    "start": 5115.98,
+    "end": 5121.66,
+    "text": "I to jest odlej fajniejsze niż zapis tej maszyny, bo zwróćmy uwagę, czy te dwa istnieje,"
+  },
+  {
+    "start": 5121.66,
+    "end": 5124.22,
+    "text": "to są tak naprawdę te dwa fory."
+  },
+  {
+    "start": 5124.22,
+    "end": 5129.26,
+    "text": "Tylko że nie muszę się w ogóle przejmować ich kolejnością, układaniem, to jest po prostu wygodniejsze."
+  },
+  {
+    "start": 5129.26,
+    "end": 5136.14,
+    "text": "Natomiast gdybym chciał formalnie, żeby to dokładnie mi się zgadzało z tym, co jest w tym zapisie,"
+  },
+  {
+    "start": 5136.14,
+    "end": 5140.46,
+    "text": "to poszedłbym jeszcze kilka kroków dalej."
+  },
+  {
+    "start": 5140.46,
+    "end": 5150.46,
+    "text": "Powiedziałbym, że to się równa. Ogół maszyn m, takichże, istnieje x należący do sigma gwiazdka."
+  },
+  {
+    "start": 5150.46,
+    "end": 5156.46,
+    "text": "Ale zamiast istnieje k, napisałbym, powiedzmy, że istnieje y należące do sigma gwiazdka."
+  },
+  {
+    "start": 5156.46,
+    "end": 5175.06,
+    "text": "Takieże, mx akceptuje i zamiast w k krokach to w długość y krokach, bo tak mi najprościej zapisać tę liczbę naturalną."
+  },
+  {
+    "start": 5175.06,
+    "end": 5188.82,
+    "text": "więc mam. A teraz, żeby to było jedno istnieje, a nie dwa, to mogę napisać równa się ogół maszyn."
+  },
+  {
+    "start": 5188.82,
+    "end": 5203.19,
+    "text": "Y tak i że istnieje z należący do sigma gwiazdka. Tak i że. I to z to jest tak naprawdę zakodowane."
+  },
+  {
+    "start": 5203.19,
+    "end": 5209.75,
+    "text": "zapisana para słów x, y,"
+  },
+  {
+    "start": 5209.75,
+    "end": 5219.8,
+    "text": "tak, że mx akceptuje długość y krokach."
+  },
+  {
+    "start": 5219.8,
+    "end": 5225.49,
+    "text": "I teraz sprowadziłem to dokładnie do postaci"
+  },
+  {
+    "start": 5225.49,
+    "end": 5228.49,
+    "text": "takiej jak jest w naszym twierdzeniu,"
+  },
+  {
+    "start": 5228.49,
+    "end": 5233.18,
+    "text": "czyli mamy jedno istnieje"
+  },
+  {
+    "start": 5233.18,
+    "end": 5239.23,
+    "text": "i mamy ten warunek rozstrzygalny."
+  },
+  {
+    "start": 5239.23,
+    "end": 5245.08,
+    "text": "I na tej podstawie, ponieważ mam"
+  },
+  {
+    "start": 5245.08,
+    "end": 5251.68,
+    "text": "tylko kwantyfikatory istnieje, czyli tak, że mogłem już na tym etapie zakończyć,"
+  },
+  {
+    "start": 5251.68,
+    "end": 5255.62,
+    "text": "bo to, co się dzieje tutaj tu, że jest takie mechaniczne przeczytałcenie tego,"
+  },
+  {
+    "start": 5255.62,
+    "end": 5259.04,
+    "text": "jak będą Państwo robić to na ćwiczeniach, przy tablicy, jakkolwiek nie trzeba już robić,"
+  },
+  {
+    "start": 5259.04,
+    "end": 5263.32,
+    "text": "na tym etapie można powiedzieć, że mam, same istnieje, warunek rozstrzygalny,"
+  },
+  {
+    "start": 5263.32,
+    "end": 5270.12,
+    "text": "wobec czego wiem, że mój, na podstawie poprzedniej otwierdzenia,"
+  },
+  {
+    "start": 5270.12,
+    "end": 5272.82,
+    "text": "mogę powiedzieć, że to należy do RE."
+  },
+  {
+    "start": 5272.82,
+    "end": 5280.58,
+    "text": "Natomiast jeśli weźmiemy to twierdzenie i weźmiemy do pełnienia języka A,"
+  },
+  {
+    "start": 5280.58,
+    "end": 5286.99,
+    "text": "to okazuje się, że dla Core jedyna różnica to jest to, że to istnieje zamienia się dla każdego."
+  },
+  {
+    "start": 5286.99,
+    "end": 5289.99,
+    "text": "Ok. Czy było to dla ciebie harodzie jasne?"
+  },
+  {
+    "start": 5289.99,
+    "end": 5291.99,
+    "text": "Tak jasne."
+  },
+  {
+    "start": 5291.99,
+    "end": 5296.99,
+    "text": "Czy widzisz tutaj pewną przewagę tego użycia kwantyfikatorów zamiast pisania maszyny?"
+  },
+  {
+    "start": 5296.99,
+    "end": 5300.99,
+    "text": "Tak jest, macie bo wyraźnie nawet."
+  },
+  {
+    "start": 5300.99,
+    "end": 5303.99,
+    "text": "I powiedziałbym, że to kluczowa sprawa,"
+  },
+  {
+    "start": 5303.99,
+    "end": 5305.99,
+    "text": "najfajniejsza rzecz w tym twierdzeniu jest taka,"
+  },
+  {
+    "start": 5305.99,
+    "end": 5309.99,
+    "text": "że to wprost pokazuje, na czym polega natura klasy RE."
+  },
+  {
+    "start": 5309.99,
+    "end": 5311.99,
+    "text": "Że to jest klasa problemów,"
+  },
+  {
+    "start": 5311.99,
+    "end": 5317.99,
+    "text": "w których pytamy się, czy jakiś obiekt o zadanie własności istnieje."
+  },
+  {
+    "start": 5317.99,
+    "end": 5319.99,
+    "text": "Czyli w klasie RE chodzi o istnienie,"
+  },
+  {
+    "start": 5319.99,
+    "end": 5324.99,
+    "text": "w klasie KORE chodzi o to, żeby coś było spełnione przez wszystko."
+  },
+  {
+    "start": 5324.99,
+    "end": 5325.99,
+    "text": "I tyle na dzisiaj."
+  },
+  {
+    "start": 5325.99,
+    "end": 5327.99,
+    "text": "Jeśli są jeszcze jakieś pytania, to odpowiem,"
+  },
+  {
+    "start": 5327.99,
+    "end": 5330.99,
+    "text": "a jak nie, to zakończymy."
+  },
+  {
+    "start": 5333.49,
+    "end": 5340.49,
+    "text": "W takim razie ja mam pytanie, po czym poznać, że ten warunek, który dajemy w razie kwadratowym jest rozstrzygany?"
+  },
+  {
+    "start": 5343.49,
+    "end": 5350.49,
+    "text": "No to musimy niejako wiedzieć lub być w stanie się przekonać, że jesteśmy w stanie stworzyć algorytm, który ten warunek rozstrzyga."
+  },
+  {
+    "start": 5351.49,
+    "end": 5354.49,
+    "text": "Czyli tak jak mamy MX akceptujący, to jest problem stopu tak naprawdę."
+  },
+  {
+    "start": 5355.49,
+    "end": 5358.49,
+    "text": "MX akceptuje w kakrogach, no to mogę po prostu wykonać te kakroków i zobaczyć."
+  },
+  {
+    "start": 5359.49,
+    "end": 5364.49,
+    "text": "Czyli innymi sobie muszę widzieć, że jestem w stanie dane obliczenie wykonać i zawsze zakończyć."
+  },
+  {
+    "start": 5369.17,
+    "end": 5375.17,
+    "text": "I na tym jakby kończymy, że już nie udowodnimy, że kawelki należą do QR, tak?"
+  },
+  {
+    "start": 5375.17,
+    "end": 5377.17,
+    "text": "Tak, że udowodnimy, ale za tydzień."
+  },
+  {
+    "start": 5378.17,
+    "end": 5379.17,
+    "text": "Okej."
+  },
+  {
+    "start": 5380.17,
+    "end": 5388.17,
+    "text": "Bo ten dowód, że kawelki należą do QR, on też, nawet mając ten mechanizm, on też nie będzie jeszcze taki wcale oczywisty."
+  },
+  {
+    "start": 5388.17,
+    "end": 5404.17,
+    "text": "Bo tam będziemy musieli pokazać przejście graniczne, które nam pozwoli stwierdzić, że z faktu, że coś zachodzi dla każdej liczby naturalnej będziemy musieli przejść do tego, że to zachodzi dla nieskończoności."
+  },
+  {
+    "start": 5404.17,
+    "end": 5411.17,
+    "text": "A takie przejścia są nieoczywiste i zrobienie tego w sposób poprawny będzie wymagało trochę wysiłku."
+  },
+  {
+    "start": 5411.17,
+    "end": 5427.58,
+    "text": "Jeszcze takie, jak na szybkie pytanie do utrwalenia, ten język L1 stąd można do niego zastosować to twierdzenie Reiser, żeby, że nie jest w R."
+  },
+  {
+    "start": 5427.58,
+    "end": 5428.58,
+    "text": "Tak, tak."
+  },
+  {
+    "start": 5428.58,
+    "end": 5429.58,
+    "text": "To nie można."
+  },
+  {
+    "start": 5429.58,
+    "end": 5433.58,
+    "text": "Słuchaj, do drugiego już nie, no bo format wejścia się nie zgadza."
+  },
+  {
+    "start": 5433.58,
+    "end": 5436.18,
+    "text": "Tak, dziękuję."
+  },
+  {
+    "start": 5436.18,
+    "end": 5441.18,
+    "text": "Ale oczywiście widać, że drugi język też jest nierostrzygalny, tylko trzeba by już pokazać redukcję."
+  },
+  {
+    "start": 5441.18,
+    "end": 5450.52,
+    "text": "Zresztą byłaby to redukcja bardzo łatwa, bo można dopełnienie L1 chociażby zredukować do L2."
+  },
+  {
+    "start": 5450.52,
+    "end": 5470.3,
+    "text": "Mam jeszcze takie pytanie, na dole jest to dopełnienie L2, czyli rozmiar to jakby dopełnienie w przestrzeni sigma gwiazdka, czyli też może się nagle pojawić coś, co nie jest w ogóle maszyną?"
+  },
+  {
+    "start": 5470.3,
+    "end": 5475.3,
+    "text": "Tak, ale jak definiowaliśmy maszynę uniwersalną,"
+  },
+  {
+    "start": 5475.3,
+    "end": 5480.72,
+    "text": "Na tym wykładzie, na którym definiowaliśmy maszynę uniwersalną,"
+  },
+  {
+    "start": 5480.72,
+    "end": 5485.24,
+    "text": "jak zaczęliśmy opowiadać o diagonalizacji Kantora,"
+  },
+  {
+    "start": 5485.24,
+    "end": 5487.54,
+    "text": "to przyjęliśmy sobie taką konwencję,"
+  },
+  {
+    "start": 5487.54,
+    "end": 5491.7,
+    "text": "że każdy napis koduje jakąś maszynę Turinga."
+  },
+  {
+    "start": 5491.7,
+    "end": 5496.46,
+    "text": "Jeśli ten zapis maszyny Turinga jest niezgodny z tym,"
+  },
+  {
+    "start": 5496.46,
+    "end": 5499.22,
+    "text": "jak wejście dla maszyny uniwersalnej,"
+  },
+  {
+    "start": 5499.22,
+    "end": 5502.26,
+    "text": "czy opis tej maszyny sobie ustaliliśmy,"
+  },
+  {
+    "start": 5502.26,
+    "end": 5507.54,
+    "text": "Wtedy mówimy, że to po prostu każdy taki napis kuduje jakąś jedną ustaloną maszynę"
+  },
+  {
+    "start": 5507.54,
+    "end": 5512.84,
+    "text": "robiącą, nie wiem, na przykład wykonującą obliczenia w nieskończoności i jadącą głowicą"
+  },
+  {
+    "start": 5512.84,
+    "end": 5513.76,
+    "text": "na przykład cały czas prawo."
+  },
+  {
+    "start": 5515.4,
+    "end": 5519.54,
+    "text": "Czyli w tym sensie możemy przyjąć, że każdy napis kuduje jakąś maszynę, albo jest to"
+  },
+  {
+    "start": 5519.54,
+    "end": 5525.02,
+    "text": "sensowna maszyna zgodna z naszą konwencją, albo ta taka, a jak składnia jest"
+  },
+  {
+    "start": 5525.02,
+    "end": 5529.26,
+    "text": "niezgodna, to jest to właśnie ta ustalona maszyna, która robi jakąś głupotę."
+  },
+  {
+    "start": 5529.26,
+    "end": 5542.14,
+    "text": "Czyli moglibyśmy tutaj na uproszczenia przyjąć właśnie, że L2, właśnie do pełnienia L2, to jest to samo jakby co L2, bez słowa nie w środku?"
+  },
+  {
+    "start": 5542.14,
+    "end": 5545.32,
+    "text": "Tak."
+  },
+  {
+    "start": 5545.32,
+    "end": 5553.62,
+    "text": "Ok, dziękuję."
+  },
+  {
+    "start": 5553.62,
+    "end": 5555.62,
+    "text": "Wygląda, że więcej pytań nie ma."
+  },
+  {
+    "start": 5555.62,
+    "end": 5559.93,
+    "text": "Wobec czego, dziękuję bardzo i do widzenia."
+  },
+  {
+    "start": 5559.93,
+    "end": 5560.93,
+    "text": "Dziękujemy."
+  },
+  {
+    "start": 5560.93,
+    "end": 5562.93,
+    "text": "Dziękujemy, do widzenia."
+  },
+  {
+    "start": 5562.93,
+    "end": 5563.93,
+    "text": "Do widzenia."
+  }
+]

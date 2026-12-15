@@ -1,0 +1,27 @@
+{
+  "keywords": [
+    "keywords",
+    "zadania",
+    "pytania testowe",
+    "plusy",
+    "zaliczenie",
+    "wykład",
+    "nagrania",
+    "kolokwia",
+    "teoria obliczeń",
+    "teoria złożoności",
+    "alfabet",
+    "język formalny"
+  ],
+  "questions": [
+    "Jakie są zasady zdobywania zaliczenia w tym przedmiocie?",
+    "Czy maszyna Turinga jest kluczowym pojęciem w teorii obliczeń i dlaczego?",
+    "Jakie są kluczowe cechy maszyny Turinga i jak działa?",
+    "Czy maszyna Turinga może rozwiązać wszystkie problemy decyzyjne?",
+    "Jakie są różnice między problemami decyzyjnymi a problemami funkcyjnymi?",
+    "Czy problem factoring-dec jest łatwy do rozwiązania i dlaczego?"
+  ],
+  "source": "model",
+  "model": "qwen2.5:7b-instruct",
+  "ts": 1793709045.3754475
+}

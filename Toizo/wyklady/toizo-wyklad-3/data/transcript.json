@@ -1,0 +1,5532 @@
+[
+  {
+    "start": 0.94,
+    "end": 15.28,
+    "text": "Nagrywanie zostało uruchomione i potrzebujemy nowego Harolda, czy pierwszego Harolda, a w zasadzie będzie to Hermiona, bo będzie to Pani Alicja Janik."
+  },
+  {
+    "start": 16.04,
+    "end": 33.82,
+    "text": "Hermiono, czy jesteś z nami? Pani Alicja Janik. Nie mam odpowiedzi w tym momencie. No to jedna osoba niżej."
+  },
+  {
+    "start": 34.4,
+    "end": 45.43,
+    "text": "Pan Bartłomiej Sromek. Nowy Haroldzie, czy jesteś z nami? Halo? Pan Bartłomiej Sromek."
+  },
+  {
+    "start": 45.43,
+    "end": 58.97,
+    "text": "I tutaj też nie mamy w tym momencie reakcji."
+  },
+  {
+    "start": 59.81,
+    "end": 61.11,
+    "text": "No to jedna osoba jeszcze niżej."
+  },
+  {
+    "start": 61.85,
+    "end": 62.73,
+    "text": "Przepraszam bardzo."
+  },
+  {
+    "start": 63.25,
+    "end": 64.83,
+    "text": "Ja jestem Alicja."
+  },
+  {
+    "start": 65.41,
+    "end": 67.81,
+    "text": "Tak, miałam problem z odciszeniem mikrofonu."
+  },
+  {
+    "start": 68.09,
+    "end": 69.43,
+    "text": "Jasne, okej, świetnie."
+  },
+  {
+    "start": 70.51,
+    "end": 71.51,
+    "text": "Czy była Pani na poprzednim..."
+  },
+  {
+    "start": 71.51,
+    "end": 74.07,
+    "text": "A raczej, w zasadzie jak jest chrmiona, to mówię na ty."
+  },
+  {
+    "start": 74.35,
+    "end": 75.51,
+    "text": "Czy byłaś na poprzednim wykładzie?"
+  },
+  {
+    "start": 76.07,
+    "end": 76.87,
+    "text": "Tak, byłam."
+  },
+  {
+    "start": 77.17,
+    "end": 77.77,
+    "text": "Okej, świetnie."
+  },
+  {
+    "start": 79.59,
+    "end": 82.03,
+    "text": "To przyjmijmy sobie, że na ostatnim wykładzie"
+  },
+  {
+    "start": 82.03,
+    "end": 85.69,
+    "text": "w szczególności mówiliśmy o różnych modelach obliczeń."
+  },
+  {
+    "start": 86.09,
+    "end": 94.09,
+    "text": "czyli mówiliśmy o tezie Turinga Churcha, o tym, że maszyna Turinga jest intuicyjnym pojęciem algorytmu,"
+  },
+  {
+    "start": 94.17,
+    "end": 98.45,
+    "text": "odpowiada mu, ale też pokazywaliśmy sobie, że właśnie maszyna kataśmowa jest równoważna,"
+  },
+  {
+    "start": 98.55,
+    "end": 101.77,
+    "text": "maszyn niezwykłej, maszyna z taśmą nieskończoną w obie strony też."
+  },
+  {
+    "start": 102.89,
+    "end": 108.09,
+    "text": "I w szczególności skończyliśmy na wspomnieniu o czymś takim jak maszyna Turinga z drukarką."
+  },
+  {
+    "start": 108.09,
+    "end": 110.35,
+    "text": "I od tego zaczynamy dzisiaj."
+  },
+  {
+    "start": 110.35,
+    "end": 116.19,
+    "text": "Tak więc zapiszemy sobie, co to jest maszyna Turinga z drukarką i jak działa."
+  },
+  {
+    "start": 119.28,
+    "end": 126.04,
+    "text": "Maszyna Turinga z drukarką."
+  },
+  {
+    "start": 129.03,
+    "end": 133.45,
+    "text": "Natomiast to jest oczywiście taka nazwa handlowa na czas wykładu."
+  },
+  {
+    "start": 134.27,
+    "end": 135.65,
+    "text": "Formalnie to się nazywa enumerator."
+  },
+  {
+    "start": 140.14,
+    "end": 144.0,
+    "text": "I to jest maszyna dwutaśmowa, tylko że te taśmy mają specjalne znaczenie."
+  },
+  {
+    "start": 144.96,
+    "end": 149.96,
+    "text": "Jedna taśm służy do obliczeń, a druga faktycznie będzie tą właśnie drukarką."
+  },
+  {
+    "start": 149.98,
+    "end": 153.6,
+    "text": "i wyjaśnimy sobie, jak to działa."
+  },
+  {
+    "start": 155.12,
+    "end": 157.8,
+    "text": "Mamy jak zwykle jakąś funkcję przejścia, jakiś stan."
+  },
+  {
+    "start": 158.78,
+    "end": 164.02,
+    "text": "Głowica wskazuje na jakąś tam komórkę w pierwszej taśmie."
+  },
+  {
+    "start": 164.76,
+    "end": 166.16,
+    "text": "Możemy powiedzieć, że to jest taśma robocza."
+  },
+  {
+    "start": 168.6,
+    "end": 171.59,
+    "text": "Taśma robocza."
+  },
+  {
+    "start": 172.59,
+    "end": 173.97,
+    "text": "A druga to jest taśma drukarki."
+  },
+  {
+    "start": 175.85,
+    "end": 179.9,
+    "text": "Taśma drukarki."
+  },
+  {
+    "start": 187.08,
+    "end": 188.9,
+    "text": "No i też oczywiście mamy jakąś tam głowicę."
+  },
+  {
+    "start": 188.9,
+    "end": 197.46,
+    "text": "I możemy powiedzieć, że jest to zwyczajna maszyna dwutaśmowa,"
+  },
+  {
+    "start": 197.6,
+    "end": 199.42,
+    "text": "ale oczywiście z pewnymi zastrzeżeniami."
+  },
+  {
+    "start": 200.82,
+    "end": 208.36,
+    "text": "Zwyczajna maszyna dwutaśmowa."
+  },
+  {
+    "start": 214.5,
+    "end": 215.48,
+    "text": "I tak, pierwsza różnica."
+  },
+  {
+    "start": 215.88,
+    "end": 218.24,
+    "text": "Nie mamy stanu akceptującego kończącego."
+  },
+  {
+    "start": 219.48,
+    "end": 230.66,
+    "text": "Czyli nie ma stanu akceptującego ani kończącego."
+  },
+  {
+    "start": 230.66,
+    "end": 239.24,
+    "text": "Za to mamy dodatkowy stan QE, to jest stan wyliczenia."
+  },
+  {
+    "start": 241.1,
+    "end": 259.73,
+    "text": "Ma dodatkowy stan QE, stan wyliczenia."
+  },
+  {
+    "start": 261.13,
+    "end": 267.87,
+    "text": "Czyli enumerator wylicza, mamy ten stan, do tego nam służy, za chwilę opiszemy, jak on działa."
+  },
+  {
+    "start": 267.87,
+    "end": 304.76,
+    "text": "Następnie na drugiej taśmie można wyłącznie zapisywać symbole z alfabetu wejściowego sigma lub nie przesunąć głowicy."
+  },
+  {
+    "start": 304.76,
+    "end": 315.23,
+    "text": "Ten ostatni warunek, czyli innymi słowy na drugiej taśmie,"
+  },
+  {
+    "start": 316.17,
+    "end": 322.71,
+    "text": "no możemy tylko zapisywać jakieś takie symbole z naszego alfabetu wejściowego."
+  },
+  {
+    "start": 322.85,
+    "end": 324.51,
+    "text": "W szczególności nie możemy tam zapisać blanka."
+  },
+  {
+    "start": 325.27,
+    "end": 328.21,
+    "text": "Czyli nie możemy sobie oddzielić jakoś dwóch słów, nic takiego się nie da zrobić."
+  },
+  {
+    "start": 330.27,
+    "end": 332.07,
+    "text": "I teraz kluczowa sprawa."
+  },
+  {
+    "start": 332.07,
+    "end": 362.61,
+    "text": "Gdy enumerator wchodzi w stan wyliczenia, zawartość drugiej taśmy, to jest jakieś słowo nad sigma,"
+  },
+  {
+    "start": 362.61,
+    "end": 382.28,
+    "text": "drugiej taśmy pewne słowo z sigma gwiazdka zostaje wyliczona."
+  },
+  {
+    "start": 384.38,
+    "end": 387.72,
+    "text": "Czyli możemy mówić na przykład o zbiorze słów, które wylicza dany enumerator."
+  },
+  {
+    "start": 387.72,
+    "end": 393.73,
+    "text": "I to będą po prostu wszystkie te, które były wyliczane."
+  },
+  {
+    "start": 394.43,
+    "end": 399.99,
+    "text": "Następnie druga taśma jest mazana i głowica wraca na jej początek."
+  },
+  {
+    "start": 399.99,
+    "end": 419.58,
+    "text": "Druga taśma jest mazana, a głowica wraca na początek."
+  },
+  {
+    "start": 421.92,
+    "end": 429.34,
+    "text": "I teraz kluczowa sprawa dla nas to jest język wyliczany przez dany enumerator."
+  },
+  {
+    "start": 429.34,
+    "end": 438.04,
+    "text": "Możemy powiedzieć, że jeśli e to jest enumerator,"
+  },
+  {
+    "start": 441.39,
+    "end": 455.83,
+    "text": "zapędziłem się, enumerator,"
+  },
+  {
+    "start": 457.94,
+    "end": 466.62,
+    "text": "to le to jest zbiór słów wyliczany przez e."
+  },
+  {
+    "start": 469.14,
+    "end": 480.93,
+    "text": "Zbiór słów wyliczanych przez..."
+  },
+  {
+    "start": 480.93,
+    "end": 484.67,
+    "text": "Czyli innymi słowy, enumerator..."
+  },
+  {
+    "start": 484.67,
+    "end": 490.79,
+    "text": "Aha, zbiór słów wyliczanych przez e uruchomiony na pustym wejściu."
+  },
+  {
+    "start": 493.08,
+    "end": 500.08,
+    "text": "Uruchomiony na pustym wejściu."
+  },
+  {
+    "start": 501.3,
+    "end": 505.52,
+    "text": "Czyli zwykła maszyna Turinga dostaje jakieś słowo wejściowe"
+  },
+  {
+    "start": 505.52,
+    "end": 507.48,
+    "text": "i ma stwierdzić, czy ono należy do języka, czy nie."
+  },
+  {
+    "start": 508.56,
+    "end": 512.24,
+    "text": "Enumerator uruchamiamy z pustym wejściem, czyli nie dajemy mu żadnego słowa"
+  },
+  {
+    "start": 512.24,
+    "end": 517.27,
+    "text": "i on zaczyna wyliczać słowa, czyli on nam mówi na przykład"
+  },
+  {
+    "start": 517.27,
+    "end": 525.27,
+    "text": "to słowo należy do języka, to słowo też należy do języka, po jakimś czasie to kolejne słowo też należy do języka i tak dalej, i tak dalej."
+  },
+  {
+    "start": 525.27,
+    "end": 531.27,
+    "text": "I interesuje nas wyłącznie po prostu zbiór słów, które enumerator faktycznie wyliczy."
+  },
+  {
+    "start": 531.27,
+    "end": 535.27,
+    "text": "Czy to jest, Hermione, jakoś tak z grubsza zrozumiałe?"
+  },
+  {
+    "start": 535.27,
+    "end": 541.43,
+    "text": "Tak, tak."
+  },
+  {
+    "start": 541.43,
+    "end": 543.43,
+    "text": "Okej, świetnie. Przepraszam."
+  },
+  {
+    "start": 543.43,
+    "end": 544.43,
+    "text": "Tak."
+  },
+  {
+    "start": 544.43,
+    "end": 555.43,
+    "text": "Czyli skoro ta maszyna nie ma ani stanu akceptującego, ani stanu kończącego, to zawsze, że tak powiem, się zawieszeń nigdy nie kończy działania."
+  },
+  {
+    "start": 555.43,
+    "end": 568.38,
+    "text": "Tak, można tak przyjąć. I zwróćmy uwagę, że na ogół i tak tego chcemy, no bo jakikolwiek język nieskończony, no musi enumerator działać w nieskończoność, jeśli ma wyliczyć wszystkie jego słowa."
+  },
+  {
+    "start": 568.38,
+    "end": 578.21,
+    "text": "Prawda? Tokolwiek pytał, czy może potwierdzić?"
+  },
+  {
+    "start": 578.21,
+    "end": 580.21,
+    "text": "Tak, tak."
+  },
+  {
+    "start": 580.21,
+    "end": 585.55,
+    "text": "Okej. No i teraz pytanie, co to ma wspólnego z naszymi klasami i obliczeniami do tej pory?"
+  },
+  {
+    "start": 586.41,
+    "end": 590.81,
+    "text": "Okazuje się, że ma całkiem sporo, ponieważ mamy następujące dość fajne twierdzenia,"
+  },
+  {
+    "start": 592.87,
+    "end": 600.72,
+    "text": "a mianowicie możemy powiedzieć, że język L należy do RE wtedy i tylko wtedy,"
+  },
+  {
+    "start": 603.82,
+    "end": 609.38,
+    "text": "gdy istnieje wyliczający go enumerator E."
+  },
+  {
+    "start": 609.38,
+    "end": 626.95,
+    "text": "Czyli gdy istnieje enumerator E, taki, że LE to jest L."
+  },
+  {
+    "start": 629.52,
+    "end": 631.56,
+    "text": "No i dowód."
+  },
+  {
+    "start": 636.22,
+    "end": 637.54,
+    "text": "I teraz pierwsza sprawa."
+  },
+  {
+    "start": 640.06,
+    "end": 647.78,
+    "text": "To jest twierdzenie wtedy i tylko wtedy, czyli musimy je pokazać w obie strony."
+  },
+  {
+    "start": 649.34,
+    "end": 660.04,
+    "text": "Wobec czego najpierw załóżmy, że mamy enumerator i pokażemy sobie maszynę Turinga, która akceptuje ten sam język."
+  },
+  {
+    "start": 660.04,
+    "end": 691.37,
+    "text": "Czyli w pierwszą stronę mamy enumerator E. Chcemy pokazać, że język E należy do RE."
+  },
+  {
+    "start": 691.69,
+    "end": 711.81,
+    "text": "A język L należy do R, to znaczy, że musimy pokazać maszynę Turinga, czyli pokazać maszynę Turinga M taką, że język maszyny M jest równy wyliczanemu językowi."
+  },
+  {
+    "start": 714.11,
+    "end": 719.03,
+    "text": "Czy masz jakiś pomysł, Hermione, jak można by to zrobić? Jakby taka maszyna działała?"
+  },
+  {
+    "start": 719.03,
+    "end": 728.73,
+    "text": "No bo taka maszyna, moglibyśmy to zapisać, powiedzmy, gdybyśmy chcieli zapisać jej kod, to jest maszyna, która dostaje jakieś słowo x na wejściu i coś musi robić."
+  },
+  {
+    "start": 729.93,
+    "end": 732.31,
+    "text": "Czy masz pomysł, co ta maszyna mogłaby robić?"
+  },
+  {
+    "start": 738.0,
+    "end": 744.91,
+    "text": "Musiałabym... nie, nie bardzo, najbliżej."
+  },
+  {
+    "start": 746.25,
+    "end": 752.65,
+    "text": "Jasne. To jest wykład, że tak powiem, na bieżąco, to jest nic dziwnego, że takiego pomysłu może nie być."
+  },
+  {
+    "start": 753.39,
+    "end": 757.73,
+    "text": "Natomiast jak się zastanowimy, to naszym zadaniem jest odpowiedzieć na pytanie,"
+  },
+  {
+    "start": 758.71,
+    "end": 761.09,
+    "text": "czy ten enumerator kiedykolwiek wyliczy słowo x."
+  },
+  {
+    "start": 762.53,
+    "end": 763.49,
+    "text": "Czy z tym się zgadzasz?"
+  },
+  {
+    "start": 765.03,
+    "end": 767.75,
+    "text": "Tak, bo wtedy znaczy, że on znaleźle do języka."
+  },
+  {
+    "start": 768.47,
+    "end": 771.63,
+    "text": "Dokładnie tak. Czyli moglibyśmy sobie na przykład uruchomić ten enumerator."
+  },
+  {
+    "start": 772.37,
+    "end": 776.29,
+    "text": "To jest maszyna dwutaśmowa, ale co z tego wiemy, że wielotaśmowe maszyny możemy symulować."
+  },
+  {
+    "start": 776.69,
+    "end": 779.09,
+    "text": "Czyli moglibyśmy to na przykład zapisać w ten sposób."
+  },
+  {
+    "start": 779.09,
+    "end": 786.86,
+    "text": "for y należące do enumerator"
+  },
+  {
+    "start": 786.86,
+    "end": 789.98,
+    "text": "i przez taki zapis rozumiem,"
+  },
+  {
+    "start": 790.08,
+    "end": 791.96,
+    "text": "że po prostu uruchamiamy sobie ten enumerator,"
+  },
+  {
+    "start": 792.92,
+    "end": 795.4,
+    "text": "symulujemy go i za każdym razem,"
+  },
+  {
+    "start": 795.54,
+    "end": 797.24,
+    "text": "kiedy on nam chce wyliczyć jakieś słowo,"
+  },
+  {
+    "start": 797.24,
+    "end": 799.82,
+    "text": "no to my możemy wykonać ten fragment kodu,"
+  },
+  {
+    "start": 799.92,
+    "end": 800.84,
+    "text": "który jest w pętli for."
+  },
+  {
+    "start": 802.12,
+    "end": 805.06,
+    "text": "No tutaj wystarczy nam, że zrobimy rzecz następującą."
+  },
+  {
+    "start": 805.2,
+    "end": 808.88,
+    "text": "Jeśli akurat wyliczył dokładnie to słowo,"
+  },
+  {
+    "start": 808.88,
+    "end": 811.6,
+    "text": "o które nam chodzi, to akceptujemy."
+  },
+  {
+    "start": 814.29,
+    "end": 817.85,
+    "text": "Wezmę dla porządku, jeśli ktoś chce, to możemy sobie dopisać jeszcze reject na koniec,"
+  },
+  {
+    "start": 817.97,
+    "end": 824.21,
+    "text": "ale zgodnie z tym, co powiedzieliśmy, to w zasadzie enumerator nie powinien nigdy skończyć działania."
+  },
+  {
+    "start": 826.45,
+    "end": 832.99,
+    "text": "I w tym momencie mam nadzieję, że widać, że jeśli tej maszynie damy jakieś słowo,"
+  },
+  {
+    "start": 833.11,
+    "end": 837.55,
+    "text": "które jest wyliczane przez enumerator, no to siłą rzeczy on kiedyś to słowo wyliczy."
+  },
+  {
+    "start": 837.93,
+    "end": 839.03,
+    "text": "No i my wtedy zaakceptujemy."
+  },
+  {
+    "start": 839.03,
+    "end": 845.35,
+    "text": "No a jeśli damy tej maszynie słowo, które do języka nie należy,"
+  },
+  {
+    "start": 846.45,
+    "end": 849.27,
+    "text": "no to nigdy nie będzie wyliczone, zapętlimy się i tyle."
+  },
+  {
+    "start": 850.07,
+    "end": 855.55,
+    "text": "Ewentualnie, jeśli ktoś dopuszcza możliwość, że enumerator skończy jednak działanie,"
+  },
+  {
+    "start": 855.65,
+    "end": 856.77,
+    "text": "no to wtedy odrzucimy wprost."
+  },
+  {
+    "start": 858.47,
+    "end": 860.33,
+    "text": "Czy jest to dla ciebie jasne, Hermiono?"
+  },
+  {
+    "start": 861.09,
+    "end": 861.35,
+    "text": "Tak."
+  },
+  {
+    "start": 863.51,
+    "end": 867.69,
+    "text": "Okej. No to teraz mamy tak naprawdę trudniejsze zadanie."
+  },
+  {
+    "start": 869.03,
+    "end": 874.29,
+    "text": "bo dowód w drugą stronę wymaga trochę kombinowania,"
+  },
+  {
+    "start": 874.69,
+    "end": 876.71,
+    "text": "chociaż jeśli w zasadzie już Państwo mieli ćwiczenia,"
+  },
+  {
+    "start": 876.79,
+    "end": 878.09,
+    "text": "na których dovetailing się pojawił,"
+  },
+  {
+    "start": 879.27,
+    "end": 882.39,
+    "text": "więc jest to trochę mniejszy problem, ale jednak jest."
+  },
+  {
+    "start": 883.43,
+    "end": 884.35,
+    "text": "Czyli krok drugi."
+  },
+  {
+    "start": 885.81,
+    "end": 894.09,
+    "text": "Mamy maszynę, mamy L należące do RE,"
+  },
+  {
+    "start": 894.09,
+    "end": 908.16,
+    "text": "czyli to oznacza, że maszyna Turinga M taka, że język tej maszyny to L"
+  },
+  {
+    "start": 908.16,
+    "end": 922.27,
+    "text": "i chcemy, i szukamy, i szukamy enumeratora wyliczającego L."
+  },
+  {
+    "start": 929.96,
+    "end": 935.14,
+    "text": "OK. I teraz na pierwszy rzut oka wydaje się, że nie jest tak strasznie trudno."
+  },
+  {
+    "start": 935.14,
+    "end": 938.42,
+    "text": "zresztą w ogóle nie jest tak strasznie trudno,"
+  },
+  {
+    "start": 939.34,
+    "end": 944.36,
+    "text": "bo moglibyśmy intuicyjnie robimy enumerator,"
+  },
+  {
+    "start": 944.4,
+    "end": 946.3,
+    "text": "on nie ma wejścia, statuje z wejściem pustym,"
+  },
+  {
+    "start": 946.4,
+    "end": 947.72,
+    "text": "więc nie musimy tam nic pisać,"
+  },
+  {
+    "start": 948.78,
+    "end": 950.14,
+    "text": "i moglibyśmy zrobić rzecz następującą."
+  },
+  {
+    "start": 952.74,
+    "end": 959.76,
+    "text": "Powiedzmy, że for x należące do sigma gwiazdka."
+  },
+  {
+    "start": 960.78,
+    "end": 963.18,
+    "text": "I teraz przez taki zapis ja rozumiem,"
+  },
+  {
+    "start": 963.48,
+    "end": 966.86,
+    "text": "że tak naprawdę generujemy sobie kolejne słowa o kolejnych długościach."
+  },
+  {
+    "start": 967.46,
+    "end": 968.32,
+    "text": "Moglibyśmy to..."
+  },
+  {
+    "start": 968.32,
+    "end": 972.58,
+    "text": "To jest konwencja, że jak piszę for x in sigma gwiazd,"
+  },
+  {
+    "start": 972.64,
+    "end": 976.06,
+    "text": "to po prostu przeglądam wszystkie słowa w kolejności rosnących długości."
+  },
+  {
+    "start": 976.78,
+    "end": 979.32,
+    "text": "Gdybyśmy chcieli, moglibyśmy to zapisać jeszcze bardziej precyzyjnie,"
+  },
+  {
+    "start": 979.32,
+    "end": 985.32,
+    "text": "bo moglibyśmy chociażby zapisać to jako..."
+  },
+  {
+    "start": 985.32,
+    "end": 993.64,
+    "text": "Moglibyśmy to zapisać jako przykład."
+  },
+  {
+    "start": 994.26,
+    "end": 999.36,
+    "text": "For L równe."
+  },
+  {
+    "start": 999.58,
+    "end": 1002.92,
+    "text": "1 do nieskończoności"
+  },
+  {
+    "start": 1002.92,
+    "end": 1007.12,
+    "text": "i 4x należące,"
+  },
+  {
+    "start": 1007.34,
+    "end": 1008.4,
+    "text": "albo nawet od zera,"
+  },
+  {
+    "start": 1008.4,
+    "end": 1013.42,
+    "text": "i 4x należące do sigma długości L."
+  },
+  {
+    "start": 1017.43,
+    "end": 1019.17,
+    "text": "Ale w skrócie wolę pisać,"
+  },
+  {
+    "start": 1019.87,
+    "end": 1022.09,
+    "text": "jak pisze 4x in sigma gwiazdka,"
+  },
+  {
+    "start": 1022.15,
+    "end": 1022.83,
+    "text": "to to mam na myśli."
+  },
+  {
+    "start": 1023.65,
+    "end": 1026.57,
+    "text": "Mam nadzieję, że to kontrowersji nie budzi."
+  },
+  {
+    "start": 1027.41,
+    "end": 1029.43,
+    "text": "I teraz intuicyjnie chciałoby się zrobić"
+  },
+  {
+    "start": 1029.43,
+    "end": 1030.35,
+    "text": "rzecz następującą."
+  },
+  {
+    "start": 1030.35,
+    "end": 1046.38,
+    "text": "Jeśli mx akceptuje, to wylicz, czyli powiedzmy enumerate x."
+  },
+  {
+    "start": 1048.85,
+    "end": 1051.69,
+    "text": "Czyli innymi słowy chciałbym po prostu przeglądać kolejne słowa,"
+  },
+  {
+    "start": 1052.07,
+    "end": 1055.47,
+    "text": "uruchamiać tę maszynę i jak zaakceptuje, to wyliczać."
+  },
+  {
+    "start": 1055.95,
+    "end": 1058.69,
+    "text": "Czy widzisz, Hermione, dlaczego to nie zadziała?"
+  },
+  {
+    "start": 1068.82,
+    "end": 1072.02,
+    "text": "Intuicyjnie wydaje się, że jest w porządku, ale coś jest nie tak."
+  },
+  {
+    "start": 1077.58,
+    "end": 1079.84,
+    "text": "Chodzi o to, że to się nigdy nie skończy."
+  },
+  {
+    "start": 1080.96,
+    "end": 1085.4,
+    "text": "To znaczy, ta pętla zewnętrzna musi się nigdy nie skończyć,"
+  },
+  {
+    "start": 1085.58,
+    "end": 1087.0,
+    "text": "no bo przegląda zbiór nieskończony."
+  },
+  {
+    "start": 1087.64,
+    "end": 1090.32,
+    "text": "Ale problem jest taki, że ten if też się może nie skończyć."
+  },
+  {
+    "start": 1091.58,
+    "end": 1094.2,
+    "text": "Prawda? No bo jeśli masz na m wyłącznie akceptuje swój język,"
+  },
+  {
+    "start": 1094.24,
+    "end": 1096.26,
+    "text": "to możesz się tutaj zawiesić i nigdy nie..."
+  },
+  {
+    "start": 1096.26,
+    "end": 1098.98,
+    "text": "powiedzmy, nie wiem, dojdziemy do słowa na przykład 001"
+  },
+  {
+    "start": 1098.98,
+    "end": 1100.52,
+    "text": "i nigdy nie pójdziemy dalej."
+  },
+  {
+    "start": 1101.68,
+    "end": 1101.92,
+    "text": "Tak."
+  },
+  {
+    "start": 1103.28,
+    "end": 1105.14,
+    "text": "Wobec czego musimy sobie z tym poradzić."
+  },
+  {
+    "start": 1106.7,
+    "end": 1108.22,
+    "text": "I żeby sobie z tym poradzić,"
+  },
+  {
+    "start": 1108.22,
+    "end": 1112.04,
+    "text": "to musimy zastosować tak zwany"
+  },
+  {
+    "start": 1112.04,
+    "end": 1115.42,
+    "text": "dovetailing, czyli coś, co powoduje,"
+  },
+  {
+    "start": 1115.62,
+    "end": 1118.62,
+    "text": "że nie będziemy patrzeć na całe sigma gwiazdkę od razu"
+  },
+  {
+    "start": 1118.62,
+    "end": 1122.18,
+    "text": "i nie będziemy wykonywać całego mx od razu,"
+  },
+  {
+    "start": 1123.0,
+    "end": 1125.58,
+    "text": "tylko będziemy patrzeć na coraz dłuższe"
+  },
+  {
+    "start": 1125.58,
+    "end": 1128.44,
+    "text": "rosnące fragmenty. Tak więc w tym momencie"
+  },
+  {
+    "start": 1128.44,
+    "end": 1134.95,
+    "text": "to zmarzę i to też."
+  },
+  {
+    "start": 1137.8,
+    "end": 1139.84,
+    "text": "Będzie nam to w dużym stopniu potrzebne,"
+  },
+  {
+    "start": 1140.24,
+    "end": 1143.56,
+    "text": "nowe, ale troszkę inaczej napisane."
+  },
+  {
+    "start": 1143.98,
+    "end": 1162.22,
+    "text": "I teraz co zrobię? Najpierw zrobię sobie pętlę for k, powiedzmy, że od 1 do nieskończoności."
+  },
+  {
+    "start": 1162.22,
+    "end": 1176.01,
+    "text": "I teraz, jak mam już zadaną liczbę k, to będę patrzył tylko na słowa do długości k i będę sobie dawał czasu tylko k kroków obliczeń."
+  },
+  {
+    "start": 1176.97,
+    "end": 1181.59,
+    "text": "Czyli teraz zrobię for x należące do"
+  },
+  {
+    "start": 1181.59,
+    "end": 1184.63,
+    "text": "i teraz przez sigma mniejsze lub równe k"
+  },
+  {
+    "start": 1184.63,
+    "end": 1187.13,
+    "text": "rozumiem, że patrzę na wszystkie słowa do długości k"
+  },
+  {
+    "start": 1187.13,
+    "end": 1191.32,
+    "text": "i teraz mój if będzie postaci"
+  },
+  {
+    "start": 1191.32,
+    "end": 1200.76,
+    "text": "jeśli mx akceptuję w k-krokach."
+  },
+  {
+    "start": 1201.16,
+    "end": 1204.64,
+    "text": "W k-krokach, czyli w najwyżej k-krokach."
+  },
+  {
+    "start": 1205.52,
+    "end": 1208.54,
+    "text": "I wtedy dopiero wyliczam moje słowo x."
+  },
+  {
+    "start": 1208.54,
+    "end": 1220.3,
+    "text": "I można by to sobie wyobrazić w ten sposób, że tutaj z jednej strony mam powiedzmy, że długość słów,"
+  },
+  {
+    "start": 1225.75,
+    "end": 1233.81,
+    "text": "tutaj z kolei liczba kroków, które sobie daję na liczba kroków."
+  },
+  {
+    "start": 1233.81,
+    "end": 1238.59,
+    "text": "I teraz dla k równego 1 patrzę tylko na ten fragment."
+  },
+  {
+    "start": 1240.51,
+    "end": 1245.77,
+    "text": "1, 1, 2, 3, 2, 3."
+  },
+  {
+    "start": 1246.03,
+    "end": 1251.27,
+    "text": "Czyli patrzę na słowa do długości 1 i uruchomiam je na jeden krok."
+  },
+  {
+    "start": 1251.61,
+    "end": 1255.03,
+    "text": "Jeśli akurat te słowa długości 1 da się w jednym kroku zaakceptować,"
+  },
+  {
+    "start": 1255.55,
+    "end": 1258.59,
+    "text": "no to świetnie i wyliczę sobie, bo mogę."
+  },
+  {
+    "start": 1258.59,
+    "end": 1262.35,
+    "text": "A jak nie, to patrzę na słowa długości 2."
+  },
+  {
+    "start": 1263.81,
+    "end": 1267.99,
+    "text": "I daję sobie dwa kroki na wykonanie obliczeń."
+  },
+  {
+    "start": 1268.87,
+    "end": 1273.01,
+    "text": "I teraz wykonuję te, zastanawiam się nad tym fragmentem."
+  },
+  {
+    "start": 1273.43,
+    "end": 1276.77,
+    "text": "Czyli patrzę na wszystkie słowa długości 2 i mam dwa kroki obliczeń."
+  },
+  {
+    "start": 1277.55,
+    "end": 1280.97,
+    "text": "No i znowu, jeśli jakieś słowo mi się uda wyliczyć w tym czasie, no to świetnie,"
+  },
+  {
+    "start": 1280.97,
+    "end": 1290.73,
+    "text": "jak nie, to nie szkodzi, idę potem, patrzę na ten obszar długości 2, długości 3"
+  },
+  {
+    "start": 1290.73,
+    "end": 1297.19,
+    "text": "i w ten sposób patrzę na coraz dłuższe słowa i mam coraz więcej czasu na obliczenia."
+  },
+  {
+    "start": 1298.81,
+    "end": 1304.41,
+    "text": "I teraz zwróćmy uwagę, że jeśli moja maszyna akceptuje pewne słowo,"
+  },
+  {
+    "start": 1304.41,
+    "end": 1310.43,
+    "text": "powiedzmy, nazwijmy je Y, to w pewnym momencie K będzie wystarczająco duże,"
+  },
+  {
+    "start": 1310.99,
+    "end": 1313.73,
+    "text": "żeby ta maszyna w ogóle to Y rozważyła w pętli wewnętrznej."
+  },
+  {
+    "start": 1314.41,
+    "end": 1319.01,
+    "text": "Czyli jak K przekroczy długość Y, to zacznę w ogóle w tej wewnętrznej pętli"
+  },
+  {
+    "start": 1319.01,
+    "end": 1320.35,
+    "text": "na to słowo Y patrzeć."
+  },
+  {
+    "start": 1320.73,
+    "end": 1332.51,
+    "text": "I co więcej, jak k jeszcze bardziej potencjalnie urośnie, to będę miał dość dużo kroków w symulacji, że maszyna m, y zaakceptuje."
+  },
+  {
+    "start": 1332.93,
+    "end": 1334.85,
+    "text": "No i wtedy ja tego y wyliczę."
+  },
+  {
+    "start": 1336.15,
+    "end": 1342.79,
+    "text": "Czyli każde słowo, które jest akceptowane przez moją maszynę m, zostanie w pewnym momencie wyliczone."
+  },
+  {
+    "start": 1342.79,
+    "end": 1360.41,
+    "text": "Ale jednocześnie jest także oczywiste, że jeśli jakieś słowo nie jest akceptowane przez maszynę M, no to też mój enumerator nigdy go nie wyliczy, no bo wyliczam tylko te słowa, na które mam w ręce dowód, że maszyna M je akceptuje."
+  },
+  {
+    "start": 1361.53,
+    "end": 1364.39,
+    "text": "Czy to rozumowanie stało się dla Ciebie, Hermiano, jasne?"
+  },
+  {
+    "start": 1364.89,
+    "end": 1365.93,
+    "text": "Tak, jak najbardziej."
+  },
+  {
+    "start": 1365.93,
+    "end": 1373.93,
+    "text": "Świetnie. W takim razie poproszę Cię o niewielką liczbę całkowitą."
+  },
+  {
+    "start": 1373.93,
+    "end": 1375.93,
+    "text": "Trzy."
+  },
+  {
+    "start": 1375.93,
+    "end": 1381.93,
+    "text": "Ok, to będzie rzut w dół. Trzy pozycje w dół."
+  },
+  {
+    "start": 1381.93,
+    "end": 1391.39,
+    "text": "To jest Pan Cezary Szczepanek. Jesteś nowym Haroldem. Czy jesteś z nami?"
+  },
+  {
+    "start": 1391.39,
+    "end": 1393.39,
+    "text": "Tak, jestem w Słaźmie."
+  },
+  {
+    "start": 1393.39,
+    "end": 1395.39,
+    "text": "Czy dla Ciebie to rozmowanie też było jasne?"
+  },
+  {
+    "start": 1395.39,
+    "end": 1397.39,
+    "text": "No tak."
+  },
+  {
+    "start": 1397.39,
+    "end": 1427.24,
+    "text": "Świetnie. To w takim razie o enumeratorach jest jeszcze jedno fajne twierdzenie dotyczące enumeratorów, a mianowicie mamy następujące twierdzenie, bo na razie scharakteryzowaliśmy klasę RE przy pomocy enumeratorów, okazuje się, że klasę języków rozstrzygalnych też się da wyrazić przy pomocy enumeratorów."
+  },
+  {
+    "start": 1428.64,
+    "end": 1470.77,
+    "text": "A mianowicie język L jest rozstrzygalny, czyli należy do R wtedy i tylko wtedy, gdy istnieje enumerator wyliczający słowa w kolejności niemalejących długości."
+  },
+  {
+    "start": 1476.11,
+    "end": 1483.11,
+    "text": "Czyli innymi słowy, jeśli taki enumerator wyliczy np. słowo długości 7,"
+  },
+  {
+    "start": 1483.11,
+    "end": 1490.11,
+    "text": "to nie może już wyliczyć żadnego słowa długości 6, no bo to by było malejące."
+  },
+  {
+    "start": 1490.11,
+    "end": 1494.11,
+    "text": "Ale jak wyliczy sobie jakieś słowo długości 7, to może albo wyliczyć kolejne słowo długości 7,"
+  },
+  {
+    "start": 1494.11,
+    "end": 1500.11,
+    "text": "albo nawet to samo słowo długości 7, ale koniec końców pewnie jakieś dłuższe słowa"
+  },
+  {
+    "start": 1500.11,
+    "end": 1503.11,
+    "text": "też zacznie wyliczać i tak musi działać."
+  },
+  {
+    "start": 1503.11,
+    "end": 1508.49,
+    "text": "Jeśli mamy taki enumerator, to wiadomo, że wyliczany przez niego język"
+  },
+  {
+    "start": 1508.49,
+    "end": 1512.59,
+    "text": "jest rozstrzygalny. Tego twierdzenia nie będziemy dowodzić na wykładzie,"
+  },
+  {
+    "start": 1512.69,
+    "end": 1516.69,
+    "text": "to jest część ćwiczeń, więc w szczególności jeśli ktoś chce się"
+  },
+  {
+    "start": 1516.69,
+    "end": 1521.85,
+    "text": "przygotować do ćwiczeń, to może sobie to samemu w domu udowodnić."
+  },
+  {
+    "start": 1525.14,
+    "end": 1528.42,
+    "text": "Czy samo brzmienie twierdzenia jest, Harardzie, dla ciebie jasne?"
+  },
+  {
+    "start": 1530.22,
+    "end": 1530.88,
+    "text": "No tak."
+  },
+  {
+    "start": 1530.88,
+    "end": 1533.42,
+    "text": "świetnie"
+  },
+  {
+    "start": 1533.42,
+    "end": 1535.94,
+    "text": "to teraz na szybko"
+  },
+  {
+    "start": 1535.94,
+    "end": 1537.94,
+    "text": "jeszcze tak kończąc"
+  },
+  {
+    "start": 1537.94,
+    "end": 1540.0,
+    "text": "powiedzmy temat"
+  },
+  {
+    "start": 1540.0,
+    "end": 1541.96,
+    "text": "tutaj nawet nie kończąc, bo aż tak wiele"
+  },
+  {
+    "start": 1541.96,
+    "end": 1542.96,
+    "text": "nie mówiliśmy na ten temat"
+  },
+  {
+    "start": 1542.96,
+    "end": 1546.12,
+    "text": "natomiast powiemy sobie jeszcze"
+  },
+  {
+    "start": 1546.12,
+    "end": 1547.3,
+    "text": "o kilku własnościach"
+  },
+  {
+    "start": 1547.3,
+    "end": 1549.18,
+    "text": "klas"
+  },
+  {
+    "start": 1549.18,
+    "end": 1551.16,
+    "text": "R i RE"
+  },
+  {
+    "start": 1551.16,
+    "end": 1554.04,
+    "text": "własności R, RE"
+  },
+  {
+    "start": 1554.04,
+    "end": 1556.22,
+    "text": "i w zasadzie"
+  },
+  {
+    "start": 1556.22,
+    "end": 1557.08,
+    "text": "K, RE też"
+  },
+  {
+    "start": 1557.08,
+    "end": 1560.04,
+    "text": "więc przede wszystkim"
+  },
+  {
+    "start": 1560.04,
+    "end": 1563.72,
+    "text": "wiemy, że klasy są zamknięte ze względu na podstawowe operacje,"
+  },
+  {
+    "start": 1564.6,
+    "end": 1568.68,
+    "text": "czyli wiemy, że jeśli AB należą do RE,"
+  },
+  {
+    "start": 1570.6,
+    "end": 1574.1,
+    "text": "to z tego wynika, że A suma B należą do RE"
+  },
+  {
+    "start": 1574.1,
+    "end": 1576.46,
+    "text": "i to też na większości ćwiczeń już pewnie było."
+  },
+  {
+    "start": 1577.68,
+    "end": 1581.12,
+    "text": "A przecięte z B też należą do RE."
+  },
+  {
+    "start": 1581.12,
+    "end": 1588.76,
+    "text": "Co więcej, konkatenacja A i B też należą do RE"
+  },
+  {
+    "start": 1588.76,
+    "end": 1592.98,
+    "text": "oraz gwiazdka klina także należy do RE."
+  },
+  {
+    "start": 1595.64,
+    "end": 1601.06,
+    "text": "I teraz to samo zachodzi dla R oraz KRE,"
+  },
+  {
+    "start": 1603.66,
+    "end": 1616.73,
+    "text": "czyli to samo zachodzi dla R i KRE."
+  },
+  {
+    "start": 1616.73,
+    "end": 1622.11,
+    "text": "Czyli jeśli AB są w R, to A gwiazdka należy do R,"
+  },
+  {
+    "start": 1622.41,
+    "end": 1624.11,
+    "text": "konkadenacja jest w R itd."
+  },
+  {
+    "start": 1624.11,
+    "end": 1643.99,
+    "text": "Natomiast tylko dla klasy R zachodzi domknięcie ze względu na dopełnienie, czyli jeśli A należy do R, jeśli jest rozstrzygalne, to z tego wynika, że dopełnienie także należy do R, także jest rozstrzygalne."
+  },
+  {
+    "start": 1644.07,
+    "end": 1645.11,
+    "text": "Czy widzisz dlaczego, Haroldzie?"
+  },
+  {
+    "start": 1650.24,
+    "end": 1651.2,
+    "text": "Chyba nie."
+  },
+  {
+    "start": 1651.2,
+    "end": 1674.38,
+    "text": "Dlatego, że jak mamy język rozstrzygalny, czyli istnieje jakaś maszyna, która zawsze kończy działanie na każdym słowie, no to teraz wystarczy, że zamienimy w tej maszynie stan akceptujący i odrzucający, no i ona teraz będzie dalej kończyć działanie na każdym słowie, ale będzie akceptować dopełnienie. Czy to widać?"
+  },
+  {
+    "start": 1675.52,
+    "end": 1676.36,
+    "text": "Tak, rozumiem."
+  },
+  {
+    "start": 1676.36,
+    "end": 1702.52,
+    "text": "Natomiast jeśli weźmiemy tylko język z RE, no to jeśli wyobrazimy sobie, że mamy R, tutaj mamy RE, czyli jeśli weźmiemy taki język rozstrzygalny, to jego dopełnienie też będzie w R."
+  },
+  {
+    "start": 1702.52,
+    "end": 1706.58,
+    "text": "Natomiast jeśli weźmiemy sobie tutaj jakiś język, powiedzmy, w tym miejscu,"
+  },
+  {
+    "start": 1707.56,
+    "end": 1712.52,
+    "text": "to jego dopełnienie wyląduje nam w kore w tym miejscu."
+  },
+  {
+    "start": 1713.76,
+    "end": 1720.5,
+    "text": "I nie może się zdarzyć tak, że na przykład dopełnienie też będzie gdzieś tutaj."
+  },
+  {
+    "start": 1722.4,
+    "end": 1724.38,
+    "text": "I to można sobie nawet formalnie udowodnić."
+  },
+  {
+    "start": 1724.66,
+    "end": 1727.32,
+    "text": "Na niektórych ćwiczeniach pewnie to się stało, na niektórych się pewnie stanie."
+  },
+  {
+    "start": 1728.34,
+    "end": 1730.98,
+    "text": "A mianowicie mamy twierdzenie."
+  },
+  {
+    "start": 1732.52,
+    "end": 1736.74,
+    "text": "które mówi rzecz następującą."
+  },
+  {
+    "start": 1738.06,
+    "end": 1745.36,
+    "text": "Klasa R jest równa RE przeciętemu z ko-RE,"
+  },
+  {
+    "start": 1745.36,
+    "end": 1752.06,
+    "text": "a dowodzi się to dokładnie w ten sposób,"
+  },
+  {
+    "start": 1752.36,
+    "end": 1763.48,
+    "text": "że jeśli L oraz L dopełnione należą do RE,"
+  },
+  {
+    "start": 1766.07,
+    "end": 1770.86,
+    "text": "to L tak naprawdę jest rozstrzygalne."
+  },
+  {
+    "start": 1770.86,
+    "end": 1776.28,
+    "text": "Bo okazuje się, że jak mamy obie te maszyny akceptujące L oraz dopełnienie L,"
+  },
+  {
+    "start": 1776.58,
+    "end": 1780.7,
+    "text": "możemy je uruchomić obie naraz, tudzież właśnie używając Dovetailingu,"
+  },
+  {
+    "start": 1780.78,
+    "end": 1785.46,
+    "text": "o którym przed chwilą mówiliśmy i w wyniku tego powstanie nam."
+  },
+  {
+    "start": 1786.94,
+    "end": 1789.02,
+    "text": "Będzie maszyna, która zawsze kończy działanie,"
+  },
+  {
+    "start": 1789.34,
+    "end": 1794.18,
+    "text": "no bo albo ta maszyna akceptująca L, albo maszyna akceptująca dopełnienie L"
+  },
+  {
+    "start": 1794.18,
+    "end": 1796.84,
+    "text": "zakończy działanie i będziemy odpowiednio wiedzieli,"
+  },
+  {
+    "start": 1796.84,
+    "end": 1801.12,
+    "text": "czy słowo należy do języka L, czy też nie."
+  },
+  {
+    "start": 1801.78,
+    "end": 1802.96,
+    "text": "Czy to było jasne, Haroldzie?"
+  },
+  {
+    "start": 1804.18,
+    "end": 1804.46,
+    "text": "Tak."
+  },
+  {
+    "start": 1805.68,
+    "end": 1807.72,
+    "text": "I teraz konsekwencją tego twierdzenia jest to,"
+  },
+  {
+    "start": 1807.78,
+    "end": 1809.54,
+    "text": "że nasz rysunek tutaj jest trochę nieprecyzyjny."
+  },
+  {
+    "start": 1810.2,
+    "end": 1812.08,
+    "text": "To możemy zmazać i tak naprawdę wiemy,"
+  },
+  {
+    "start": 1813.46,
+    "end": 1825.1,
+    "text": "że R to jest dokładnie nasze przecięcie RE i KRE."
+  },
+  {
+    "start": 1825.1,
+    "end": 1830.9,
+    "text": "Czyli tutaj nie ma niczego, co by było w RE przecięte z KRE,"
+  },
+  {
+    "start": 1831.0,
+    "end": 1832.38,
+    "text": "ale nierozstrzygalne."
+  },
+  {
+    "start": 1834.1,
+    "end": 1834.44,
+    "text": "Okej."
+  },
+  {
+    "start": 1835.66,
+    "end": 1837.68,
+    "text": "I to nam zamyka"
+  },
+  {
+    "start": 1837.68,
+    "end": 1840.16,
+    "text": "jeden taki wstęp"
+  },
+  {
+    "start": 1840.16,
+    "end": 1841.52,
+    "text": "zupełnie do"
+  },
+  {
+    "start": 1841.52,
+    "end": 1843.78,
+    "text": "omawiania maszyn Turinga."
+  },
+  {
+    "start": 1845.46,
+    "end": 1847.76,
+    "text": "A chcemy przejść do tematu następnego."
+  },
+  {
+    "start": 1848.62,
+    "end": 1849.76,
+    "text": "Czy tutaj będziesz"
+  },
+  {
+    "start": 1849.76,
+    "end": 1851.62,
+    "text": "Haroldzie dalej Haroldem, czy chcesz dokonać zmiany?"
+  },
+  {
+    "start": 1854.12,
+    "end": 1855.4,
+    "text": "Możemy dokonać zmiany."
+  },
+  {
+    "start": 1856.32,
+    "end": 1857.56,
+    "text": "Dobrze, to poproszę o jakąś"
+  },
+  {
+    "start": 1857.56,
+    "end": 1858.26,
+    "text": "liczbę naturalną."
+  },
+  {
+    "start": 1859.58,
+    "end": 1860.08,
+    "text": "Cztery."
+  },
+  {
+    "start": 1862.76,
+    "end": 1864.08,
+    "text": "I też to będzie rzut w dół."
+  },
+  {
+    "start": 1864.66,
+    "end": 1866.52,
+    "text": "Cztery. Raz, dwa,"
+  },
+  {
+    "start": 1866.84,
+    "end": 1868.36,
+    "text": "trzy. Cztery. Pan Jakub Krupa."
+  },
+  {
+    "start": 1868.66,
+    "end": 1869.76,
+    "text": "Nowy Haraldzie, czy jesteś z nami?"
+  },
+  {
+    "start": 1876.36,
+    "end": 1877.08,
+    "text": "Pan Jakub Krupa."
+  },
+  {
+    "start": 1878.04,
+    "end": 1880.08,
+    "text": "Coś mi tutaj wyświetla, jakby"
+  },
+  {
+    "start": 1880.08,
+    "end": 1881.88,
+    "text": "mikrofon był włączony, ale nic nie słyszę."
+  },
+  {
+    "start": 1888.66,
+    "end": 1890.14,
+    "text": "Dobrze. Jakieś problemy techniczne,"
+  },
+  {
+    "start": 1890.44,
+    "end": 1891.32,
+    "text": "to krok dalej."
+  },
+  {
+    "start": 1892.02,
+    "end": 1893.2,
+    "text": "Pan Jakub Wieliczko,"
+  },
+  {
+    "start": 1893.92,
+    "end": 1896.38,
+    "text": "czy jesteś z nami? Nowy Haraldzie?"
+  },
+  {
+    "start": 1896.38,
+    "end": 1897.86,
+    "text": "No bo jeszcze nowszy Haraldzie."
+  },
+  {
+    "start": 1898.62,
+    "end": 1899.24,
+    "text": "Okej, świetnie."
+  },
+  {
+    "start": 1900.62,
+    "end": 1902.18,
+    "text": "Dobrze. No to działamy dalej."
+  },
+  {
+    "start": 1903.4,
+    "end": 1904.44,
+    "text": "I teraz"
+  },
+  {
+    "start": 1904.44,
+    "end": 1910.26,
+    "text": "sprzedami jest niestety, znaczy w jakimś sensie coś nudnego, co jednak było przełomem"
+  },
+  {
+    "start": 1910.26,
+    "end": 1916.38,
+    "text": "w tym, jak ludzie myśleli w ogóle o jakkolwiek maszynach."
+  },
+  {
+    "start": 1917.5,
+    "end": 1922.26,
+    "text": "Widzicie, temat, który mamy, to jest uniwersalna maszyna Turinga."
+  },
+  {
+    "start": 1924.5,
+    "end": 1932.22,
+    "text": "Uniwersalna maszyna Turinga."
+  },
+  {
+    "start": 1932.22,
+    "end": 1950.16,
+    "text": "I jest to pomysł o tyle przełomowy, że, znaczy oczywiście z jakąś tam precyzją pewną, bo rzadko kiedy jakiś pomysł pojawia się dokładnie tylko w jednym miejscu, to oczywiście wcześniej jakieś tam różne tego typu pomysły istniały."
+  },
+  {
+    "start": 1951.0,
+    "end": 1958.5,
+    "text": "Natomiast generalnie rzecz biorąc, wcześniej, kiedy tworzono jakąś maszynę,"
+  },
+  {
+    "start": 1958.5,
+    "end": 1960.82,
+    "text": "nie mówię tutaj o maszynie Turinga, tylko o maszynie w ogóle,"
+  },
+  {
+    "start": 1961.0,
+    "end": 1965.8,
+    "text": "po prostu o urządzeniu, które coś robi, to miało ono dobrze zdefiniowany cel."
+  },
+  {
+    "start": 1966.02,
+    "end": 1969.84,
+    "text": "Czyli tworzono maszynę, która, nie wiem, maszyna do pisania, maszyna szwalnicza,"
+  },
+  {
+    "start": 1970.38,
+    "end": 1975.56,
+    "text": "nie wiem, armata, miała po prostu dobrze określony swój cel"
+  },
+  {
+    "start": 1975.56,
+    "end": 1978.34,
+    "text": "i wykonywała, z grubsza rzecz biorąc, jedno zadanie,"
+  },
+  {
+    "start": 1978.34,
+    "end": 1980.9,
+    "text": "Jakkolwiek ono by nie było generalne."
+  },
+  {
+    "start": 1982.34,
+    "end": 1992.64,
+    "text": "I w pewnym momencie Turing wymyślił sobie, że w zasadzie maszyna Turinga może wykonywać dowolne obliczenia."
+  },
+  {
+    "start": 1993.3,
+    "end": 2002.9,
+    "text": "Czyli mamy tę maszynę, która coś tam robi, ale można jej program zapisać tak, żeby ona była w stanie wykonywać program innych maszyn."
+  },
+  {
+    "start": 2002.9,
+    "end": 2009.9,
+    "text": "Czyli innymi słowy coś, co dla nas jest trywialne, bo jest to po prostu komputer z programem w pamięci."
+  },
+  {
+    "start": 2009.9,
+    "end": 2015.9,
+    "text": "Natomiast wtedy to była jednak dość rewolucyjna myśl, a żeby ją zrealizować,"
+  },
+  {
+    "start": 2015.9,
+    "end": 2023.9,
+    "text": "to musimy być w stanie w ogóle zapisać w jakimś języku opis maszyny."
+  },
+  {
+    "start": 2023.9,
+    "end": 2041.82,
+    "text": "Więc jeśli mamy jakąś maszynę Turinga powiedzmy M, sigma, gamma, zbiór stanów, funkcja przejścia, stan startowy, akceptujący, odwrócający i urywany przez maszynę blank."
+  },
+  {
+    "start": 2041.82,
+    "end": 2044.26,
+    "text": "i na przykład ustalmy sobie,"
+  },
+  {
+    "start": 2045.14,
+    "end": 2045.74,
+    "text": "ustalamy."
+  },
+  {
+    "start": 2046.98,
+    "end": 2048.48,
+    "text": "Tutaj dla wygody ustalę, żeby"
+  },
+  {
+    "start": 2048.48,
+    "end": 2050.34,
+    "text": "nasz alfabet wejściowy sigma"
+  },
+  {
+    "start": 2050.34,
+    "end": 2052.58,
+    "text": "to było 0, 1"
+  },
+  {
+    "start": 2052.58,
+    "end": 2054.38,
+    "text": "i hash."
+  },
+  {
+    "start": 2055.18,
+    "end": 2056.44,
+    "text": "Mógłbym tego hasza nie używać,"
+  },
+  {
+    "start": 2056.58,
+    "end": 2058.36,
+    "text": "tylko kodować wszystko zerami, jedynkami,"
+  },
+  {
+    "start": 2058.48,
+    "end": 2059.52,
+    "text": "tylko byłoby mi niewygodnie."
+  },
+  {
+    "start": 2060.3,
+    "end": 2061.9,
+    "text": "Więc tak zrobię."
+  },
+  {
+    "start": 2062.8,
+    "end": 2064.5,
+    "text": "I teraz chcę wymyślić,"
+  },
+  {
+    "start": 2064.5,
+    "end": 2065.82,
+    "text": "jak taką maszynę M"
+  },
+  {
+    "start": 2065.82,
+    "end": 2068.58,
+    "text": "dla ustalonego sigma zakodować."
+  },
+  {
+    "start": 2069.32,
+    "end": 2070.52,
+    "text": "Czyli tworzę"
+  },
+  {
+    "start": 2070.52,
+    "end": 2074.11,
+    "text": "kodowanie. I teraz"
+  },
+  {
+    "start": 2074.11,
+    "end": 2076.39,
+    "text": "tak. Powiem, że kodowanie"
+  },
+  {
+    "start": 2076.39,
+    "end": 2078.31,
+    "text": "alfabetu"
+  },
+  {
+    "start": 2078.31,
+    "end": 2078.77,
+    "text": "roboczego"
+  },
+  {
+    "start": 2078.77,
+    "end": 2083.26,
+    "text": "to będzie po prostu zakodowana"
+  },
+  {
+    "start": 2083.26,
+    "end": 2087.0,
+    "text": "długość tego alfabetu"
+  },
+  {
+    "start": 2087.0,
+    "end": 2089.18,
+    "text": "roboczego, czyli zapisany"
+  },
+  {
+    "start": 2089.18,
+    "end": 2093.01,
+    "text": "binarnie długość"
+  },
+  {
+    "start": 2093.01,
+    "end": 2095.21,
+    "text": "liczba symboli w alfabecie roboczym."
+  },
+  {
+    "start": 2097.31,
+    "end": 2100.98,
+    "text": "Jak to wszystko ma działać"
+  },
+  {
+    "start": 2100.98,
+    "end": 2102.86,
+    "text": "razem, to dopiero stanie się tak..."
+  },
+  {
+    "start": 2102.86,
+    "end": 2105.02,
+    "text": "Myślę, że"
+  },
+  {
+    "start": 2105.02,
+    "end": 2107.04,
+    "text": "to dopiero na końcu będzie złu przejasne."
+  },
+  {
+    "start": 2107.18,
+    "end": 2108.7,
+    "text": "Nie pytam się..."
+  },
+  {
+    "start": 2108.7,
+    "end": 2114.0,
+    "text": "Nie pytam Cię teraz, Haroldzie, czy jest to jasne, ale oczywiście jakbyś miał jakieś uwagi, to mówię."
+  },
+  {
+    "start": 2115.06,
+    "end": 2119.56,
+    "text": "Teraz chcę zakodować zbiór stanów w ten sposób, że też powiem sobie, ile tych stanów jest,"
+  },
+  {
+    "start": 2119.76,
+    "end": 2123.9,
+    "text": "bo ich konkretne nazwy będą dla mnie ważne tylko później."
+  },
+  {
+    "start": 2125.5,
+    "end": 2132.76,
+    "text": "Czyli jest to też po prostu liczba binarna określająca liczność zbioru stanów."
+  },
+  {
+    "start": 2132.76,
+    "end": 2139.4,
+    "text": "i to oznacza tak naprawdę, że wyobrażam sobie, że mój zbiór stanów"
+  },
+  {
+    "start": 2139.4,
+    "end": 2147.48,
+    "text": "to jest jakieś tam 0, 1, 2 i tak dalej, do jakiegoś tam,"
+  },
+  {
+    "start": 2149.76,
+    "end": 2153.4,
+    "text": "niech to będzie nawet mogę zapisać jako liczność zbioru stanów minus 1,"
+  },
+  {
+    "start": 2153.4,
+    "end": 2156.7,
+    "text": "czyli że po prostu zbiór stanów to są kolejne liczby naturalne"
+  },
+  {
+    "start": 2156.7,
+    "end": 2161.44,
+    "text": "i mogę sobie na przykład przyjąć konwencję, że stan startowy ma numer 0,"
+  },
+  {
+    "start": 2162.34,
+    "end": 2164.6,
+    "text": "Stan akceptujący ma numer 1."
+  },
+  {
+    "start": 2166.38,
+    "end": 2170.06,
+    "text": "Stan odrzucający ma numer 2."
+  },
+  {
+    "start": 2171.68,
+    "end": 2174.08,
+    "text": "Nie stało się tutaj nic specjalnie trudnego,"
+  },
+  {
+    "start": 2175.26,
+    "end": 2176.1,
+    "text": "Haroldzie, mam nadzieję."
+  },
+  {
+    "start": 2176.96,
+    "end": 2178.8,
+    "text": "Czy mam nadzieję, że jest to dla ciebie jasne?"
+  },
+  {
+    "start": 2179.46,
+    "end": 2180.52,
+    "text": "Tak, tak, jest okej."
+  },
+  {
+    "start": 2181.52,
+    "end": 2184.18,
+    "text": "I zresztą na podobnej zasadzie mogę sobie"
+  },
+  {
+    "start": 2184.18,
+    "end": 2187.42,
+    "text": "oczywiście też kolejne symbole z delta"
+  },
+  {
+    "start": 2187.42,
+    "end": 2188.48,
+    "text": "jakoś tam nazwać."
+  },
+  {
+    "start": 2188.48,
+    "end": 2217.45,
+    "text": "I teraz rzecz kolejna. Mogę powiedzieć, że jeśli funkcja przejścia dla pewnego stanu Q oraz symbolu A daje mi nowy stan Q', jakiś symbol B i powiedzmy M ruch strzałką, gdzie M jest odpowiednio w lewo lub w prawo,"
+  },
+  {
+    "start": 2217.45,
+    "end": 2228.14,
+    "text": "to mogę powiedzieć, że zakodowane delta QA"
+  },
+  {
+    "start": 2228.14,
+    "end": 2231.36,
+    "text": "mogę sobie wyobrazić następująco."
+  },
+  {
+    "start": 2232.52,
+    "end": 2234.26,
+    "text": "Będzie to napis, który się zaczyna od hasha,"
+  },
+  {
+    "start": 2235.74,
+    "end": 2237.32,
+    "text": "zakodowanego numeru stanu Q,"
+  },
+  {
+    "start": 2240.9,
+    "end": 2242.32,
+    "text": "zakodowanego symbolu B,"
+  },
+  {
+    "start": 2243.46,
+    "end": 2245.48,
+    "text": "ale raczej A w tym miejscu,"
+  },
+  {
+    "start": 2245.48,
+    "end": 2258.5,
+    "text": "No i potem po kolei zakodowane te wszystkie elementy M."
+  },
+  {
+    "start": 2260.5,
+    "end": 2266.74,
+    "text": "Kodowanie M to jest na przykład 0 dla ruchu w lewo i na przykład 1 dla ruchu w prawo."
+  },
+  {
+    "start": 2267.64,
+    "end": 2270.82,
+    "text": "Prawda? To chyba też nie budzi żadnych wątpliwości, prawda?"
+  },
+  {
+    "start": 2273.0,
+    "end": 2274.24,
+    "text": "Tak, tak, jest okej."
+  },
+  {
+    "start": 2274.24,
+    "end": 2294.45,
+    "text": "No i podobnie mogę powiedzieć, że teraz zakodowane całe delta, to jest po prostu ciąg zakodowanych napisów w postaci, powiedzmy, że zaczynam od hasza, mam zakodowane delta, albo nawet korzystając z naszej konwencji,"
+  },
+  {
+    "start": 2294.45,
+    "end": 2297.51,
+    "text": "to mógłbym wręcz"
+  },
+  {
+    "start": 2297.51,
+    "end": 2303.57,
+    "text": "powiedzieć, że jest to zero"
+  },
+  {
+    "start": 2303.57,
+    "end": 2305.23,
+    "text": "i jakiś tam"
+  },
+  {
+    "start": 2305.23,
+    "end": 2311.48,
+    "text": "zastanawiam się, no nie, a niech będzie tam"
+  },
+  {
+    "start": 2311.48,
+    "end": 2319.69,
+    "text": "jakiś a, jeden, a"
+  },
+  {
+    "start": 2319.69,
+    "end": 2325.62,
+    "text": "i tak dalej, aż do jakiegoś tam"
+  },
+  {
+    "start": 2325.62,
+    "end": 2327.72,
+    "text": "zakodowanego delta"
+  },
+  {
+    "start": 2327.72,
+    "end": 2333.2,
+    "text": "liczba stanów minus jeden"
+  },
+  {
+    "start": 2333.2,
+    "end": 2337.74,
+    "text": "nie wiem, obrazowo zapiszę z, że chodzi mi o ostatni symbol"
+  },
+  {
+    "start": 2337.74,
+    "end": 2341.62,
+    "text": "teraz mam nadzieję, że sama idea jest jasna"
+  },
+  {
+    "start": 2341.62,
+    "end": 2343.68,
+    "text": "i tego hasza na końcu akurat też nie będę dawał"
+  },
+  {
+    "start": 2343.68,
+    "end": 2345.2,
+    "text": "no bo nie, bo co mi tam"
+  },
+  {
+    "start": 2345.2,
+    "end": 2346.94,
+    "text": "nie jest mi potrzebne"
+  },
+  {
+    "start": 2346.94,
+    "end": 2348.08,
+    "text": "akurat w tym momencie"
+  },
+  {
+    "start": 2348.08,
+    "end": 2351.4,
+    "text": "no teraz sama idea chyba też jest jasna"
+  },
+  {
+    "start": 2351.4,
+    "end": 2353.48,
+    "text": "po prostu zapisujemy po kolei rozkazy maszyny"
+  },
+  {
+    "start": 2353.48,
+    "end": 2355.5,
+    "text": "Turinga oddzielone"
+  },
+  {
+    "start": 2355.5,
+    "end": 2356.44,
+    "text": "od siebie haszami"
+  },
+  {
+    "start": 2356.44,
+    "end": 2359.38,
+    "text": "to chyba też nie budzi specjalnie"
+  },
+  {
+    "start": 2359.38,
+    "end": 2361.5,
+    "text": "wątpliwości, przyjmujesz to Haroldzie?"
+  },
+  {
+    "start": 2362.5,
+    "end": 2363.44,
+    "text": "nie, kupuję"
+  },
+  {
+    "start": 2363.44,
+    "end": 2365.28,
+    "text": "tylko skąd wiem, który"
+  },
+  {
+    "start": 2365.28,
+    "end": 2367.7,
+    "text": "symbol jest blankiem w sumie"
+  },
+  {
+    "start": 2367.74,
+    "end": 2383.28,
+    "text": "Musimy przyjąć jakąś konwencję. Czyli na przykład sobie bierzemy, że ostatni symbol to jest blank, albo symbol o numerze, na przykład liczność alfabetu wejściowego to jest blank. Przyjmujemy tylko jakakolwiek konwencja i tyle."
+  },
+  {
+    "start": 2383.28,
+    "end": 2389.94,
+    "text": "A tak samo, chyba które literki są z gamma, które z sigma."
+  },
+  {
+    "start": 2389.94,
+    "end": 2433.72,
+    "text": "Tak, powiedzmy, że intuicyjnie założyłbym, że wszystkie sigma poprzedzają wszystkie z gamma, czyli przyjmujmy, że symbole z sigma poprzedzają z gamma, blank ma najwyższy numer, ale to jest dowolna konwencja jakkolwiek, wiadomo, że można to zrobić, z grubsza rzeczą w ten sposób."
+  },
+  {
+    "start": 2433.72,
+    "end": 2435.48,
+    "text": "Czy teraz przyjmujesz?"
+  },
+  {
+    "start": 2436.44,
+    "end": 2437.4,
+    "text": "Tak, tak, jasne."
+  },
+  {
+    "start": 2438.2,
+    "end": 2458.59,
+    "text": "I mając już to wszystko, możemy powiedzieć, że cała zakodowana maszyna, to jest zakodowany alfabet roboczy, oddzielony od zakodowanego zbioru stanów, oddzielony od zakodowanej funkcji przejścia."
+  },
+  {
+    "start": 2459.53,
+    "end": 2465.47,
+    "text": "I tutaj na przykład, czemu nie, możemy sobie dać dwa hasze na końcu, żeby już nie było żadnych wątpliwości, że opis się skończył."
+  },
+  {
+    "start": 2465.47,
+    "end": 2468.75,
+    "text": "To oczywiście wszystko nie jest jakoś szczególnie ważne."
+  },
+  {
+    "start": 2468.95,
+    "end": 2473.79,
+    "text": "Mogłoby też tych haszy tu nie być i też byłoby w porządku."
+  },
+  {
+    "start": 2473.99,
+    "end": 2477.23,
+    "text": "Czyli w ten sposób możemy zapisać"
+  },
+  {
+    "start": 2477.43,
+    "end": 2482.43,
+    "text": "całą maszynę Turinga jako skończony napis."
+  },
+  {
+    "start": 2482.63,
+    "end": 2485.43,
+    "text": "Czy to przyjmujesz?"
+  },
+  {
+    "start": 2485.63,
+    "end": 2490.27,
+    "text": "Tak, no ja się zastanawiałem nad tą sigmą, bo jest w definicji maszyny Turinga"
+  },
+  {
+    "start": 2490.47,
+    "end": 2494.07,
+    "text": "i w sumie nadal nie mamy rozgraniczenia, który ten prefiks jest,"
+  },
+  {
+    "start": 2494.07,
+    "end": 2496.95,
+    "text": "ale to chyba nieistotne, w sensie..."
+  },
+  {
+    "start": 2496.95,
+    "end": 2502.03,
+    "text": "Tak, powiedzmy, że symbole 0, 1, 2 to jest sigma, bo mamy trzy."
+  },
+  {
+    "start": 2502.09,
+    "end": 2504.25,
+    "text": "Tak, faktycznie, bo mamy trzy symbole, przepraszam."
+  },
+  {
+    "start": 2504.89,
+    "end": 2506.11,
+    "text": "Tak, teraz to widzę."
+  },
+  {
+    "start": 2508.96,
+    "end": 2509.3,
+    "text": "Okej."
+  },
+  {
+    "start": 2509.82,
+    "end": 2513.68,
+    "text": "I teraz jak mamy sposób zapisania maszyny Turinga,"
+  },
+  {
+    "start": 2513.68,
+    "end": 2518.06,
+    "text": "to możemy powiedzieć, że uniwersalna maszyna Turinga działa następująco."
+  },
+  {
+    "start": 2520.69,
+    "end": 2524.88,
+    "text": "Uniwersalna maszyna Turinga,"
+  },
+  {
+    "start": 2527.64,
+    "end": 2531.59,
+    "text": "maszyna Turinga,"
+  },
+  {
+    "start": 2531.59,
+    "end": 2536.4,
+    "text": "Z przecinkiem się znowu zapędziłem."
+  },
+  {
+    "start": 2542.19,
+    "end": 2565.96,
+    "text": "To maszyna, która mając na wejściu napis mx,"
+  },
+  {
+    "start": 2565.96,
+    "end": 2571.82,
+    "text": "czyli w ten sposób zapisujemy zakodowana maszyna, jakaś m i jakieś słowo x,"
+  },
+  {
+    "start": 2571.82,
+    "end": 2588.66,
+    "text": "wykonuje, czy symuluje, obliczenie M na słowie X."
+  },
+  {
+    "start": 2591.08,
+    "end": 2605.85,
+    "text": "I tak jak powiedzieliśmy, jest to model komputera z programem w pamięci."
+  },
+  {
+    "start": 2606.11,
+    "end": 2613.87,
+    "text": "Bo można powiedzieć, że ta uniwersalna maszyna to jest właśnie tak naprawdę procesor,"
+  },
+  {
+    "start": 2614.01,
+    "end": 2618.65,
+    "text": "który potrafi wykonać program, a dopiero na wejściu dajemy mu opis tego programu"
+  },
+  {
+    "start": 2618.65,
+    "end": 2619.53,
+    "text": "i on go wykonuje."
+  },
+  {
+    "start": 2620.39,
+    "end": 2621.93,
+    "text": "Czy to też przyjmujesz, Haroldzie?"
+  },
+  {
+    "start": 2624.96,
+    "end": 2626.06,
+    "text": "Czy jest to jakoś tam zrozumiałe?"
+  },
+  {
+    "start": 2626.24,
+    "end": 2627.5,
+    "text": "Tak, tak. Jest ok."
+  },
+  {
+    "start": 2628.24,
+    "end": 2630.34,
+    "text": "Jasne. To teraz jak się cofniemy tutaj"
+  },
+  {
+    "start": 2630.34,
+    "end": 2633.56,
+    "text": "i na przykład mamy"
+  },
+  {
+    "start": 2633.56,
+    "end": 2635.98,
+    "text": "nasz program enumeratora,"
+  },
+  {
+    "start": 2636.4,
+    "end": 2637.64,
+    "text": "w którym mamy to MX"
+  },
+  {
+    "start": 2637.64,
+    "end": 2638.94,
+    "text": "tutaj w tym miejscu,"
+  },
+  {
+    "start": 2639.84,
+    "end": 2641.84,
+    "text": "to zwróćmy uwagę, że tutaj"
+  },
+  {
+    "start": 2641.84,
+    "end": 2643.96,
+    "text": "nie używamy maszyny uniwersalnej."
+  },
+  {
+    "start": 2644.54,
+    "end": 2645.92,
+    "text": "Tutaj po prostu mieliśmy na wejściu"
+  },
+  {
+    "start": 2645.92,
+    "end": 2648.14,
+    "text": "jakąś maszynę i zbudowaliśmy"
+  },
+  {
+    "start": 2648.14,
+    "end": 2649.92,
+    "text": "nową maszynę, która ma w siebie"
+  },
+  {
+    "start": 2649.92,
+    "end": 2651.42,
+    "text": "wbudowany na twardo"
+  },
+  {
+    "start": 2651.42,
+    "end": 2652.9,
+    "text": "kod tej maszyny M."
+  },
+  {
+    "start": 2654.72,
+    "end": 2654.96,
+    "text": "A"
+  },
+  {
+    "start": 2654.96,
+    "end": 2657.7,
+    "text": "maszyna uniwersalna"
+  },
+  {
+    "start": 2657.7,
+    "end": 2660.1,
+    "text": "dostaje opis maszyny"
+  },
+  {
+    "start": 2660.1,
+    "end": 2661.58,
+    "text": "na wejściu, czyli"
+  },
+  {
+    "start": 2661.58,
+    "end": 2663.94,
+    "text": "nie ma w siebie tego wbudowanego,"
+  },
+  {
+    "start": 2664.18,
+    "end": 2666.0,
+    "text": "tylko jest to po prostu część"
+  },
+  {
+    "start": 2666.0,
+    "end": 2668.48,
+    "text": "jej wejścia."
+  },
+  {
+    "start": 2669.28,
+    "end": 2670.58,
+    "text": "Czy ta różnica"
+  },
+  {
+    "start": 2670.58,
+    "end": 2671.0,
+    "text": "jest jasna?"
+  },
+  {
+    "start": 2673.12,
+    "end": 2674.04,
+    "text": "Tak, bo"
+  },
+  {
+    "start": 2674.04,
+    "end": 2676.4,
+    "text": "znaczy tak to czuję,"
+  },
+  {
+    "start": 2676.7,
+    "end": 2679.06,
+    "text": "że ten"
+  },
+  {
+    "start": 2679.06,
+    "end": 2683.36,
+    "text": "enumerator mógłby dostawać wtedy, znaczy to nie byłby enumerator,"
+  },
+  {
+    "start": 2683.48,
+    "end": 2687.32,
+    "text": "ale wtedy ta maszyna, ona też ma jakby dostawała kod maszyny."
+  },
+  {
+    "start": 2687.32,
+    "end": 2688.5,
+    "text": "Tak, dokładnie tak."
+  },
+  {
+    "start": 2688.78,
+    "end": 2692.48,
+    "text": "No, no, no, tak. A tu jest po prostu jedna maszyna, rozumiem."
+  },
+  {
+    "start": 2692.54,
+    "end": 2693.9,
+    "text": "Dokładnie tak, dokładnie tak."
+  },
+  {
+    "start": 2694.42,
+    "end": 2698.62,
+    "text": "Czyli różnica jest taka jak między, powiedzmy, skompilowanym programem,"
+  },
+  {
+    "start": 2698.7,
+    "end": 2703.88,
+    "text": "w którym coś wpisaliśmy i on to robi, a interpretorem, który dostaje program"
+  },
+  {
+    "start": 2703.88,
+    "end": 2705.5,
+    "text": "na wejściu i dopiero go wykonuje."
+  },
+  {
+    "start": 2705.5,
+    "end": 2746.48,
+    "text": "Ok, teraz istnienie takiej maszyny uniwersalnej ma kilka dość ważnych konsekwencji, więc mamy następujące obserwacje. Obserwacja numer 1. Maszyn Turinga jest tyle, co liczb naturalnych. Czy widzisz to, Haroldzie?"
+  },
+  {
+    "start": 2746.48,
+    "end": 2754.68,
+    "text": "Tak, bo każdy kod maszyny jest skończony, no i jak sobie zbiór skończonych ciągów,"
+  },
+  {
+    "start": 2754.84,
+    "end": 2756.62,
+    "text": "liczb naturalnych jest równoczny."
+  },
+  {
+    "start": 2756.62,
+    "end": 2760.3,
+    "text": "Dokładnie. Czyli taką zakodowaną maszynę moglibyśmy sobie, gdybyśmy nawet,"
+  },
+  {
+    "start": 2760.42,
+    "end": 2764.94,
+    "text": "gdybyśmy tego hasha na przykład kodowali też, albo wręcz po prostu uznali,"
+  },
+  {
+    "start": 2765.2,
+    "end": 2771.02,
+    "text": "że powiedzmy 0 kodujemy jako 001, jako 111, hasha jako 01,"
+  },
+  {
+    "start": 2771.02,
+    "end": 2781.02,
+    "text": "to liczba, to kodowanie maszyny Turinga, wyobrażając się, że tutaj jeszcze pojawia się jakaś jedynka z przodu, to jest po prostu liczba, liczba naturalna."
+  },
+  {
+    "start": 2781.02,
+    "end": 2791.02,
+    "text": "A liczby naturalne, które nie spełniają naszego formatu, no to moglibyśmy powiedzieć, że one kodują jakąś trywialną maszynę, która się na przykład natychmiast kończy działanie."
+  },
+  {
+    "start": 2791.02,
+    "end": 2800.02,
+    "text": "Czyli każda maszyna Turinga to jest jakaś liczba naturalna, każda liczba naturalna to jest jakaś maszyna Turinga, no więc mamy tą odpowiedność 1 do 1."
+  },
+  {
+    "start": 2800.02,
+    "end": 2806.07,
+    "text": "Ale druga konsekwencja jest taka, że, znaczy to nie jest konsekwencja,"
+  },
+  {
+    "start": 2806.17,
+    "end": 2822.03,
+    "text": "to jest akurat obserwacja następna, języków jest tyle, co pod zbiorów liczb naturalnych."
+  },
+  {
+    "start": 2827.26,
+    "end": 2831.22,
+    "text": "Liczb naturalnych."
+  },
+  {
+    "start": 2834.36,
+    "end": 2838.98,
+    "text": "No bo każdy język, znaczy można powiedzieć, że każde słowo to jest też tak naprawdę liczba,"
+  },
+  {
+    "start": 2839.56,
+    "end": 2842.46,
+    "text": "no bo można go sobie przedstawić jako liczbę."
+  },
+  {
+    "start": 2842.46,
+    "end": 2848.06,
+    "text": "No a skoro język to jest zbiór słów, czyli zbiór liczb,"
+  },
+  {
+    "start": 2848.18,
+    "end": 2852.1,
+    "text": "no to tyle co pod zbiorów liczb naturalnych, tyle języków."
+  },
+  {
+    "start": 2853.0,
+    "end": 2854.4,
+    "text": "Czy to jest także oczywiste?"
+  },
+  {
+    "start": 2856.12,
+    "end": 2860.04,
+    "text": "Znaczy, no, taka numeracja jak wtedy w tym algorytmie,"
+  },
+  {
+    "start": 2860.14,
+    "end": 2861.58,
+    "text": "co listuje wszystkie słowa."
+  },
+  {
+    "start": 2862.06,
+    "end": 2863.3,
+    "text": "No, na przykład tak."
+  },
+  {
+    "start": 2863.76,
+    "end": 2865.52,
+    "text": "Tak, to wtedy widzę, no."
+  },
+  {
+    "start": 2866.68,
+    "end": 2873.91,
+    "text": "A z tego wypływa bardzo ważny wniosek."
+  },
+  {
+    "start": 2873.91,
+    "end": 2887.87,
+    "text": "języków jest więcej niż maszyn Turinga, niż maszyn Turinga."
+  },
+  {
+    "start": 2890.31,
+    "end": 2892.89,
+    "text": "Gdybyśmy mieli jakiś przedmiot typu wstęp do matematyki,"
+  },
+  {
+    "start": 2892.99,
+    "end": 2897.03,
+    "text": "to mieliby Państwo na pewno różne rozmiary nieskończoności,"
+  },
+  {
+    "start": 2897.85,
+    "end": 2901.81,
+    "text": "ale w szczególności ten zbiór podzbiorów liczb naturalnych"
+  },
+  {
+    "start": 2901.81,
+    "end": 2905.81,
+    "text": "to jest większa nieskończoność niż zbiór liczb naturalnych."
+  },
+  {
+    "start": 2905.81,
+    "end": 2920.69,
+    "text": "I to zresztą to są też wyniki Kantora, trochę wcześniejsze oczywiście niż maszyna Turinga, aczkolwiek już w tym momencie z pamięci nie będę roku przywoływał."
+  },
+  {
+    "start": 2923.27,
+    "end": 2933.77,
+    "text": "Czyli można powiedzieć, że konsekwencja tego jest taka, że przytłaczająca większość języków jest nierozstrzygalna, czyli że prawie wszystkie języki wręcz są nierozstrzygalne."
+  },
+  {
+    "start": 2935.81,
+    "end": 2947.49,
+    "text": "Prawie wszystkie języki są nierozstrzygalne."
+  },
+  {
+    "start": 2953.48,
+    "end": 2956.74,
+    "text": "No bo nie ma maszyn, które mogłyby o nich rozstrzygać."
+  },
+  {
+    "start": 2958.58,
+    "end": 2963.06,
+    "text": "Więc to było dla ludzkości jasne bardzo wcześnie."
+  },
+  {
+    "start": 2963.62,
+    "end": 2967.8,
+    "text": "Czyli kiedy zorientowano się, jak wyglądają modele obliczeń,"
+  },
+  {
+    "start": 2968.76,
+    "end": 2973.26,
+    "text": "to to, że będą języki nierozstrzygalne, to była szybka konsekwencja tego, co tam zrobiono."
+  },
+  {
+    "start": 2974.68,
+    "end": 2994.32,
+    "text": "Natomiast rzeczą, która była kompletnie nieoczywista, to, że istnieją języki nierozstrzygalne, które są naturalne. I to było kolejne duże osiągnięcie Turinga. I znowu dla nas w zasadzie oczywiste, bo będzie to tak zwany problem stopu, ale w momencie, kiedy to wymyślano, to zupełnie oczywiste nie było."
+  },
+  {
+    "start": 2995.32,
+    "end": 3000.84,
+    "text": "Natomiast teraz dokonamy już zmiany Harolda. Też poproszę od Ciebie jakąś liczbę naturalną."
+  },
+  {
+    "start": 3001.74,
+    "end": 3002.52,
+    "text": "Jasne, trzy."
+  },
+  {
+    "start": 3004.68,
+    "end": 3014.31,
+    "text": "I to będzie rzut w górę, o trzy pozycje, raz, dwa, trzy, i to jest pan Igor Święc."
+  },
+  {
+    "start": 3015.81,
+    "end": 3017.25,
+    "text": "Czy jesteś z nami, Nowy Haraldia?"
+  },
+  {
+    "start": 3018.89,
+    "end": 3019.37,
+    "text": "Jestem."
+  },
+  {
+    "start": 3020.03,
+    "end": 3022.47,
+    "text": "Czy dla ciebie te rozważania do tej pory też były jasne?"
+  },
+  {
+    "start": 3024.72,
+    "end": 3025.46,
+    "text": "Raczej tak."
+  },
+  {
+    "start": 3027.3,
+    "end": 3031.56,
+    "text": "Raczej, czyli tak, czy raczej, czyli coś jednak nie do końca i..."
+  },
+  {
+    "start": 3031.56,
+    "end": 3032.8,
+    "text": "Czyli tak."
+  },
+  {
+    "start": 3034.52,
+    "end": 3035.0,
+    "text": "Czyli które?"
+  },
+  {
+    "start": 3037.25,
+    "end": 3038.01,
+    "text": "Może tak."
+  },
+  {
+    "start": 3038.01,
+    "end": 3043.91,
+    "text": "Okej, czyli jasne. No dobrze. Znaczy, tak to rozumiem, a jak nie, to popraw. No dobrze."
+  },
+  {
+    "start": 3044.61,
+    "end": 3056.11,
+    "text": "Proszę, mam takie pytanko. Czy mógłby Pan profesor powtórzyć, dlaczego języków jest tyle, co podzbiorów liter naturalnych?"
+  },
+  {
+    "start": 3056.11,
+    "end": 3076.07,
+    "text": "No to wyobraźmy sobie jakiś taki język L, który składa się, powiedzmy, niech to będzie słowo puste, A, ABA, AAB, A i tak dalej."
+  },
+  {
+    "start": 3076.15,
+    "end": 3076.77,
+    "text": "Coś tam się dzieje."
+  },
+  {
+    "start": 3078.03,
+    "end": 3083.11,
+    "text": "Możemy to sobie teraz wyobrazić, że A to jest 0, B to jest 1."
+  },
+  {
+    "start": 3083.11,
+    "end": 3086.21,
+    "text": "I co więcej, przed każdym"
+  },
+  {
+    "start": 3086.21,
+    "end": 3088.31,
+    "text": "z tych słów"
+  },
+  {
+    "start": 3088.31,
+    "end": 3089.63,
+    "text": "możemy jeszcze dołożyć jedynkę."
+  },
+  {
+    "start": 3090.49,
+    "end": 3092.15,
+    "text": "No to z tego nam się zrobi tak."
+  },
+  {
+    "start": 3092.23,
+    "end": 3093.21,
+    "text": "Z tego będzie jedynka."
+  },
+  {
+    "start": 3094.07,
+    "end": 3094.77,
+    "text": "Tutaj jeden, zero."
+  },
+  {
+    "start": 3095.79,
+    "end": 3097.41,
+    "text": "Jeden, zero, jeden, zero."
+  },
+  {
+    "start": 3099.62,
+    "end": 3102.02,
+    "text": "Jeden, zero, zero, jeden, zero."
+  },
+  {
+    "start": 3103.5,
+    "end": 3104.02,
+    "text": "I tak dalej."
+  },
+  {
+    "start": 3104.62,
+    "end": 3104.86,
+    "text": "Prawda?"
+  },
+  {
+    "start": 3105.54,
+    "end": 3107.34,
+    "text": "Czyli innymi są liczba jeden,"
+  },
+  {
+    "start": 3108.22,
+    "end": 3108.76,
+    "text": "liczba dwa."
+  },
+  {
+    "start": 3109.5,
+    "end": 3111.52,
+    "text": "Tutaj dwa, cztery, osiem,"
+  },
+  {
+    "start": 3111.52,
+    "end": 3112.54,
+    "text": "czyli to jest dziesięć."
+  },
+  {
+    "start": 3112.54,
+    "end": 3132.12,
+    "text": "tutaj jeden, dwa, cztery, osiem, szesnaście, czyli to jest siedemnaście i tak dalej, czyli jak widać, taki język możemy sobie zamienić bezpośrednio na zbiór liczb naturalnych, prawda?"
+  },
+  {
+    "start": 3132.12,
+    "end": 3136.02,
+    "text": "Ale możemy to też"
+  },
+  {
+    "start": 3136.02,
+    "end": 3136.96,
+    "text": "zrobić w drugą stronę."
+  },
+  {
+    "start": 3138.62,
+    "end": 3139.98,
+    "text": "Jak weźmiemy jakicholik zbiór liczb"
+  },
+  {
+    "start": 3139.98,
+    "end": 3141.98,
+    "text": "naturalnych, to"
+  },
+  {
+    "start": 3141.98,
+    "end": 3143.84,
+    "text": "możemy zapisać te liczby binarnie,"
+  },
+  {
+    "start": 3144.64,
+    "end": 3145.7,
+    "text": "usunąć jedynkę z przodu"
+  },
+  {
+    "start": 3145.7,
+    "end": 3147.04,
+    "text": "i wyjdzie nam język."
+  },
+  {
+    "start": 3149.8,
+    "end": 3151.58,
+    "text": "Czyli mamy odpowiedniąść 1 do 1"
+  },
+  {
+    "start": 3151.58,
+    "end": 3154.16,
+    "text": "między językami a zbiorami liczb."
+  },
+  {
+    "start": 3162.24,
+    "end": 3163.36,
+    "text": "Czy to akceptujesz?"
+  },
+  {
+    "start": 3164.12,
+    "end": 3165.32,
+    "text": "A to dlaczego w takim razie"
+  },
+  {
+    "start": 3165.32,
+    "end": 3167.24,
+    "text": "to poprzednie, co mówiliśmy,"
+  },
+  {
+    "start": 3167.46,
+    "end": 3169.32,
+    "text": "to tam nie jest tego tyle, co..."
+  },
+  {
+    "start": 3169.32,
+    "end": 3173.32,
+    "text": "Okej, już rozumiem. Dobra, rozumiem. Dziękuję bardzo."
+  },
+  {
+    "start": 3173.32,
+    "end": 3180.91,
+    "text": "Przepraszam, ja mam jeszcze takie pytanie."
+  },
+  {
+    "start": 3180.91,
+    "end": 3184.91,
+    "text": "Jak mieliśmy tutaj to kodowanie"
+  },
+  {
+    "start": 3184.91,
+    "end": 3188.91,
+    "text": "na przykład alfabetu roboczego, czy zbioru stanów,"
+  },
+  {
+    "start": 3188.91,
+    "end": 3192.91,
+    "text": "to tam było, że kodowanie alfabetu roboczego"
+  },
+  {
+    "start": 3192.91,
+    "end": 3196.91,
+    "text": "jest równe kodowaniu jakby długości,"
+  },
+  {
+    "start": 3196.91,
+    "end": 3200.91,
+    "text": "czyli liczby, powiedzmy, słów w tym alfabecie."
+  },
+  {
+    "start": 3200.91,
+    "end": 3206.91,
+    "text": "Dlaczego można postawić tutaj taką równość?"
+  },
+  {
+    "start": 3206.91,
+    "end": 3211.91,
+    "text": "Bo tak naprawdę konkretne nazwy tych symboli nie mają dla nas znaczenia."
+  },
+  {
+    "start": 3211.91,
+    "end": 3214.91,
+    "text": "Obliczenie będzie przebiegać dokładnie tak samo."
+  },
+  {
+    "start": 3214.91,
+    "end": 3219.91,
+    "text": "Jedynie istotne jest, ile tych symboli jest i żeby je rozróżniać."
+  },
+  {
+    "start": 3219.91,
+    "end": 3233.09,
+    "text": "Ale to, czy dany symbol się nazywa A, czy 0, czy pietruszka, to nie ma znaczenia."
+  },
+  {
+    "start": 3233.09,
+    "end": 3239.13,
+    "text": "Ja rozumiem kodowanie jako po prostu przedstawienie właśnie każdego z tych symboli"
+  },
+  {
+    "start": 3239.13,
+    "end": 3241.79,
+    "text": "jako powiedzmy jakąś liczbę binarną."
+  },
+  {
+    "start": 3242.17,
+    "end": 3242.41,
+    "text": "Tak."
+  },
+  {
+    "start": 3242.85,
+    "end": 3249.99,
+    "text": "Czyli teraz jeśli zakodujemy długość, jakby powiedzmy tego,"
+  },
+  {
+    "start": 3250.05,
+    "end": 3257.79,
+    "text": "znaczy liczność tego zbioru, to trochę tak jakby nie widzę tutaj"
+  },
+  {
+    "start": 3257.79,
+    "end": 3259.61,
+    "text": "tej matematycznej równaści dalej."
+  },
+  {
+    "start": 3259.61,
+    "end": 3287.61,
+    "text": "Jak mamy liczność tego zbioru gamma, to możemy przyjąć, że na przykład każdy symbol, jeśli wiemy, że tych symboli jest ileś tam, możemy wziąć logarytm z tej wartości, wziąć z jego sufit i to nam mówi, ile potrzeba bitów, żeby ciągów zer i jedynek było przynajmniej tyle, co tych symboli w alfabecie."
+  },
+  {
+    "start": 3287.61,
+    "end": 3291.69,
+    "text": "I możemy sobie teraz powiedzieć, pierwszy symbol naszego gamma"
+  },
+  {
+    "start": 3291.69,
+    "end": 3295.81,
+    "text": "to będzie kodowany jako na przykład ciąg zer, potem jako 0, 0, 0, 1,"
+  },
+  {
+    "start": 3296.29,
+    "end": 3299.93,
+    "text": "potem 0, 0, 1, 0, 0, 0, 1, 1 i tak dalej, i tak dalej."
+  },
+  {
+    "start": 3300.39,
+    "end": 3303.69,
+    "text": "Czyli możemy powiedzieć, że po prostu mamy takie symbole w naszym alfabecie roboczym,"
+  },
+  {
+    "start": 3305.97,
+    "end": 3311.45,
+    "text": "tak zakodowane i to nam wystarcza, żeby zapisać całą informację,"
+  },
+  {
+    "start": 3311.45,
+    "end": 3316.95,
+    "text": "którą potrzebujemy o funkcji przejścia naszej maszyny."
+  },
+  {
+    "start": 3316.95,
+    "end": 3324.07,
+    "text": "No bo w tym, jak maszyna wykonuje obliczenia, jak koniec końcu akceptuje, odrzuca lub zapędla się,"
+  },
+  {
+    "start": 3325.11,
+    "end": 3332.39,
+    "text": "to ma tylko znaczenie, żeby rozróżniać systemy, symbole z alfabetu, a nie to, jak one się konkretnie nazywają."
+  },
+  {
+    "start": 3334.05,
+    "end": 3338.21,
+    "text": "Czyli powiedzmy, dany symbol zawsze musi mieć to samo kodowanie, tę samą nazwę,"
+  },
+  {
+    "start": 3338.97,
+    "end": 3344.27,
+    "text": "ale to nie ma znaczenia, czy to jest właśnie, czy to jest A, czy to jest 0."
+  },
+  {
+    "start": 3344.27,
+    "end": 3347.19,
+    "text": "Czy to jakoś tam wyjaśnia sytuację?"
+  },
+  {
+    "start": 3348.39,
+    "end": 3354.05,
+    "text": "Chyba dalej nie za bardzo, ale może to nie jest takie bardzo istotne w zasadzie,"
+  },
+  {
+    "start": 3354.19,
+    "end": 3356.63,
+    "text": "bo chodzi jakby o ideę, żeby rozumieć..."
+  },
+  {
+    "start": 3356.63,
+    "end": 3359.47,
+    "text": "Okej, to spróbuję to powiedzieć inaczej."
+  },
+  {
+    "start": 3360.69,
+    "end": 3365.37,
+    "text": "Wyobraźmy sobie, że pisze pan program w języku C."
+  },
+  {
+    "start": 3366.89,
+    "end": 3372.41,
+    "text": "Czy ma dla pana znaczenie, czy ten program, kiedy będzie nad nim,"
+  },
+  {
+    "start": 3372.41,
+    "end": 3375.35,
+    "text": "na przykład kompilator pracował, czy potem komputer go wykonywał,"
+  },
+  {
+    "start": 3375.35,
+    "end": 3378.69,
+    "text": "Czy z punktu widzenia tego, jak Pan implementuje ten program,"
+  },
+  {
+    "start": 3378.95,
+    "end": 3384.25,
+    "text": "czy ma dla Pana znaczenie, czy w pamięci jedynka będzie na przykład kodowana"
+  },
+  {
+    "start": 3384.25,
+    "end": 3387.93,
+    "text": "pięcioma woltami, a zero zerem woltów?"
+  },
+  {
+    "start": 3389.07,
+    "end": 3391.01,
+    "text": "I czy to zmieniłoby to, jakby Pan pisał ten program,"
+  },
+  {
+    "start": 3391.21,
+    "end": 3395.61,
+    "text": "niż gdyby na przykład jedynka to były trzy wolty, a zero dwa wolty?"
+  },
+  {
+    "start": 3396.47,
+    "end": 3398.29,
+    "text": "Nie, no bo chodzi o to, żebyśmy umieli..."
+  },
+  {
+    "start": 3398.29,
+    "end": 3399.49,
+    "text": "No dokładnie, bo dokładnie."
+  },
+  {
+    "start": 3400.31,
+    "end": 3402.33,
+    "text": "I dokładnie o to tutaj chodzi."
+  },
+  {
+    "start": 3403.29,
+    "end": 3409.57,
+    "text": "Czyli jak mamy jakąś taką maszynę m, sigma, gamma, q, delta i tak dalej,"
+  },
+  {
+    "start": 3410.73,
+    "end": 3414.03,
+    "text": "to mając ten alfabet roboczy, chcemy wyłącznie,"
+  },
+  {
+    "start": 3415.61,
+    "end": 3418.61,
+    "text": "jedyne co nam jest potrzebne, to musimy wiedzieć, ile tam tych symboli jest,"
+  },
+  {
+    "start": 3419.33,
+    "end": 3425.75,
+    "text": "no bo jeśli ktoś nam zapisze, powiedzmy, takie gamma,"
+  },
+  {
+    "start": 3425.75,
+    "end": 3432.37,
+    "text": "że to jest 0, 1, 2, 3, hash, blank."
+  },
+  {
+    "start": 3433.07,
+    "end": 3435.41,
+    "text": "A ktoś inny powie, że to jest"
+  },
+  {
+    "start": 3435.41,
+    "end": 3440.75,
+    "text": "A, B, C, D, E, blank."
+  },
+  {
+    "start": 3441.13,
+    "end": 3444.09,
+    "text": "A ktoś jeszcze inny będzie chciał,"
+  },
+  {
+    "start": 3444.21,
+    "end": 3450.73,
+    "text": "żeby to były F' B, G, H, blank,"
+  },
+  {
+    "start": 3452.15,
+    "end": 3453.53,
+    "text": "a tutaj na przykład H'."
+  },
+  {
+    "start": 3453.53,
+    "end": 3455.27,
+    "text": "no to"
+  },
+  {
+    "start": 3455.27,
+    "end": 3456.55,
+    "text": "jeśli mamy"
+  },
+  {
+    "start": 3456.55,
+    "end": 3459.31,
+    "text": "ten język zapisany"
+  },
+  {
+    "start": 3459.31,
+    "end": 3461.47,
+    "text": "przy pomocy, czy maszynę zapisany przy pomocy"
+  },
+  {
+    "start": 3461.47,
+    "end": 3463.51,
+    "text": "takich symboli, czy takich, czy takich,"
+  },
+  {
+    "start": 3463.61,
+    "end": 3465.27,
+    "text": "to nie ma znaczenia. Jeśli teraz"
+  },
+  {
+    "start": 3465.27,
+    "end": 3466.75,
+    "text": "sobie to przedstawimy jako"
+  },
+  {
+    "start": 3466.75,
+    "end": 3469.47,
+    "text": "odpowiednio 0, 0, 0, 0, 1,"
+  },
+  {
+    "start": 3470.27,
+    "end": 3471.61,
+    "text": "0, 1, 0,"
+  },
+  {
+    "start": 3472.13,
+    "end": 3473.19,
+    "text": "0, 1, 1"
+  },
+  {
+    "start": 3473.19,
+    "end": 3475.15,
+    "text": "i 1, 0, 0."
+  },
+  {
+    "start": 3476.09,
+    "end": 3477.35,
+    "text": "Prawda? To wciąż będzie"
+  },
+  {
+    "start": 3477.35,
+    "end": 3479.29,
+    "text": "cały czas to samo"
+  },
+  {
+    "start": 3479.29,
+    "end": 3482.2,
+    "text": "obliczenie, które będzie"
+  },
+  {
+    "start": 3482.2,
+    "end": 3484.4,
+    "text": "więc te konkretne nazwy nie mają"
+  },
+  {
+    "start": 3484.4,
+    "end": 3486.3,
+    "text": "znaczenia, liczy się tylko to, żebyśmy mieli"
+  },
+  {
+    "start": 3486.3,
+    "end": 3488.62,
+    "text": "wystarczająco dużo symboli"
+  },
+  {
+    "start": 3488.62,
+    "end": 3489.84,
+    "text": "i żebyśmy wiedzieli, który z nich"
+  },
+  {
+    "start": 3489.84,
+    "end": 3491.2,
+    "text": "interpretować jako blank."
+  },
+  {
+    "start": 3494.3,
+    "end": 3496.28,
+    "text": "Dobrze, dziękuję. Myślę, że chyba"
+  },
+  {
+    "start": 3496.28,
+    "end": 3497.52,
+    "text": "jest jasne."
+  },
+  {
+    "start": 3499.16,
+    "end": 3499.72,
+    "text": "Świetnie."
+  },
+  {
+    "start": 3502.37,
+    "end": 3504.37,
+    "text": "To sobie musimy zmazać."
+  },
+  {
+    "start": 3514.68,
+    "end": 3516.12,
+    "text": "Niestety tutaj w tym systemie"
+  },
+  {
+    "start": 3516.12,
+    "end": 3517.52,
+    "text": "nie mamy jakiegoś takiego łatwego mazania,"
+  },
+  {
+    "start": 3517.96,
+    "end": 3519.78,
+    "text": "dużego fragmentu, ale trudno."
+  },
+  {
+    "start": 3521.14,
+    "end": 3521.44,
+    "text": "Okej."
+  },
+  {
+    "start": 3522.52,
+    "end": 3523.62,
+    "text": "Rozumiem, że nowy Harold"
+  },
+  {
+    "start": 3523.62,
+    "end": 3524.92,
+    "text": "jest już z nami."
+  },
+  {
+    "start": 3529.1,
+    "end": 3530.16,
+    "text": "Jestem. Tak, tak."
+  },
+  {
+    "start": 3530.82,
+    "end": 3531.3,
+    "text": "Okej."
+  },
+  {
+    "start": 3531.46,
+    "end": 3537.78,
+    "text": "Więc w zasadzie podejrzewam, że całą resztę wykładu poświęcimy na to,"
+  },
+  {
+    "start": 3537.78,
+    "end": 3541.6,
+    "text": "żeby pokazać kolejne dowody na to, że problem stopu jest nierozstrzygalny."
+  },
+  {
+    "start": 3542.48,
+    "end": 3545.32,
+    "text": "I zaczniemy od dowodu, który jest najłatwiejszy do strawienia,"
+  },
+  {
+    "start": 3546.2,
+    "end": 3549.36,
+    "text": "a koniec końców dojdziemy do dowodu tego, jak to zrobił Turing,"
+  },
+  {
+    "start": 3549.48,
+    "end": 3550.54,
+    "text": "jak on w ogóle to odkrył."
+  },
+  {
+    "start": 3552.36,
+    "end": 3554.36,
+    "text": "Tak więc interesuje nas problem stopu."
+  },
+  {
+    "start": 3554.36,
+    "end": 3559.09,
+    "text": "problem stopu."
+  },
+  {
+    "start": 3560.33,
+    "end": 3562.97,
+    "text": "Zapiszemy go sobie, może w troszkę mniej intuicyjny sposób,"
+  },
+  {
+    "start": 3562.97,
+    "end": 3565.63,
+    "text": "ale w ten sposób, że jest to język H"
+  },
+  {
+    "start": 3565.63,
+    "end": 3569.35,
+    "text": "opisów maszyn Turinga oraz słów X"
+  },
+  {
+    "start": 3569.35,
+    "end": 3575.55,
+    "text": "takich, że M X akceptuje."
+  },
+  {
+    "start": 3577.63,
+    "end": 3581.01,
+    "text": "Czyli zwróćmy uwagę, że tutaj tak naprawdę nie pytamy się o to,"
+  },
+  {
+    "start": 3581.09,
+    "end": 3584.75,
+    "text": "czy M kończy obliczenie, tylko czy kończy i akceptuje."
+  },
+  {
+    "start": 3584.75,
+    "end": 3592.33,
+    "text": "Ok? Definicja problemu, mam nadzieję, że jest jasna. Tak, Haroldzie?"
+  },
+  {
+    "start": 3596.42,
+    "end": 3596.64,
+    "text": "Tak."
+  },
+  {
+    "start": 3597.68,
+    "end": 3606.72,
+    "text": "Ok. To teraz pierwszy dowód nierozstrzygalności tego języka będzie wykorzystywał tak zwane twierdzenie o rekursji."
+  },
+  {
+    "start": 3607.3,
+    "end": 3612.36,
+    "text": "To twierdzenie da się zapisać formalnie, natomiast my je przedstawimy wyłącznie w sposób intuicyjny,"
+  },
+  {
+    "start": 3612.44,
+    "end": 3616.04,
+    "text": "a potem pokażemy, jak obejść, jak pokazać dowód, który z niego nie korzysta,"
+  },
+  {
+    "start": 3616.04,
+    "end": 3618.54,
+    "text": "ale mając to twierdzenie będzie nam troszkę łatwiej."
+  },
+  {
+    "start": 3619.4,
+    "end": 3621.84,
+    "text": "Czyli zapiszę to na razie w postaci nieformalnej,"
+  },
+  {
+    "start": 3622.46,
+    "end": 3623.72,
+    "text": "twierdzenie o rekursji,"
+  },
+  {
+    "start": 3627.99,
+    "end": 3630.35,
+    "text": "które na pierwszy rzut oka z rekursją ma ograniczony kontakt,"
+  },
+  {
+    "start": 3630.97,
+    "end": 3632.09,
+    "text": "ale tak się nazywa."
+  },
+  {
+    "start": 3633.05,
+    "end": 3640.42,
+    "text": "I teraz to twierdzenie mówi mniej więcej tyle."
+  },
+  {
+    "start": 3642.72,
+    "end": 3645.46,
+    "text": "W wersji uproszczonej ono mówi tyle."
+  },
+  {
+    "start": 3645.46,
+    "end": 3681.19,
+    "text": "Istnieje maszyna Turinga M, która uruchomiona z pustym wejściem wypisuje napis M."
+  },
+  {
+    "start": 3681.19,
+    "end": 3686.43,
+    "text": "To jest to samo M. Innymi słowy maszyna jest w stanie wypisać swój własny kod źródłowy."
+  },
+  {
+    "start": 3688.93,
+    "end": 3694.83,
+    "text": "I teraz znowu, to nie jest dowód, tylko to jest intuicja, czemu to w ogóle ma prawo działać."
+  },
+  {
+    "start": 3695.77,
+    "end": 3697.49,
+    "text": "Będzie wyglądać mniej więcej tak."
+  },
+  {
+    "start": 3697.49,
+    "end": 3702.27,
+    "text": "Możemy sobie wyobrazić kod programu, który realizuje następujące zadanie."
+  },
+  {
+    "start": 3703.55,
+    "end": 3731.29,
+    "text": "Wypisz poniższe dwa razy, drugi raz w cudzysłowie, a na dole dane wypisz poniższe."
+  },
+  {
+    "start": 3731.41,
+    "end": 3738.64,
+    "text": "dwa razy, drugi raz"
+  },
+  {
+    "start": 3738.64,
+    "end": 3743.0,
+    "text": "w cudzysłowie."
+  },
+  {
+    "start": 3746.27,
+    "end": 3748.77,
+    "text": "OK? Czy to jest taka słaba wersja"
+  },
+  {
+    "start": 3748.77,
+    "end": 3752.77,
+    "text": "twierdzenia o rekursji? I oczywiście to"
+  },
+  {
+    "start": 3752.77,
+    "end": 3756.93,
+    "text": "nie jest dowód, to jest tylko jakaś taka intuicja, że to w ogóle jest możliwe."
+  },
+  {
+    "start": 3757.85,
+    "end": 3760.63,
+    "text": "Natomiast jak ktoś się chce pobawić, to można na przykład"
+  },
+  {
+    "start": 3760.63,
+    "end": 3764.21,
+    "text": "poszukać sobie przykładów"
+  },
+  {
+    "start": 3764.21,
+    "end": 3769.75,
+    "text": "w języku programów tego typu albo wymyślić samemu, np. napisać program w języku C,"
+  },
+  {
+    "start": 3769.75,
+    "end": 3772.97,
+    "text": "który wypisuje swój własny kod źródłowy, oczywiście nie czytając go z dysku,"
+  },
+  {
+    "start": 3772.97,
+    "end": 3777.47,
+    "text": "tylko po prostu go wypisując. Jak widać to jest mniej więcej intuicja,"
+  },
+  {
+    "start": 3777.47,
+    "end": 3785.21,
+    "text": "jak to musi działać, czyli że ten kod musi jakoś tam mieć swoje fragmenty zapisane w sobie"
+  },
+  {
+    "start": 3785.21,
+    "end": 3790.97,
+    "text": "i tak je wypisać, żeby w końcu wyszła jego treść przez przypisanie do odpowiednich"
+  },
+  {
+    "start": 3790.97,
+    "end": 3794.47,
+    "text": "zmiennych i wypisanie tych zmiennych wartości."
+  },
+  {
+    "start": 3795.97,
+    "end": 3801.77,
+    "text": "I teraz fajną cechą twierdzenia o rekursji jest to, że ono się generalizuje."
+  },
+  {
+    "start": 3801.77,
+    "end": 3809.87,
+    "text": "Czyli twierdzenie o rekursji generalizuje się."
+  },
+  {
+    "start": 3809.87,
+    "end": 3863.8,
+    "text": "Generalizuje się. Każdą maszynę Turinga można zmodyfikować tak, że wypisuje własny opis, kodowanie i umieszcza je na swoim wejściu."
+  },
+  {
+    "start": 3863.8,
+    "end": 3868.75,
+    "text": "na swoim wejściu."
+  },
+  {
+    "start": 3868.75,
+    "end": 3875.05,
+    "text": "Czyli innymi słowy, tak naprawdę maszyny Turinga mogą mieć, jak chcemy,"
+  },
+  {
+    "start": 3875.87,
+    "end": 3879.57,
+    "text": "silny mechanizm introspekcji, czyli mogą znać własny kod źródłowy."
+  },
+  {
+    "start": 3881.45,
+    "end": 3884.33,
+    "text": "Czy ta intuicja jest, Haroldzie, dla ciebie do przyjęcia?"
+  },
+  {
+    "start": 3886.9,
+    "end": 3892.52,
+    "text": "Niezbyt rozumiem, co znaczy, że umieszczą nas w swoim wejściu, na paśmie?"
+  },
+  {
+    "start": 3893.16,
+    "end": 3893.46,
+    "text": "Tak."
+  },
+  {
+    "start": 3893.46,
+    "end": 3897.86,
+    "text": "Czy chodzi jakby o tę maszynę jakby symulowaną, czy coś?"
+  },
+  {
+    "start": 3898.44,
+    "end": 3908.44,
+    "text": "To znaczy, że w największym skrócie to oznacza, że możemy, tworząc kodu maszyny M,"
+  },
+  {
+    "start": 3909.62,
+    "end": 3914.6,
+    "text": "możemy jednocześnie używać opisu maszyny M w jej wejściu, czy w jej kodzie."
+  },
+  {
+    "start": 3915.14,
+    "end": 3919.94,
+    "text": "Ona sobie po prostu może go uzyskać i tam, gdzie chcieliśmy użyć kodowania tej maszyny,"
+  },
+  {
+    "start": 3919.94,
+    "end": 3922.52,
+    "text": "tam ona będzie miała to prawdziwe kodowanie."
+  },
+  {
+    "start": 3926.04,
+    "end": 3927.72,
+    "text": "Być może stanie się to trochę bardziej jasne,"
+  },
+  {
+    "start": 3927.78,
+    "end": 3930.5,
+    "text": "jak spróbujemy udowodnić po raz pierwszy,"
+  },
+  {
+    "start": 3931.08,
+    "end": 3932.7,
+    "text": "że problem stopu jest nierozstrzygalny."
+  },
+  {
+    "start": 3934.56,
+    "end": 3936.02,
+    "text": "Czyli nasz pierwszy dowód,"
+  },
+  {
+    "start": 3936.02,
+    "end": 3946.88,
+    "text": "czy możemy twierdzenie język stopu jest nierozstrzygalny."
+  },
+  {
+    "start": 3949.04,
+    "end": 3955.98,
+    "text": "Dowód. Najpierw załóżmy nie wprost, że on jest rozstrzygalny."
+  },
+  {
+    "start": 3958.28,
+    "end": 3964.0,
+    "text": "Zakładamy. Nie wprost."
+  },
+  {
+    "start": 3964.0,
+    "end": 3965.7,
+    "text": "dla dowodu nie wprost,"
+  },
+  {
+    "start": 3967.46,
+    "end": 3967.74,
+    "text": "że"
+  },
+  {
+    "start": 3967.74,
+    "end": 3971.61,
+    "text": "h jest rozstrzygalny."
+  },
+  {
+    "start": 3973.21,
+    "end": 3974.09,
+    "text": "Tutaj nawiasując,"
+  },
+  {
+    "start": 3974.47,
+    "end": 3976.53,
+    "text": "skądinąd wiadomo,"
+  },
+  {
+    "start": 3981.34,
+    "end": 3981.74,
+    "text": "wiemy,"
+  },
+  {
+    "start": 3983.1,
+    "end": 3983.42,
+    "text": "że"
+  },
+  {
+    "start": 3983.42,
+    "end": 3986.1,
+    "text": "h należy do R."
+  },
+  {
+    "start": 3987.48,
+    "end": 3989.38,
+    "text": "Czy widać, dlaczego h należy do R?"
+  },
+  {
+    "start": 3997.0,
+    "end": 3998.92,
+    "text": "Jak mamy opis maszyny M"
+  },
+  {
+    "start": 3998.92,
+    "end": 4000.72,
+    "text": "oraz słowa wejściowego, to po prostu maszyna"
+  },
+  {
+    "start": 4000.72,
+    "end": 4002.64,
+    "text": "uniwersalna może zacząć symulować"
+  },
+  {
+    "start": 4002.64,
+    "end": 4004.28,
+    "text": "tą maszynę M na słowie X."
+  },
+  {
+    "start": 4004.7,
+    "end": 4006.52,
+    "text": "Jak ona zaakceptuje, to jej maszyna zaakceptuje,"
+  },
+  {
+    "start": 4006.52,
+    "end": 4010.92,
+    "text": "Jak ona odwróci, to maszyna odwróci. Jak ona się zawiesi, to maszyna też się zawiesi"
+  },
+  {
+    "start": 4010.92,
+    "end": 4012.88,
+    "text": "i w związku z tym nie zaakceptuje."
+  },
+  {
+    "start": 4013.42,
+    "end": 4018.48,
+    "text": "Czyli problem stopu na pewno narzł do RE, a my tutaj na potrzeby dowodu nie wprost"
+  },
+  {
+    "start": 4018.48,
+    "end": 4019.84,
+    "text": "zakładamy, że jest rozstrzygalny."
+  },
+  {
+    "start": 4022.5,
+    "end": 4024.92,
+    "text": "OK? Przyjmujesz to, Haroldzie?"
+  },
+  {
+    "start": 4025.2,
+    "end": 4025.48,
+    "text": "OK."
+  },
+  {
+    "start": 4025.48,
+    "end": 4034.24,
+    "text": "I teraz konstruuję nową maszynę M."
+  },
+  {
+    "start": 4034.24,
+    "end": 4044.49,
+    "text": "konstruuję nową maszynę"
+  },
+  {
+    "start": 4044.49,
+    "end": 4048.54,
+    "text": "i ona będzie działać następująco."
+  },
+  {
+    "start": 4049.58,
+    "end": 4051.54,
+    "text": "Ta maszyna na słowie x"
+  },
+  {
+    "start": 4051.54,
+    "end": 4053.56,
+    "text": "zrobi coś takiego."
+  },
+  {
+    "start": 4055.24,
+    "end": 4058.64,
+    "text": "Jeśli, i w tym momencie właśnie wywołuję"
+  },
+  {
+    "start": 4058.64,
+    "end": 4062.02,
+    "text": "twierdzenie o rekursji, mogę mieć dostęp"
+  },
+  {
+    "start": 4062.02,
+    "end": 4064.32,
+    "text": "do kodu maszyny m, który właśnie piszę."
+  },
+  {
+    "start": 4065.34,
+    "end": 4067.1,
+    "text": "Więc zadaję sobie pytanie, jeśli"
+  },
+  {
+    "start": 4067.1,
+    "end": 4069.04,
+    "text": "m"
+  },
+  {
+    "start": 4069.04,
+    "end": 4071.14,
+    "text": "ze słowem wejściowym x"
+  },
+  {
+    "start": 4071.14,
+    "end": 4076.54,
+    "text": "kończy działanie, czyli należy do języka h."
+  },
+  {
+    "start": 4077.04,
+    "end": 4078.32,
+    "text": "Teraz założyłem, że h jest"
+  },
+  {
+    "start": 4078.32,
+    "end": 4080.06,
+    "text": "rozstrzygalne. Czyli"
+  },
+  {
+    "start": 4080.06,
+    "end": 4081.76,
+    "text": "to obliczenie"
+  },
+  {
+    "start": 4081.76,
+    "end": 4083.94,
+    "text": "to się skończy. Prawda?"
+  },
+  {
+    "start": 4086.94,
+    "end": 4087.92,
+    "text": "Zgoda, Haroldzie?"
+  },
+  {
+    "start": 4091.94,
+    "end": 4093.14,
+    "text": "Założyliśmy, że h jest rozstrzygalne."
+  },
+  {
+    "start": 4093.14,
+    "end": 4093.9,
+    "text": "Można jeszcze raz?"
+  },
+  {
+    "start": 4095.62,
+    "end": 4097.5,
+    "text": "Założyliśmy, że język, problem stopu"
+  },
+  {
+    "start": 4097.5,
+    "end": 4098.26,
+    "text": "jest rozstrzygalny."
+  },
+  {
+    "start": 4100.06,
+    "end": 4101.44,
+    "text": "I teraz, jak zapiszę sobie"
+  },
+  {
+    "start": 4101.44,
+    "end": 4102.72,
+    "text": "teraz tutaj,"
+  },
+  {
+    "start": 4103.12,
+    "end": 4107.11,
+    "text": "Mogę powiedzieć, że..."
+  },
+  {
+    "start": 4107.11,
+    "end": 4111.49,
+    "text": "Aha, czyli założyliśmy po prostu nie wprost i teraz z tego założenia"
+  },
+  {
+    "start": 4111.49,
+    "end": 4117.37,
+    "text": "bezpośrednio wynika, że to sprawdzenie, czy należy do H jest w skończonym czasie, tak?"
+  },
+  {
+    "start": 4117.37,
+    "end": 4126.62,
+    "text": "Dokładnie tak. A tutaj mam to samo M, to jest wywołanie twierdzenia o rekursji."
+  },
+  {
+    "start": 4129.05,
+    "end": 4133.37,
+    "text": "Czyli twierdzenie o rekursji mówi mi tyle, że ta tworzona przeze mnie maszyna M"
+  },
+  {
+    "start": 4133.37,
+    "end": 4138.17,
+    "text": "może mieć dostęp do własnego kodu źródłowego w postaci właśnie napisu."
+  },
+  {
+    "start": 4138.17,
+    "end": 4149.07,
+    "text": "Czyli mogę użyć jej kod własny w tym miejscu, czy to też jest..."
+  },
+  {
+    "start": 4149.07,
+    "end": 4156.07,
+    "text": "I teraz postępuję troszkę, tak jakbym..."
+  },
+  {
+    "start": 4156.07,
+    "end": 4163.07,
+    "text": "Chcę wprost doprowadzić do paradoksu, bo ten if mi mówi, jeśli..."
+  },
+  {
+    "start": 4163.07,
+    "end": 4176.95,
+    "text": "Więc jeśli maszyna M akceptuje to słowo x, które miała na wejściu,"
+  },
+  {
+    "start": 4177.31,
+    "end": 4180.17,
+    "text": "czy innymi sobie zwróćmy uwagę, że jeśli ten if się wykona,"
+  },
+  {
+    "start": 4181.01,
+    "end": 4182.71,
+    "text": "czyli jeśli znajdę się w tym miejscu,"
+  },
+  {
+    "start": 4184.65,
+    "end": 4189.11,
+    "text": "to ktoś mi powiedział, że maszyna M musi zaakceptować słowo x."
+  },
+  {
+    "start": 4189.11,
+    "end": 4192.43,
+    "text": "ale ja mogę"
+  },
+  {
+    "start": 4192.43,
+    "end": 4194.47,
+    "text": "ja mam teraz pełną dowolność"
+  },
+  {
+    "start": 4194.47,
+    "end": 4195.75,
+    "text": "i zrobię na odwrót"
+  },
+  {
+    "start": 4195.75,
+    "end": 4198.73,
+    "text": "skoro ktoś mi powiedział, że ja mam"
+  },
+  {
+    "start": 4198.73,
+    "end": 4200.85,
+    "text": "zaakceptować, to ja odrzuca"
+  },
+  {
+    "start": 4200.85,
+    "end": 4206.02,
+    "text": "to ja zrobię reject"
+  },
+  {
+    "start": 4206.02,
+    "end": 4208.22,
+    "text": "a jeśli ktoś mi powiedział, że mam"
+  },
+  {
+    "start": 4208.22,
+    "end": 4210.26,
+    "text": "że mam odrzucić, to ja właśnie"
+  },
+  {
+    "start": 4210.26,
+    "end": 4211.5,
+    "text": "na złość zaakceptuję"
+  },
+  {
+    "start": 4211.5,
+    "end": 4216.84,
+    "text": "i teraz widzimy, że to jest sprzeczność"
+  },
+  {
+    "start": 4216.84,
+    "end": 4222.6,
+    "text": "bo jeśli"
+  },
+  {
+    "start": 4222.6,
+    "end": 4227.05,
+    "text": "mx"
+  },
+  {
+    "start": 4227.05,
+    "end": 4229.51,
+    "text": "akceptuje"
+  },
+  {
+    "start": 4229.51,
+    "end": 4233.1,
+    "text": "to oznacza"
+  },
+  {
+    "start": 4233.1,
+    "end": 4245.26,
+    "text": "że mx nie należy do h, czyli m nie akceptuje."
+  },
+  {
+    "start": 4247.9,
+    "end": 4262.32,
+    "text": "No i podobnie, jeśli mx nie akceptuje, to oznacza, że mx musiał należeć do h,"
+  },
+  {
+    "start": 4265.58,
+    "end": 4272.96,
+    "text": "czyli mx akceptuje."
+  },
+  {
+    "start": 4273.7,
+    "end": 4276.84,
+    "text": "Czyli co bym nie zrobił, to mi nie wychodzi."
+  },
+  {
+    "start": 4277.92,
+    "end": 4279.84,
+    "text": "Czyli widzisz, jak osiągnęliśmy sprzeczność."
+  },
+  {
+    "start": 4284.36,
+    "end": 4289.1,
+    "text": "Czyli założyliśmy, że język stopu jest rozstrzygalny."
+  },
+  {
+    "start": 4290.1,
+    "end": 4292.28,
+    "text": "Następnie, korzystając z twierdzenia o rekursji,"
+  },
+  {
+    "start": 4293.28,
+    "end": 4295.76,
+    "text": "pokazaliśmy, że to założenie prowadzi do sprzeczności."
+  },
+  {
+    "start": 4297.14,
+    "end": 4304.18,
+    "text": "Czyli wniosek z tego jest taki, że język H nie może być rozstrzygalny."
+  },
+  {
+    "start": 4304.18,
+    "end": 4308.18,
+    "text": "I teraz jeszcze muszę to gdzieś zapisać."
+  },
+  {
+    "start": 4308.18,
+    "end": 4319.32,
+    "text": "Czyli H jest nierozstrzygalne."
+  },
+  {
+    "start": 4319.32,
+    "end": 4323.32,
+    "text": "No bo to było jedyne założenie, które poczyniliśmy."
+  },
+  {
+    "start": 4323.32,
+    "end": 4327.32,
+    "text": "I to założenie musi być nieprawdziwe."
+  },
+  {
+    "start": 4327.32,
+    "end": 4331.32,
+    "text": "Dobrze. Dokonamy zmiany Harolda teraz."
+  },
+  {
+    "start": 4331.32,
+    "end": 4335.32,
+    "text": "Też wybierz jakąś liczbę. Tylko jakąś troszkę większą."
+  },
+  {
+    "start": 4335.32,
+    "end": 4341.32,
+    "text": "7. Dobrze. I jeszcze przypomnij mnie jak się nazywasz, żebym wiedział skąd zacząć liczyć."
+  },
+  {
+    "start": 4341.32,
+    "end": 4342.52,
+    "text": "Igor Święz."
+  },
+  {
+    "start": 4343.44,
+    "end": 4345.16,
+    "text": "Okej, i liczę 7 w dół."
+  },
+  {
+    "start": 4346.02,
+    "end": 4347.48,
+    "text": "2, 3, 4,"
+  },
+  {
+    "start": 4349.1,
+    "end": 4349.42,
+    "text": "5,"
+  },
+  {
+    "start": 4349.62,
+    "end": 4351.28,
+    "text": "6, 7. Kamil"
+  },
+  {
+    "start": 4351.28,
+    "end": 4353.22,
+    "text": "Niewiarowski jest następnym Haroldem."
+  },
+  {
+    "start": 4355.02,
+    "end": 4355.76,
+    "text": "Tak, dzień dobry."
+  },
+  {
+    "start": 4355.9,
+    "end": 4357.3,
+    "text": "Czy mnie słychać? Tak jest."
+  },
+  {
+    "start": 4357.76,
+    "end": 4359.46,
+    "text": "Czy dla Ciebie ten dowód był zrozumiały?"
+  },
+  {
+    "start": 4361.48,
+    "end": 4363.28,
+    "text": "Mniej więcej tak,"
+  },
+  {
+    "start": 4363.42,
+    "end": 4365.58,
+    "text": "czyli po prostu jeśli ten język"
+  },
+  {
+    "start": 4365.58,
+    "end": 4367.4,
+    "text": "jest akceptowalny, to wiemy, że"
+  },
+  {
+    "start": 4367.4,
+    "end": 4369.34,
+    "text": "u nas on był odrzucany, co"
+  },
+  {
+    "start": 4369.34,
+    "end": 4371.08,
+    "text": "nie ma sensu. Znaczy nie wiem, co"
+  },
+  {
+    "start": 4371.08,
+    "end": 4373.1,
+    "text": "tylko nie jestem pewny, który to jest"
+  },
+  {
+    "start": 4373.1,
+    "end": 4374.1,
+    "text": "ten język."
+  },
+  {
+    "start": 4376.34,
+    "end": 4377.26,
+    "text": "Zdaje się"
+  },
+  {
+    "start": 4377.26,
+    "end": 4379.04,
+    "text": "to jest dobre pytanie."
+  },
+  {
+    "start": 4380.0,
+    "end": 4381.04,
+    "text": "Patrzę teraz ogólnie"
+  },
+  {
+    "start": 4381.04,
+    "end": 4382.66,
+    "text": "na jakby strukturę tego"
+  },
+  {
+    "start": 4382.66,
+    "end": 4384.56,
+    "text": "kodu, gdzie jest M"
+  },
+  {
+    "start": 4384.56,
+    "end": 4386.58,
+    "text": "w nawiasie X i tam dwukropek"
+  },
+  {
+    "start": 4386.58,
+    "end": 4388.96,
+    "text": "i to, co pan"
+  },
+  {
+    "start": 4388.96,
+    "end": 4390.9,
+    "text": "powiedział, że jakby flipujemy to, że"
+  },
+  {
+    "start": 4390.9,
+    "end": 4392.98,
+    "text": "odwracamy i w momencie, kiedy powinniśmy zaakceptować"
+  },
+  {
+    "start": 4392.98,
+    "end": 4395.1,
+    "text": "to odrzucamy, to z tego wynika,"
+  },
+  {
+    "start": 4395.1,
+    "end": 4397.38,
+    "text": "że sytuacje, które powinny być akceptowane"
+  },
+  {
+    "start": 4397.38,
+    "end": 4399.12,
+    "text": "i o których wiemy, że są akceptowane,"
+  },
+  {
+    "start": 4399.2,
+    "end": 4400.78,
+    "text": "bo założyliśmy, że jest rozstrzygalny,"
+  },
+  {
+    "start": 4401.08,
+    "end": 4403.1,
+    "text": "są de facto odrzucane, co nie ma"
+  },
+  {
+    "start": 4403.1,
+    "end": 4404.68,
+    "text": "prawa mieć miejsca w logice."
+  },
+  {
+    "start": 4405.38,
+    "end": 4407.08,
+    "text": "Dokładnie tak. Bo można to sobie"
+  },
+  {
+    "start": 4407.08,
+    "end": 4409.08,
+    "text": "wyobrazić mniej więcej w ten sposób, że"
+  },
+  {
+    "start": 4409.08,
+    "end": 4411.08,
+    "text": "problem stopu to jest coś, co przewiduje"
+  },
+  {
+    "start": 4411.08,
+    "end": 4413.06,
+    "text": "przyszłość. A w momencie, kiedy"
+  },
+  {
+    "start": 4413.06,
+    "end": 4414.46,
+    "text": "przewidziano przyszłość, a my"
+  },
+  {
+    "start": 4414.46,
+    "end": 4416.94,
+    "text": "ją poznamy, to możemy"
+  },
+  {
+    "start": 4416.94,
+    "end": 4419.0,
+    "text": "spowodować, że to przewidywanie było"
+  },
+  {
+    "start": 4419.0,
+    "end": 4421.02,
+    "text": "nieprawidłowe, robiąc coś odwrotnego."
+  },
+  {
+    "start": 4421.96,
+    "end": 4423.22,
+    "text": "Czyli taka jest"
+  },
+  {
+    "start": 4423.22,
+    "end": 4423.98,
+    "text": "idea tego dowodu."
+  },
+  {
+    "start": 4425.22,
+    "end": 4426.26,
+    "text": "A to byłoby"
+  },
+  {
+    "start": 4426.26,
+    "end": 4428.38,
+    "text": "w sensie zmiana przyszłości, która"
+  },
+  {
+    "start": 4428.38,
+    "end": 4430.74,
+    "text": "nastąpi, jest nielogiczna"
+  },
+  {
+    "start": 4430.74,
+    "end": 4431.48,
+    "text": "i bezsensowne."
+  },
+  {
+    "start": 4431.78,
+    "end": 4433.52,
+    "text": "Prowadzi do sprzeczności matematycznej."
+  },
+  {
+    "start": 4433.52,
+    "end": 4434.76,
+    "text": "Jasne, rozumiem, dziękuję."
+  },
+  {
+    "start": 4435.36,
+    "end": 4438.18,
+    "text": "Natomiast ten dowód ma oczywiście tę wadę,"
+  },
+  {
+    "start": 4438.54,
+    "end": 4440.28,
+    "text": "że korzystamy z twierdzenia o rekursji,"
+  },
+  {
+    "start": 4440.96,
+    "end": 4443.56,
+    "text": "które podaliśmy sobie tylko jako intuicję."
+  },
+  {
+    "start": 4444.84,
+    "end": 4447.7,
+    "text": "Wobec czego w drugim dowodzie naszego twierdzenia"
+  },
+  {
+    "start": 4447.7,
+    "end": 4451.24,
+    "text": "możemy z twierdzenia o rekursji zrezygnować."
+  },
+  {
+    "start": 4453.46,
+    "end": 4459.24,
+    "text": "Czyli teraz zrobimy ten sam dowód,"
+  },
+  {
+    "start": 4459.48,
+    "end": 4461.76,
+    "text": "ale bez korzystania z twierdzenia o rekursji."
+  },
+  {
+    "start": 4461.76,
+    "end": 4464.32,
+    "text": "Czyli ten sam dowód."
+  },
+  {
+    "start": 4464.74,
+    "end": 4486.91,
+    "text": "Ten sam dowód można przeprowadzić bez odwołania do twierdzenia o rekursji."
+  },
+  {
+    "start": 4488.25,
+    "end": 4492.17,
+    "text": "Co najpierw, rzut oka może się wydawać trudne, a okazuje się, że jest całkiem łatwe."
+  },
+  {
+    "start": 4492.17,
+    "end": 4502.73,
+    "text": "Czyli znowu zakładamy, że problem stopu jest rozstrzygalny."
+  },
+  {
+    "start": 4502.73,
+    "end": 4514.74,
+    "text": "Teraz tworzymy maszynę M następującą."
+  },
+  {
+    "start": 4516.58,
+    "end": 4519.72,
+    "text": "I ta maszyna będzie niemalże identyczna jak poprzednia,"
+  },
+  {
+    "start": 4520.1,
+    "end": 4525.18,
+    "text": "ale z takim małym, ale zaskakującym twistem."
+  },
+  {
+    "start": 4525.82,
+    "end": 4529.42,
+    "text": "A mianowicie, teraz nasza maszyna MX działa następująco."
+  },
+  {
+    "start": 4529.42,
+    "end": 4548.34,
+    "text": "Jeśli wejście x, x należy do h, bo reject, w przeciwnym razie accept."
+  },
+  {
+    "start": 4550.38,
+    "end": 4551.9,
+    "text": "I czemu to działa?"
+  },
+  {
+    "start": 4553.34,
+    "end": 4559.56,
+    "text": "Otóż zwróćmy uwagę, że teraz napisałem cały kod maszyny M, nie odwołując się do jej kodu."
+  },
+  {
+    "start": 4560.32,
+    "end": 4561.08,
+    "text": "Zgadzasz się, Haroldzie?"
+  },
+  {
+    "start": 4562.88,
+    "end": 4565.96,
+    "text": "Tak, bo nie ma żadnej wzmianki litery M."
+  },
+  {
+    "start": 4565.96,
+    "end": 4583.57,
+    "text": "Dokładnie tak. I teraz możemy sobie zadać pytanie, czy M akceptuje słowo M?"
+  },
+  {
+    "start": 4583.57,
+    "end": 4616.82,
+    "text": "No i teraz zwróćmy uwagę. Jeśli tak, to oznacza, że MM, czyli ten XX, o który on pyta, należy do H, no bo to oznacza, że M akceptuje to słowo, czyli M odrzuca M."
+  },
+  {
+    "start": 4616.82,
+    "end": 4645.03,
+    "text": "No to jest sprzeczność. Ale jeśli nie, to znaczy, że MM nie należy do H, czyli jak nie należy, to M akceptuje."
+  },
+  {
+    "start": 4647.36,
+    "end": 4654.24,
+    "text": "Czyli M akceptuje opis M. No i znowu dostajemy sprzeczność."
+  },
+  {
+    "start": 4654.24,
+    "end": 4666.22,
+    "text": "I to jest dokładnie to samo rozumowanie, co poprzednio, tylko zwróćmy uwagę,"
+  },
+  {
+    "start": 4666.5,
+    "end": 4674.22,
+    "text": "że poprzednio zrobiliśmy sobie tę maszynę tak, że ona sama otrzymuje swój własny kod"
+  },
+  {
+    "start": 4674.22,
+    "end": 4676.88,
+    "text": "i to było łatwe, żeby o tym myśleć."
+  },
+  {
+    "start": 4677.34,
+    "end": 4686.3,
+    "text": "A tutaj po prostu ona pyta o parę XX w problemie stopu i tak się składa,"
+  },
+  {
+    "start": 4686.3,
+    "end": 4695.98,
+    "text": "że jeśli akurat zapytamy ją o słowo, które w zupełnym przypadkiem akurat koduje dokładnie jej kod,"
+  },
+  {
+    "start": 4696.3,
+    "end": 4700.48,
+    "text": "znaczy jest dokładnie jej kodowaniem, no to mamy właśnie pytanie o to MM"
+  },
+  {
+    "start": 4700.48,
+    "end": 4707.24,
+    "text": "i dokładnie to samo rozumowanie, które było poprzednio poprawne, teraz też jest."
+  },
+  {
+    "start": 4708.88,
+    "end": 4710.48,
+    "text": "Czy to przyjmujesz, Haraldzie?"
+  },
+  {
+    "start": 4710.48,
+    "end": 4732.86,
+    "text": "Trochę tak, chociaż chciałbym dopytać o jedną rzecz, bo mówi Pan tutaj o tym, że po prostu przekazujemy tą maszynę Turinga i wtedy on ją odrzuca, że tak przypadkowo po prostu przekazujemy tą maszynę Turinga. I w takiej sytuacji czemu mamy tutaj dwa argumenty, skoro wywołujemy tylko jeden, czyli tylko tą maszynę?"
+  },
+  {
+    "start": 4732.86,
+    "end": 4735.68,
+    "text": "Bo zwróćmy uwagę, że w problemie stopu"
+  },
+  {
+    "start": 4735.68,
+    "end": 4737.4,
+    "text": "mamy zakodowaną parę słów."
+  },
+  {
+    "start": 4739.38,
+    "end": 4741.5,
+    "text": "I tutaj mamy, czy m akceptuje"
+  },
+  {
+    "start": 4741.5,
+    "end": 4743.66,
+    "text": "x, a jeśli"
+  },
+  {
+    "start": 4743.66,
+    "end": 4745.5,
+    "text": "x akurat jest z kodowaniem m, no to mamy"
+  },
+  {
+    "start": 4745.5,
+    "end": 4747.68,
+    "text": "mm, czy m akceptuje swój własny opis."
+  },
+  {
+    "start": 4749.12,
+    "end": 4749.46,
+    "text": "Okej,"
+  },
+  {
+    "start": 4749.52,
+    "end": 4750.46,
+    "text": "teraz rozumiem. Czyli"
+  },
+  {
+    "start": 4750.46,
+    "end": 4753.5,
+    "text": "ten dowód można by sobie rozrysować"
+  },
+  {
+    "start": 4753.5,
+    "end": 4755.2,
+    "text": "na takiej po prostu macierzy,"
+  },
+  {
+    "start": 4755.26,
+    "end": 4756.96,
+    "text": "czy tam takiej tabelce, gdzie"
+  },
+  {
+    "start": 4756.96,
+    "end": 4759.7,
+    "text": "wiersze to są algorytmy"
+  },
+  {
+    "start": 4759.7,
+    "end": 4761.06,
+    "text": "i kolumny to też są algorytmy,"
+  },
+  {
+    "start": 4761.06,
+    "end": 4762.88,
+    "text": "jest, czy one się kończą, powiedzmy,"
+  },
+  {
+    "start": 4763.56,
+    "end": 4764.74,
+    "text": "i jeśli trafimy"
+  },
+  {
+    "start": 4764.74,
+    "end": 4767.0,
+    "text": "na wiersz M i na kolumnę"
+  },
+  {
+    "start": 4767.0,
+    "end": 4768.72,
+    "text": "M, to tam będzie paradoks,"
+  },
+  {
+    "start": 4768.86,
+    "end": 4770.84,
+    "text": "bo tam jednocześnie jest to jakby accept i reject."
+  },
+  {
+    "start": 4772.18,
+    "end": 4772.92,
+    "text": "Myślę, że to jest"
+  },
+  {
+    "start": 4772.92,
+    "end": 4774.08,
+    "text": "dobry sposób myślenia o tym."
+  },
+  {
+    "start": 4774.6,
+    "end": 4776.68,
+    "text": "Okej, dziękuję. I co więcej, jest to bardzo"
+  },
+  {
+    "start": 4776.68,
+    "end": 4778.88,
+    "text": "dobry sposób, żeby przejść"
+  },
+  {
+    "start": 4778.88,
+    "end": 4779.9,
+    "text": "do trzeciego dowodu"
+  },
+  {
+    "start": 4779.9,
+    "end": 4782.4,
+    "text": "nierozstrzygalności problemu stopu,"
+  },
+  {
+    "start": 4782.94,
+    "end": 4784.72,
+    "text": "bo zwróćmy uwagę, że te dwa dowody, które"
+  },
+  {
+    "start": 4784.72,
+    "end": 4785.56,
+    "text": "pokazaliśmy... Proszę, jeszcze?"
+  },
+  {
+    "start": 4786.96,
+    "end": 4788.78,
+    "text": "Nie wiem, czy to jest głupie, ale"
+  },
+  {
+    "start": 4788.78,
+    "end": 4790.86,
+    "text": "jakby, nie wiem, czy to może"
+  },
+  {
+    "start": 4790.86,
+    "end": 4795.68,
+    "text": "że wynika z definicji h, ale bez tego odwołania do twierdzenia rekursji,"
+  },
+  {
+    "start": 4796.84,
+    "end": 4801.68,
+    "text": "jakby skąd my wiemy, że m, jakby dlaczego oczywiste jest,"
+  },
+  {
+    "start": 4801.9,
+    "end": 4803.72,
+    "text": "że m nie powinno odrzucać m?"
+  },
+  {
+    "start": 4804.48,
+    "end": 4807.06,
+    "text": "Dlaczego maszyna nie powinna odrzucać własnego kodu?"
+  },
+  {
+    "start": 4808.26,
+    "end": 4810.08,
+    "text": "To znaczy, bo tak stworzyliśmy tę maszynę."
+  },
+  {
+    "start": 4810.08,
+    "end": 4815.38,
+    "text": "Zwróćmy uwagę, że jeśli m, czy jeśli maszyna m akceptuje słowo m,"
+  },
+  {
+    "start": 4816.4,
+    "end": 4820.66,
+    "text": "no to jedyny sposób, żeby ona zaakceptowała, to to, że wykonała ten akcept w tym miejscu."
+  },
+  {
+    "start": 4820.86,
+    "end": 4822.86,
+    "text": "Zgadza się pan?"
+  },
+  {
+    "start": 4822.86,
+    "end": 4824.86,
+    "text": "Tak."
+  },
+  {
+    "start": 4824.86,
+    "end": 4830.86,
+    "text": "A żeby być w tym miejscu, to znaczy, że to M, M nie należy do H."
+  },
+  {
+    "start": 4830.86,
+    "end": 4840.63,
+    "text": "Ale z drugiej strony M akceptuje M, oznacza, że M, M należy do H."
+  },
+  {
+    "start": 4840.63,
+    "end": 4845.63,
+    "text": "Czyli mamy jednocześnie M, M należy do H i M, M nie należy do H."
+  },
+  {
+    "start": 4845.63,
+    "end": 4849.63,
+    "text": "Dobrze, dobrze, rozumiem. Dziękuję."
+  },
+  {
+    "start": 4849.63,
+    "end": 4855.63,
+    "text": "Przepraszam, a gdzie skorzystaliśmy z założenia, że H jest rozstrzygalne?"
+  },
+  {
+    "start": 4855.63,
+    "end": 4866.95,
+    "text": "Dokładnie w tym ifie korzystamy z tego, bo wiemy, że maszyna albo zakończy działanie i odrzuci, albo zakończy działanie i zaakceptuje, ale się nie zawiesi."
+  },
+  {
+    "start": 4867.87,
+    "end": 4880.71,
+    "text": "I w tym miejscu, czy m akceptuje słowo m, rozważaliśmy tylko przypadki, jeśli zaakceptuje, jeśli nie zaakceptuje, ale ok, tutaj powinienem to napisać bardziej wprost, jeśli odrzuci wprost."
+  },
+  {
+    "start": 4886.12,
+    "end": 4889.18,
+    "text": "Czyli nie rozważamy w przypadku, jeśli się zawiesi,"
+  },
+  {
+    "start": 4889.56,
+    "end": 4893.38,
+    "text": "no bo założyliśmy rozstrzygalność."
+  },
+  {
+    "start": 4895.24,
+    "end": 4896.8,
+    "text": "A gdzie wywołujemy tą maszynę?"
+  },
+  {
+    "start": 4897.68,
+    "end": 4901.34,
+    "text": "No dokładnie w miejscu if x, x należy do h."
+  },
+  {
+    "start": 4901.34,
+    "end": 4906.5,
+    "text": "To jest tak naprawdę pytanie o to, czy ta para x, x należy do problemu stopu."
+  },
+  {
+    "start": 4907.54,
+    "end": 4912.88,
+    "text": "Czyli tutaj zamiast tego x, x moglibyśmy sobie wyobrazić,"
+  },
+  {
+    "start": 4912.88,
+    "end": 4916.68,
+    "text": "że mamy fragment kodu, który mówi,"
+  },
+  {
+    "start": 4916.9,
+    "end": 4923.26,
+    "text": "jeśli mhxx akceptuje"
+  },
+  {
+    "start": 4923.26,
+    "end": 4930.57,
+    "text": "i mh to byłaby maszyna rozstrzygająca OH."
+  },
+  {
+    "start": 4933.38,
+    "end": 4941.79,
+    "text": "Okej, dziękuję bardzo."
+  },
+  {
+    "start": 4942.35,
+    "end": 4943.19,
+    "text": "Świetnie."
+  },
+  {
+    "start": 4944.03,
+    "end": 4945.65,
+    "text": "Dobrze, mamy już czasu dość niewiele,"
+  },
+  {
+    "start": 4945.87,
+    "end": 4949.71,
+    "text": "więc tego trzeciego dowodu pewnie zobaczymy tylko główną intuicję."
+  },
+  {
+    "start": 4949.71,
+    "end": 4965.21,
+    "text": "Natomiast to, co jest krytyczne dla tych dwóch dowodów, które już zobaczyliśmy, to jest to, że żeby te dowody przeprowadzić, to trzeba wiedzieć, że mamy myśleć o problemie stopu."
+  },
+  {
+    "start": 4965.21,
+    "end": 4985.03,
+    "text": "No w oczywisty sposób. Trzeba mieć problem stopu, trzeba wpaść na pomysł, że to jest przykład nierozstrzygalnego języka, żeby takie dowody wykonać. Natomiast jak Turing swoje rozważenia przeprowadzał, to nie wiedział, że to jest właśnie ten język, na który należy spojrzeć."
+  },
+  {
+    "start": 4985.03,
+    "end": 4987.47,
+    "text": "wobec czego"
+  },
+  {
+    "start": 4987.47,
+    "end": 4989.89,
+    "text": "to co zrobił"
+  },
+  {
+    "start": 4989.89,
+    "end": 4992.37,
+    "text": "to rozwarł"
+  },
+  {
+    "start": 4992.37,
+    "end": 4994.19,
+    "text": "tak zwaną diagonalizację kantora"
+  },
+  {
+    "start": 4994.19,
+    "end": 4996.35,
+    "text": "i to jest też podstawa"
+  },
+  {
+    "start": 4996.35,
+    "end": 4998.57,
+    "text": "dowodów, że nieskończoności"
+  },
+  {
+    "start": 4998.57,
+    "end": 4999.55,
+    "text": "są różnych rozmiarów"
+  },
+  {
+    "start": 4999.55,
+    "end": 5002.03,
+    "text": "i"
+  },
+  {
+    "start": 5002.03,
+    "end": 5004.09,
+    "text": "zaczniemy to sobie pisać, natomiast"
+  },
+  {
+    "start": 5004.09,
+    "end": 5006.19,
+    "text": "pewnie wszystko co teraz piszemy powtórzymy na"
+  },
+  {
+    "start": 5006.19,
+    "end": 5008.21,
+    "text": "wykładzie czwartym, ale tak czy tak"
+  },
+  {
+    "start": 5008.21,
+    "end": 5009.89,
+    "text": "troszeczkę intuicji warto zbudować"
+  },
+  {
+    "start": 5009.89,
+    "end": 5012.35,
+    "text": "czyli będzie to metoda"
+  },
+  {
+    "start": 5012.35,
+    "end": 5016.08,
+    "text": "diagonalizacji"
+  },
+  {
+    "start": 5016.08,
+    "end": 5029.54,
+    "text": "I teraz to nawiasem mówiąc, ktoś tutaj powiedział o pewnej macierze i to jest bardzo, bardzo dobra obserwacja."
+  },
+  {
+    "start": 5029.96,
+    "end": 5036.56,
+    "text": "Więc wyobraźmy sobie taką macierz, gdzie weźmiemy najpierw kolejne symbole, czyli czytam kolejne słowa."
+  },
+  {
+    "start": 5036.56,
+    "end": 5047.96,
+    "text": "Słowo puste, słowo 0, 1, 0, 0, 0, 1, 0, 1, 1, 0, 0, 0 i tak dalej."
+  },
+  {
+    "start": 5047.96,
+    "end": 5084.94,
+    "text": "I teraz tak samo możemy sobie wyobrazić kolejne słowa tutaj. Taką macierz można sobie wyobrazić. Teraz powiedzieliśmy, że każde słowo, czy każda lidba, każde słowo tak naprawdę koduje nam jakąś maszynę."
+  },
+  {
+    "start": 5084.94,
+    "end": 5101.32,
+    "text": "Jeśli to jest zgodne z naszą maszyną uniwersalną, którą mieliśmy na początku, to jest to dokładnie to, co jest zakodowane przez tę maszynę uniwersalną, a jeśli to jest coś, co z tym formatem jest niezgodne, to możemy powiedzieć, że to jest jakaś tam stała maszyna, która robi jakąś tam konkretną rzecz."
+  },
+  {
+    "start": 5101.32,
+    "end": 5108.44,
+    "text": "Ale to w szczególności oznacza, że te kolumny tutaj możemy interpretować jak maszyny Turinga."
+  },
+  {
+    "start": 5110.52,
+    "end": 5119.46,
+    "text": "Czyli możemy powiedzieć, że to jest jakaś pierwsza maszyna, druga maszyna, trzecia maszyna, czwarta maszyna, piąta i tak dalej."
+  },
+  {
+    "start": 5120.94,
+    "end": 5121.96,
+    "text": "Zgadzasz się, Haroldzie?"
+  },
+  {
+    "start": 5123.3,
+    "end": 5123.8,
+    "text": "Tak."
+  },
+  {
+    "start": 5124.48,
+    "end": 5127.78,
+    "text": "I teraz pierwsza maszyna na przykład akceptuje wszystkie słowa."
+  },
+  {
+    "start": 5129.32,
+    "end": 5131.14,
+    "text": "Więc wpisuje sobie, że akceptuje."
+  },
+  {
+    "start": 5135.32,
+    "end": 5137.36,
+    "text": "Druga maszyna trochę odrzuca,"
+  },
+  {
+    "start": 5137.62,
+    "end": 5139.12,
+    "text": "potem coś akceptuje, odrzuca."
+  },
+  {
+    "start": 5140.8,
+    "end": 5141.48,
+    "text": "Jakoś tam"
+  },
+  {
+    "start": 5141.48,
+    "end": 5143.26,
+    "text": "tę macierz mamy wypełnioną."
+  },
+  {
+    "start": 5151.44,
+    "end": 5152.8,
+    "text": "Prawda? Coś tutaj się dzieje."
+  },
+  {
+    "start": 5153.28,
+    "end": 5154.94,
+    "text": "Rozumiem, że nie muszę tego wypełniać"
+  },
+  {
+    "start": 5154.94,
+    "end": 5155.3,
+    "text": "całego."
+  },
+  {
+    "start": 5161.13,
+    "end": 5165.47,
+    "text": "Do tej pory jest to"
+  },
+  {
+    "start": 5165.47,
+    "end": 5167.59,
+    "text": "taka nieskończona macierz."
+  },
+  {
+    "start": 5167.59,
+    "end": 5169.17,
+    "text": "Nie wątpliwie można ją sobie wyobrazić."
+  },
+  {
+    "start": 5169.53,
+    "end": 5173.86,
+    "text": "Prawda? Haroldzie?"
+  },
+  {
+    "start": 5174.8,
+    "end": 5175.46,
+    "text": "Tak, tak, tak."
+  },
+  {
+    "start": 5176.04,
+    "end": 5178.94,
+    "text": "I teraz to, co zrobię, to patrzę na przekątną"
+  },
+  {
+    "start": 5178.94,
+    "end": 5180.0,
+    "text": "tej macierze."
+  },
+  {
+    "start": 5180.02,
+    "end": 5182.34,
+    "text": "diagonalizacja, czyli"
+  },
+  {
+    "start": 5182.34,
+    "end": 5184.74,
+    "text": "coś z przekątną ma"
+  },
+  {
+    "start": 5184.74,
+    "end": 5188.0,
+    "text": "wspólnego. I teraz"
+  },
+  {
+    "start": 5188.0,
+    "end": 5189.96,
+    "text": "to, co zrobię, to zbuduję"
+  },
+  {
+    "start": 5189.96,
+    "end": 5191.46,
+    "text": "język, który bierze,"
+  },
+  {
+    "start": 5193.76,
+    "end": 5194.1,
+    "text": "patrzy się"
+  },
+  {
+    "start": 5194.1,
+    "end": 5195.78,
+    "text": "na przekątną i robi"
+  },
+  {
+    "start": 5195.78,
+    "end": 5197.52,
+    "text": "odwrotność tego, co jest na przekątnej."
+  },
+  {
+    "start": 5198.34,
+    "end": 5199.28,
+    "text": "Czyli tutaj odrzucam,"
+  },
+  {
+    "start": 5199.92,
+    "end": 5200.7,
+    "text": "tutaj akceptuję,"
+  },
+  {
+    "start": 5201.9,
+    "end": 5202.46,
+    "text": "odrzucam,"
+  },
+  {
+    "start": 5204.1,
+    "end": 5205.1,
+    "text": "akceptuję i tak dalej."
+  },
+  {
+    "start": 5207.47,
+    "end": 5207.57,
+    "text": "OK?"
+  },
+  {
+    "start": 5209.01,
+    "end": 5213.67,
+    "text": "I teraz ten język"
+  },
+  {
+    "start": 5213.67,
+    "end": 5238.25,
+    "text": "jest nierozstrzygalny, ten język jest nierozstrzygalny, a jest tak dlatego, że gdyby on był rozstrzygalny to znaczy, że rozstrzygałaby o nim jakaś maszyna Turinga, prawda?"
+  },
+  {
+    "start": 5238.25,
+    "end": 5240.25,
+    "text": "Zgoda Haroldzie?"
+  },
+  {
+    "start": 5240.25,
+    "end": 5241.25,
+    "text": "Tak."
+  },
+  {
+    "start": 5241.25,
+    "end": 5243.01,
+    "text": "Na przykład byłaby to maszyna M4."
+  },
+  {
+    "start": 5243.49,
+    "end": 5245.47,
+    "text": "Znaczy musiałaby być gdzieś na mojej liście."
+  },
+  {
+    "start": 5246.63,
+    "end": 5248.55,
+    "text": "A gdyby to była maszyna M4,"
+  },
+  {
+    "start": 5251.14,
+    "end": 5254.04,
+    "text": "to jej język byłby dokładnie tutaj"
+  },
+  {
+    "start": 5254.04,
+    "end": 5262.0,
+    "text": "i dokładnie w tym miejscu M4 popełnia błąd."
+  },
+  {
+    "start": 5264.06,
+    "end": 5268.7,
+    "text": "Tutaj M4 popełnia błąd."
+  },
+  {
+    "start": 5274.27,
+    "end": 5276.11,
+    "text": "Więc na pewno..."
+  },
+  {
+    "start": 5276.11,
+    "end": 5279.17,
+    "text": "Już abstrahując od tego, że być może M4 w ogóle nie rozstrzyga o języku,"
+  },
+  {
+    "start": 5279.27,
+    "end": 5280.31,
+    "text": "bo może się nie kończy,"
+  },
+  {
+    "start": 5280.31,
+    "end": 5302.98,
+    "text": "ale na pewno daje inny wynik niż miałbym mieć, więc na pewno nie rozstrzyga o nazwę to odwrotnej przekątnej, prawda?"
+  },
+  {
+    "start": 5303.52,
+    "end": 5307.44,
+    "text": "Czyli M4 na pewno nie rozstrzyga, ale co więcej żadna z tych maszyn nie rozstrzyga,"
+  },
+  {
+    "start": 5307.52,
+    "end": 5311.46,
+    "text": "no bo każda w pewnym momencie trafia na swoją przekątną, prawda?"
+  },
+  {
+    "start": 5311.64,
+    "end": 5316.16,
+    "text": "Czyli jest w tym momencie jasne, że ten język jest nierozstrzygalny."
+  },
+  {
+    "start": 5316.16,
+    "end": 5327.16,
+    "text": "Co więcej, w zasadzie te wszystkie maszyny, one nawet akceptują całe RE, więc mamy nawet język, który nie dość, że jest nierozstrzygalny, to nawet nie należy do RE."
+  },
+  {
+    "start": 5327.16,
+    "end": 5330.16,
+    "text": "Czy to jest do przyjęcia Haroldzia?"
+  },
+  {
+    "start": 5330.16,
+    "end": 5340.16,
+    "text": "Tak, to znaczy każda z tych maszyn musiałaby w pewnym momencie przejść przez przekątną i jednocześnie akceptować i odrzucać, co jest nielogiczne."
+  },
+  {
+    "start": 5340.16,
+    "end": 5352.16,
+    "text": "A teraz gdybyśmy chcieli zapisać, wygląda na to, że jednak nam się udało ten cały dowód w zasadzie pokazać, więc nie będziemy do niego wracać, ale jeszcze kluczowa rzecz jest taka, co to jest na tej przekątnej?"
+  },
+  {
+    "start": 5352.16,
+    "end": 5377.22,
+    "text": "Otóż gdybyśmy chcieli ten język zapisać, to ten język przekątnej to jest zbiór opisów maszyn M takichże i teraz to tak naprawdę oznacza, że M nie akceptuje swojego opisu."
+  },
+  {
+    "start": 5377.22,
+    "end": 5396.0,
+    "text": "Prawda? Czyli jeśli tutaj akurat m1, czyli epsilon, akceptuje epsilon, to my odrzucamy, a jak m2 odrzuca swój własny opis, czyli 0, no to my akceptujemy."
+  },
+  {
+    "start": 5396.0,
+    "end": 5399.78,
+    "text": "Prawda? Widać, że to jest ten język? Tak."
+  },
+  {
+    "start": 5400.64,
+    "end": 5401.72,
+    "text": "A teraz zwróćmy uwagę,"
+  },
+  {
+    "start": 5402.82,
+    "end": 5404.42,
+    "text": "że jak wykonamy jeszcze jeden krok,"
+  },
+  {
+    "start": 5407.15,
+    "end": 5408.65,
+    "text": "to z kolei dopełnienie L"
+  },
+  {
+    "start": 5408.65,
+    "end": 5410.61,
+    "text": "to jest tak z grubsza rzecz biorąc,"
+  },
+  {
+    "start": 5410.83,
+    "end": 5412.17,
+    "text": "pomijając jakieś tam"
+  },
+  {
+    "start": 5412.17,
+    "end": 5414.61,
+    "text": "nieistotne szczegóły, to jest opis takich"
+  },
+  {
+    "start": 5414.61,
+    "end": 5416.31,
+    "text": "maszyn M, że M"
+  },
+  {
+    "start": 5416.31,
+    "end": 5418.67,
+    "text": "akceptuje"
+  },
+  {
+    "start": 5418.67,
+    "end": 5422.43,
+    "text": "swój własny opis."
+  },
+  {
+    "start": 5424.54,
+    "end": 5425.76,
+    "text": "A zwróćmy uwagę, że tutaj"
+  },
+  {
+    "start": 5425.76,
+    "end": 5428.0,
+    "text": "jeśli zamienimy teraz,"
+  },
+  {
+    "start": 5428.64,
+    "end": 5430.06,
+    "text": "jak pomyśleć o tym chwilkę,"
+  },
+  {
+    "start": 5430.82,
+    "end": 5431.96,
+    "text": "to 100 już jest w zasadzie"
+  },
+  {
+    "start": 5431.96,
+    "end": 5433.38,
+    "text": "kroczek do tego, że H,"
+  },
+  {
+    "start": 5434.52,
+    "end": 5434.9,
+    "text": "czyli ten"
+  },
+  {
+    "start": 5434.94,
+    "end": 5452.28,
+    "text": "opis mx, mx akceptuje, albo innymi słowy m akceptuje, x."
+  },
+  {
+    "start": 5454.1,
+    "end": 5457.8,
+    "text": "No to jest w zasadzie już tylko po prostu troszkę uogólniony język L-dopełnienie."
+  },
+  {
+    "start": 5458.72,
+    "end": 5464.0,
+    "text": "Czyli od tego argumentu przekątniowego, od argumentu diagonalizacji,"
+  },
+  {
+    "start": 5465.08,
+    "end": 5468.74,
+    "text": "jest seria logicznych kroków, która prowadzi nas wprost do problemu stopu."
+  },
+  {
+    "start": 5471.71,
+    "end": 5472.57,
+    "text": "Czy widzisz to, Harodzie?"
+  },
+  {
+    "start": 5473.93,
+    "end": 5475.93,
+    "text": "Tak, tak, chyba tak."
+  },
+  {
+    "start": 5476.93,
+    "end": 5479.93,
+    "text": "No więc jak widać, to myśmy to zrobili..."
+  },
+  {
+    "start": 5481.93,
+    "end": 5486.93,
+    "text": "Czy jeszcze raz, jakie mają te maszyny związek z symbolami na kolumnach i na wierszach?"
+  },
+  {
+    "start": 5487.93,
+    "end": 5497.93,
+    "text": "No tak, maszyna M1 to jest epsilon, maszyna M2 to jest 0, czyli to jest zakodowane, a tu nadaliśmy symboliczną nazwę maszynie."
+  },
+  {
+    "start": 5497.93,
+    "end": 5502.77,
+    "text": "A, czyli tutaj są opisy, a na dłużę są, jaka słowa dajemy."
+  },
+  {
+    "start": 5503.29,
+    "end": 5506.89,
+    "text": "Tak, tak. Natomiast oczywiście koniec końców to są po prostu ciągi zer i jedynek,"
+  },
+  {
+    "start": 5507.05,
+    "end": 5518.28,
+    "text": "więc jest to ten sam typ. No i w ten sposób, jak widać, to, co myśmy zrobili w 5 minut,"
+  },
+  {
+    "start": 5518.28,
+    "end": 5522.94,
+    "text": "Turingowi zajęło oczywiście trochę więcej czasu, natomiast dało się od..."
+  },
+  {
+    "start": 5522.94,
+    "end": 5528.26,
+    "text": "Wcześniej istniał podobny dowód Kantora, który właśnie pokazywał, że liczb naturalnych"
+  },
+  {
+    "start": 5528.26,
+    "end": 5531.48,
+    "text": "jest mniej niż zbiorów liczb naturalnych."
+  },
+  {
+    "start": 5532.22,
+    "end": 5537.0,
+    "text": "Turing wziął to, zaadaptował to właśnie do modelu obliczeń, do maszyn Turinga"
+  },
+  {
+    "start": 5537.0,
+    "end": 5541.34,
+    "text": "i w ten sposób był w stanie wyprowadzić problem stopu"
+  },
+  {
+    "start": 5541.34,
+    "end": 5543.08,
+    "text": "i fakt, że ten problem jest nierozstrzygalny."
+  },
+  {
+    "start": 5543.96,
+    "end": 5547.26,
+    "text": "Teraz nawiasem mówiąc, skoro wiemy, że problem stopu należy do RE,"
+  },
+  {
+    "start": 5547.98,
+    "end": 5551.16,
+    "text": "to tutaj nam wyszedł język, który jest nierozstrzygalny i nie w RE,"
+  },
+  {
+    "start": 5551.76,
+    "end": 5552.68,
+    "text": "ale jest w kore."
+  },
+  {
+    "start": 5553.48,
+    "end": 5559.74,
+    "text": "Więc przy okazji mamy też przykład języka z kore, który nie jest w RE."
+  },
+  {
+    "start": 5559.74,
+    "end": 5570.66,
+    "text": "Więc wiemy także, że już z samego faktu, że mamy także język nierozstrzygalny w RE, to też wynika, że klasy RE i KRE są różne."
+  },
+  {
+    "start": 5571.12,
+    "end": 5578.88,
+    "text": "Dobrze, przekroczyliśmy czas, za co przepraszam. Jeśli są jeszcze jakieś pytania, to odpowiem, a jak nie, to kończymy."
+  },
+  {
+    "start": 5578.88,
+    "end": 5596.24,
+    "text": "Ja miałem pytanie, raczej krótkie. W ogóle sam ten dowód z tą diagonalizacją kantora, on bazuje na tym, że my wypisujemy w tych wierszach wszystkie możliwe maszyny Turinga?"
+  },
+  {
+    "start": 5596.24,
+    "end": 5606.1,
+    "text": "Tak. Znaczy moglibyśmy zmodyfikować ten dowód i na przykład wyobrazić sobie, że mamy wyłącznie maszyny rozstrzygające o językach. Też można by tak zrobić."
+  },
+  {
+    "start": 5606.1,
+    "end": 5614.98,
+    "text": "to można zrobić w ten sposób, że maszyna M1 realizuje to, co ten kod Epsilon tutaj mówi,"
+  },
+  {
+    "start": 5615.14,
+    "end": 5616.16,
+    "text": "ale tylko przez jeden krok."
+  },
+  {
+    "start": 5616.54,
+    "end": 5623.5,
+    "text": "Ale powiedzmy, nie przez jeden krok, bo to by było źle."
+  },
+  {
+    "start": 5629.6,
+    "end": 5632.24,
+    "text": "Musielibyśmy sobie, ok, w tym momencie nie przeprowadzamy."
+  },
+  {
+    "start": 5632.54,
+    "end": 5636.4,
+    "text": "Powiedzmy, że moglibyśmy tutaj się zawęzić do maszyn rozstrzygających,"
+  },
+  {
+    "start": 5636.4,
+    "end": 5638.68,
+    "text": "odpowiednio modyfikując ich kod."
+  },
+  {
+    "start": 5638.94,
+    "end": 5643.94,
+    "text": "Ale nie ma potrzeby, żeby to zrobić. Wystarczy, że weźmiemy wszystkie."
+  },
+  {
+    "start": 5643.94,
+    "end": 5645.94,
+    "text": "Dobrze, dziękuję."
+  },
+  {
+    "start": 5645.94,
+    "end": 5654.94,
+    "text": "Ja mam takie pytanie jeszcze, ponieważ nie widzę do końca, dlaczego ta diagonala tworzy nam taki język."
+  },
+  {
+    "start": 5654.94,
+    "end": 5665.94,
+    "text": "Ponieważ np. dla maszyny drugiej maszyna zaakceptuje kod swojej maszyny."
+  },
+  {
+    "start": 5665.94,
+    "end": 5673.94,
+    "text": "Zwróćmy uwagę, maszyna M2 nie akceptuje słowa 0, bo R jest na czarno."
+  },
+  {
+    "start": 5673.94,
+    "end": 5680.94,
+    "text": "I dopiero nasz język L akceptuje opis maszyny M2, ponieważ ona nie akceptuje własnego kodu."
+  },
+  {
+    "start": 5680.94,
+    "end": 5687.94,
+    "text": "Czyli skoro M2 nie akceptuje M2, to opis M2 należy do naszego języka L, dlatego tu mamy akceptację."
+  },
+  {
+    "start": 5687.94,
+    "end": 5696.35,
+    "text": "Czyli to co robi maszyna M2 to jest na czarno"
+  },
+  {
+    "start": 5696.35,
+    "end": 5701.35,
+    "text": "Chodzi nam o to, że naprawdę M nie akceptuje M"
+  },
+  {
+    "start": 5701.35,
+    "end": 5708.35,
+    "text": "Tak, tylko M nie akceptuje M to jest warunek dla języka L, który tutaj opisaliśmy"
+  },
+  {
+    "start": 5708.35,
+    "end": 5714.27,
+    "text": "To co robi maszyna M2 jest zapisane na czarno"
+  },
+  {
+    "start": 5714.27,
+    "end": 5722.93,
+    "text": "Teraz, skoro maszyna M2 nie akceptuje zera, to można powiedzieć, że M2 nie akceptuje M2, no bo 0 to jest M2, prawda?"
+  },
+  {
+    "start": 5723.25,
+    "end": 5723.93,
+    "text": "No tak."
+  },
+  {
+    "start": 5723.93,
+    "end": 5731.35,
+    "text": "Czyli skoro M2 nie akceptuje M2, to znaczy, że M2 należy do naszego języka L, no bo spełnia ten warunek."
+  },
+  {
+    "start": 5731.41,
+    "end": 5732.49,
+    "text": "Okej, rzeczywiście."
+  },
+  {
+    "start": 5732.85,
+    "end": 5733.95,
+    "text": "I dlatego mamy akceptację."
+  },
+  {
+    "start": 5734.71,
+    "end": 5738.25,
+    "text": "Dobrze, to w takim razie, dlaczego M3 również należy do tego języka?"
+  },
+  {
+    "start": 5738.83,
+    "end": 5739.65,
+    "text": "M3 nie należy."
+  },
+  {
+    "start": 5739.65,
+    "end": 5749.65,
+    "text": "Zwróćmy uwagę, że M3 akceptuje słowo 1, czyli akceptuje swój własny opis, więc na czerwono jest R. Odrzuca."
+  },
+  {
+    "start": 5749.65,
+    "end": 5760.08,
+    "text": "Bo skoro M3 akceptuje M3, to nie spełnia tego warunku i nie należy do języka L."
+  },
+  {
+    "start": 5760.08,
+    "end": 5766.08,
+    "text": "Dobra. Czyli ta diagonala nie tworzy nam w całości tego języka."
+  },
+  {
+    "start": 5766.08,
+    "end": 5770.16,
+    "text": "Nie no, tworzy."
+  },
+  {
+    "start": 5770.16,
+    "end": 5773.16,
+    "text": "Ale M3 nie należy do niego."
+  },
+  {
+    "start": 5773.16,
+    "end": 5776.52,
+    "text": "No tak, ale to zależy, co Pan ma na myśli przez tworzenie języka."
+  },
+  {
+    "start": 5781.52,
+    "end": 5785.92,
+    "text": "No rzeczywiście, tutaj chyba, no bo skoro on nie należy do języka,"
+  },
+  {
+    "start": 5788.0,
+    "end": 5792.98,
+    "text": "to troszkę się chyba pogubiłem w tych pojęciach."
+  },
+  {
+    "start": 5793.74,
+    "end": 5796.28,
+    "text": "Nie, no to jest, znaczy to nie jest łatwy dowód."
+  },
+  {
+    "start": 5796.68,
+    "end": 5800.68,
+    "text": "To akurat przemyślić sobie to przez pewien czas, to nie jest zła rzecz."
+  },
+  {
+    "start": 5803.55,
+    "end": 5804.39,
+    "text": "Dobra, dziękuję."
+  },
+  {
+    "start": 5804.39,
+    "end": 5812.2,
+    "text": "Miałem tylko jedno pytanie, króciutkie."
+  },
+  {
+    "start": 5812.88,
+    "end": 5814.98,
+    "text": "Mianowicie wracając do enumeratora,"
+  },
+  {
+    "start": 5815.02,
+    "end": 5818.04,
+    "text": "jak było na początku podane, że nie posiada on stanu akceptującego"
+  },
+  {
+    "start": 5818.04,
+    "end": 5823.02,
+    "text": "ani stanu kończącego, czy przez stan kończący rozumiemy stan odrzucający,"
+  },
+  {
+    "start": 5823.14,
+    "end": 5824.34,
+    "text": "czy to jest coś jeszcze innego?"
+  },
+  {
+    "start": 5824.78,
+    "end": 5828.02,
+    "text": "Chciałem na pewno powiedzieć odrzucający, ale zobaczmy, co ja tam napisałem."
+  },
+  {
+    "start": 5828.26,
+    "end": 5830.66,
+    "text": "Tak, chciałem napisać tutaj odrzucającego."
+  },
+  {
+    "start": 5832.34,
+    "end": 5832.7,
+    "text": "Dobrze."
+  },
+  {
+    "start": 5833.9,
+    "end": 5835.14,
+    "text": "Więc to już teraz poprawiam."
+  },
+  {
+    "start": 5845.3,
+    "end": 5846.12,
+    "text": "Dziękuję bardzo."
+  },
+  {
+    "start": 5846.68,
+    "end": 5860.7,
+    "text": "To w sumie jak mamy język skończony, to wtedy taka maszyna by wypisywała później słowa jakby powtórzenia w poprzednich słuchach?"
+  },
+  {
+    "start": 5860.7,
+    "end": 5870.56,
+    "text": "Mogłaby robić powtórzenia, a mogłaby po prostu nic nie wypisywać. Po prostu wykonywać całe obliczenia i nigdy nie wejść już do stanu wyliczenia."
+  },
+  {
+    "start": 5870.56,
+    "end": 5871.56,
+    "text": "Okej."
+  },
+  {
+    "start": 5871.56,
+    "end": 5883.01,
+    "text": "Okej, wygląda na to, że więcej pytań nie ma, tak więc dziękuję i do widzenia."
+  },
+  {
+    "start": 5883.01,
+    "end": 5885.01,
+    "text": "Dziękuję, do widzenia."
+  }
+]

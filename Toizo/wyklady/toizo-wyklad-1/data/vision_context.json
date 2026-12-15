@@ -1,0 +1,602 @@
+[
+  {
+    "file": "frame_000025_t00050.jpg",
+    "timestamp": 50.0,
+    "text": "Slajd jest pusty."
+  },
+  {
+    "file": "frame_000041_t00082.jpg",
+    "timestamp": 82.0,
+    "text": "Układ 1\nSprawy organizacyjne\n- UPeL: TO:20 2026/2027"
+  },
+  {
+    "file": "frame_000046_t00092.jpg",
+    "timestamp": 92.0,
+    "text": "### Strona internetowa: upel.agh.edu.pl/course/view.php?id=13101\n\n#### Sekcja ogólna\n- **Link do wykładu (WebEx):** [nieczytelne]\n- **Zasady zdobywania zaliczenia:**\n  - Odbywają się dwa kolokwia, każde warte 6 punktów:\n    - 2 zadania (0/1/2 punkty)\n    - 4 pytania testowe (po 0.5 punkta)\n  - Punkty można też zdobywać w ramach aktywności na ćwiczeniach:\n    - jeden plus to 0.5 punkta\n    - można łącznie zdobyć 4 plusy\n    - nie da się otrzymać więcej niż jednego plusa na jednych ćwiczeniach\n  - Zaliczenie wymaga zgromadzenia 6 punktów"
+  },
+  {
+    "file": "frame_000048_t00096.jpg",
+    "timestamp": 96.0,
+    "text": "### Slajd:\n\n#### Strona internetowa:\n- **Adres URL:** upel.agh.edu.pl/user/index.php?id=13101\n\n#### Struktura strony:\n- **Menu po lewej stronie:**\n  - TOiZO26-27\n  - Ustawienia | Uczestnicy | Oceny\n  - Sekcja ogólna\n    - Link do wykładu (WebEx)\n    - Zasady przedmiotu\n  - Wykłady\n  - Wyniki kolokwiów\n\n- **Menu główne:**\n  - KOKPIT\n  - MOJE KURSY\n  - WYSZUKAJ KURS\n  - TUTORIALE\n  - TRYB EDYCJI\n  - PF\n\n#### Sekcja kursu:\n- **Nazwa kursu:** Teoria Obliczeń i Złożoności Obliczeniowej 2026/2027\n\n#### Sekcja \"Uczestnicy\":\n- **Tabele:**\n  - Kurs\n  - Ustawienia\n  - Uczestnicy\n  - Oceny\n  - Aktywności\n  - Więcej\n\n#### Sekcja \"Zapisani użytkownicy\":\n- **Metody zapisów:**\n  - Wybierz\n- **Grupy:**\n  - Grupy\n  - Grupy nadrzędne\n- **Przegląd:**\n  - Uprawnienia\n  - Pozostali użytkownicy\n  - Sprawdź uprawnienia\n\n#### Sekcja \"Zapisy\":\n- **Zapisy:**\n  - Zapisani użytkownicy\n  - Metody zapisów\n  - Zmiana nazwy ról\n  - Grupy\n  - Grupy nadrzędne\n  - Przegląd\n  - Uprawnienia\n  - Pozostali użytkownicy\n  - Sprawdź uprawnienia\n\n#### Sekcja \"Numer ID\", \"E-mail\", \"Role\", \"Grupy\", \"Ostatni dostęp do kursu\", \"Status\":\n- **Numer ID:** faliszew@agh.edu.pl\n- **E-mail:** faliszew@agh.edu.pl\n- **Role:** Nauczyciel\n- **Grupy:** Bez grup\n- **Ostatni dostęp do kursu:** teraz\n- **Status:** Aktywny\n\n#### Przyciski:\n- **Zapisz użytkowników**\n- **Wyczysć filtry**\n- **Zastosuj filtry**\n\n#### Przyciski po prawej stronie:\n- **Aktywny**\n- **Edytuj**\n- **Usuń**"
+  },
+  {
+    "file": "frame_000051_t00102.jpg",
+    "timestamp": 102.0,
+    "text": "### Metody zapisów\n\n| Nazwa | Użytkownicy | Do góry/W dół | Modyfikuj |\n|-------|-------------|----------------|-----------|\n| Zapisywanie ręczne | 1 | <img src=\"uparrow.png\" alt=\"Up arrow\"/> <img src=\"downarrow.png\" alt=\"Down arrow\"/> | <img src=\"person.png\" alt=\"Person\"/> <img src=\"pencil.png\" alt=\"Pencil\"/> |\n| Zapisywanie samodzielne jako 'Student' | 0 | <img src=\"uparrow.png\" alt=\"Up arrow\"/> <img src=\"downarrow.png\" alt=\"Down arrow\"/> | <img src=\"trash.png\" alt=\"Trash\"/> <img src=\"eye.png\" alt=\"Eye\"/> <img src=\"pencil.png\" alt=\"Pencil\"/> |\n| Dostęp dla gości | 0 | <img src=\"uparrow.png\" alt=\"Up arrow\"/> | <img src=\"trash.png\" alt=\"Trash\"/> <img src=\"eye.png\" alt=\"Eye\"/> <img src=\"pencil.png\" alt=\"Pencil\"/> |\n\nDodaj metodę zapisu: <select>Wybierz...</select>\n\n### Sekcja ogólna\n- Link do wykładu (WebEx)\n- Zasady przedmiotu\n\n### Wykłady\n- Wyniki kolokwiów\n\n### Uczestnicy | Oceny"
+  },
+  {
+    "file": "frame_000056_t00112.jpg",
+    "timestamp": 112.0,
+    "text": "### Zapisywanie samodzielne | UPeL\n\n#### Uczelniana Platforma e-Learningowa\n\n**TOiZO26-27**\n- **Ustawienia**\n  - **Link do wykładu (WebEx)**\n  - **Zasady przedmiotu**\n- **Wykłady**\n- **Wyniki kolokwiów**\n\n#### Sekcja ogólna\n\n- **Zezwól na istniejące rejestracje**\n  - Tak\n- **Zezwalaj na nowe samodzielne zapisy**\n  - Tak\n- **Klucz dostępu**\n  - toizo2627\n- **Użyj grupowych kluczy dostępu do kursu**\n  - Nie\n- **Domyślnie przypisana rola**\n  - Student\n- **Okres uczestnictwa**\n  - 0 dni\n- **Poinformuj o wygasającym dostępie do kursu**\n  - Nie\n- **Próg powiadomienia**\n  - 1 dni\n- **Data początkowa**\n  - 8 października 2026\n- **Data końcowa**\n  - 8 października 2026"
+  },
+  {
+    "file": "frame_000057_t00114.jpg",
+    "timestamp": 114.0,
+    "text": "### Zapisywanie samodzielne jako 'Student'\n\n#### Teoria Obliczeń i Złożoności Obliczeniowej 2026/2027\n\n**Kurs**\n- Ustawienia\n- Uczestnicy\n- Oceny\n- Aktywności\n- Więcej\n\n#### Zapisywanie samodzielne\n\n- Własna nazwa metody zapisów: [nieczytelne]\n- Zezwól na istniejące rejestracje: Tak\n- Zezwalaj na nowe samodzielne zapisy: Tak\n- Klucz dostępu: toizo2627\n- Użyj grupowych kluczy dostępu do kursu: Nie\n- Domyślnie przypisana rolą: Student\n- Okres uczestnictwa: 0 dni\n\n### Uczelniana Platforma e-Learningowa\n- TOiZO26-27\n- Ustawienia | Uczestnicy | Oceny\n- Sekcja ogólna\n  - Link do wykładu (WebEx)\n  - Zasady przedmiotu\n- Wykłady\n- Wyniki kolokwiów"
+  },
+  {
+    "file": "frame_000063_t00126.jpg",
+    "timestamp": 126.0,
+    "text": "### Strona internetowa: upel.agh.edu.pl/course/view.php?id=13101\n\n#### Sekcja ogólna\n- **Link do wykładu (WebEx)**\n\n#### Zasady zdobywania zaliczenia\n- Odbywają się dwa kolokwia, każde warte 6 punktów:\n  - 2 zadania (0/1/2 punkty)\n  - 4 pytania testowe (po 0.5 punkta)\n- Punkty można też zdobywać w ramach aktywności na ćwiczeniach:\n  - jeden plus to 0.5 punkta\n  - można łącznie zdobyć 4 plusy\n  - nie da się otrzymać więcej niż jednego plusa na jednych ćwiczeniach\n- Zaliczenie wymaga zgromadzenia 6 punktów"
+  },
+  {
+    "file": "frame_000065_t00130.jpg",
+    "timestamp": 130.0,
+    "text": "### Strona internetowa: upel.agh.edu.pl/course/view.php?id=13101\n\n#### Sekcja ogólna\n\n- **Link do wykładu (WebEx)**\n\n  **Zasady zdobywania zaliczenia**\n\n  Odbywają się dwa kolokwia, każde warte 6 punktów:\n  - 2 zadania (0/1/2 punkty)\n  - 4 pytania testowe (po 0.5 punkta)\n\n  Punkty można też zdobywać w ramach aktywności na ćwiczeniach:\n  - jeden plus to 0.5 punkta\n  - można łącznie zdobyć 4 plusy\n  - nie da się otrzymać więcej niż jednego plusa na jednych ćwiczeniach\n\n  Zaliczenie wymaga zgromadzenia 6 punktów\n\n- **Wykłady**\n\n- **Wyniki kolokwiów**"
+  },
+  {
+    "file": "frame_000073_t00146.jpg",
+    "timestamp": 146.0,
+    "text": "Kurs: Teoria Obliczeń i Złożoności\n\nPunkty można też zdobywać w ramach aktywności na ćwiczeniach:\n- jeden plus to 0.5 punktu\n- można łącznie zdobyć 4 plusy\n- nie da się otrzymać więcej niż jednego plusa na jednych ćwiczeniach\n\nZaliczenie wymaga zgromadzenia 6 punktów\n\nWykłady\n\nWyniki kolokwiów"
+  },
+  {
+    "file": "frame_000074_t00148.jpg",
+    "timestamp": 148.0,
+    "text": "Kurs: Teoria Obliczeń i Złożoności\n\nPunkty można też zdobywać w ramach aktywności na ćwiczeniach:\n- jeden plus to 0.5 punktu\n- można łącznie zdobyć 4 plusy\n- nie da się otrzymać więcej niż jednego plusa na jednych ćwiczeniach\n\nZaliczenie wymaga zgromadzenia 6 punktów\n\nWykłady\n\nWyniki kolokwiów"
+  },
+  {
+    "file": "frame_000075_t00150.jpg",
+    "timestamp": 150.0,
+    "text": "### Zasady zdobywania zaliczenia\n\nObydwa kolokwia, każde warte 6 punktów:\n- 2 zadania (0/1/2 punkty)\n- 4 pytania testowe (po 0.5 punkta)\n\nPunkty można też zdobywać w ramach aktywności na ćwiczeniach:\n- jeden plus to 0.5 punkta\n- można łącznie zdobyć 4 plusy\n- nie da się otrzymać więcej niż jednego plusa na jednych ćwiczeniach\n\nZaliczenie wymaga zgromadzenia 6 punktów"
+  },
+  {
+    "file": "frame_000077_t00154.jpg",
+    "timestamp": 154.0,
+    "text": "TOiZO\nUykTad 1\nSprawy organizacyjne\n- UPeL: TOiZO 2026/2027"
+  },
+  {
+    "file": "frame_000078_t00156.jpg",
+    "timestamp": 156.0,
+    "text": "Sprawy organizacyjne\n\n- UPeL: TOiZO 2026/2027\n1."
+  },
+  {
+    "file": "frame_000095_t00190.jpg",
+    "timestamp": 190.0,
+    "text": "TOiZO\nUykTad 1\n\nSprawy organizacyjne\n\n- UPeL: TOiZO 2026/2027\n  toizo 2627"
+  },
+  {
+    "file": "frame_000196_t00392.jpg",
+    "timestamp": 392.0,
+    "text": "Sprawy organizacyjne\n\n- UPeL: TOiZO 2026/2027\n  - TOiZO 2627\n\n- Zaliczenia\n  - 2 kolokvia warte po 6 pkt\n    - 2 zadania (0/1/2 pkt.)\n    - 4 pytania testowe (0.5 pkt)\n      - jednoznaczne wybory\n  - plusy na zajęciach."
+  },
+  {
+    "file": "frame_000222_t00444.jpg",
+    "timestamp": 444.0,
+    "text": "TOiZO\nUżytkod 1\n\nSprawy organizacyjne\n- UPeL: TOiZO 2026/2027\n\nTryb precyzyjny: 2627\n\n- Zaliczenia\n  - 2 kolokwia warte po 6 pkt\n  - 2 zadania (0/1/2 pkt.)\n  - 4 pytania testowe (0.5 pkt) jednokrotnego wyboru\n\n- plusy na zajęciach\n  - maks. 4 plusy\n  - maks. 1 plus /ćwiczenie,\n  - plus = 0.5 pkt"
+  },
+  {
+    "file": "frame_000250_t00500.jpg",
+    "timestamp": 500.0,
+    "text": "TOiZO\nUżytkod 1\n\nSprawy organizacyjne\n- UPeL: TOiZO 2026/2027\n  toizo 2627\n- Zaliczenia\n  - 2 kolokvia warte po 6 pkt\n  - 2 zadania (0/1/2 pkt.)\n  - 4 pytania testowe (0.5 pkt)\n  - jednolaktne wybory\n  \\{ ko\\}\n- plusy na zajęciach\n  - maks. 4 plusy\n  - maks 1 plus /ćwiczenie,\n  - plus = 0.5 pkt\n- zaliczenie od 6 pkt."
+  },
+  {
+    "file": "frame_000304_t00608.jpg",
+    "timestamp": 608.0,
+    "text": "TOiZO\nUżytkod 1\n\nSprawy organizacyjne\n- UPeL: TOiZO 2026/2027\n  toizo 2627\n- Zaliczenia\n  - 2 kolokvia warte po 6 pkt\n  - 2 zadania (0/1/2 pkt.)\n  - 4 pytania testowe (0.5 pkt)\n    jednokrotnego wyboru\n  \\{ kolokvia w terminie\n  użytkodów \\}\n- plusy na zajęciach\n  - maks. 4 plusy\n  - maks 1 plus /ćwiczenie,\n  - plus = 0.5 pkt\n- zaliczenie od 6 pkt."
+  },
+  {
+    "file": "frame_000373_t00746.jpg",
+    "timestamp": 746.0,
+    "text": "TOiZO\nUżytkod 1\n\nSprawy organizacyjne\n- UPeL: TOiZO 2026/2027\n  toizo 2627\n- Zaliczenia\n  - 2 kolokvia warte po 6 pkt\n  - 2 zadania (0/1/2 pkt.)\n  - 4 pytania testowe (0.5 pkt)\n    jednokrotnego wyboru\n  \\{ kolokvia w terminie\n  użytkodów \\}\n- plusy na zajęciach\n  - maks. 4 plusy\n  - maks 1 plus /ćwiczenie,\n  - plus = 0.5 pkt\n- zaliczenie od 6 pkt.\n- Harold i Hermiona"
+  },
+  {
+    "file": "frame_000409_t00818.jpg",
+    "timestamp": 818.0,
+    "text": "26/2027\n\n\\begin{itemize}\n    \\item [nieczytelne] po 6 pkt\n    \\item (0/1/2 pkt.)\n    \\item [nieczytelne] (0.5 pkt)\n    \\item [nieczytelne] w terminie\n    \\item [nieczytelne] wykładow\n\\end{itemize}"
+  },
+  {
+    "file": "frame_000434_t00868.jpg",
+    "timestamp": 868.0,
+    "text": "TOiZO\nUżytkod 1\n\nSprawy organizacyjne\n- UPeL: TOiZO 2026/2027\n  toizo 2627\n- Zaliczenia\n  - 2 kolokvia warte po 6 pkt\n  - 2 zadania (0/1/2 pkt.)\n  - 4 pytania testowe (0.5 pkt.)\n    jednokrotnego wyboru\n  \\{ kolokvia u terminie\n  użytkodów \\}\n- plusy na zajęciach\n  - maks. 4 plusy\n  - maks 1 plus /ćwiczenie,\n  - plus = 0.5 pkt\n- zaliczenie od 6 pkt.\n- Harold i Hermiona"
+  },
+  {
+    "file": "frame_000438_t00876.jpg",
+    "timestamp": 876.0,
+    "text": "Literatura\n1. M. Sipsen,\n\nTryb precyzyjny\n\nKolokwia w terminie\nnieczytelne"
+  },
+  {
+    "file": "frame_000443_t00886.jpg",
+    "timestamp": 886.0,
+    "text": "Literatura\n1. M. Sipsen, Uprowadzenie do [nieczytelne]\n\nKolokwia w terminie [nieczytelne]"
+  },
+  {
+    "file": "frame_000468_t00936.jpg",
+    "timestamp": 936.0,
+    "text": "TOiZO\nUżytkod 1\n\nSprawy organizacyjne\n- UPeL: TOiZO 2026/2027\n  toizo 2627\n- Zaliczenia\n  - 2 kolokvia warte po 6 pkt\n  - 2 zadania (0/1/2 pkt.)\n  - 4 pytania testowe (0.5 pkt.)\n    jednokrotnego wyboru\n  \\{ kolokvia w terminie\n  użytkodów\n  \\}\n- plusy na zajęciach\n  - maks. 4 plusy\n  - maks 1 plus /ćwiczenie\n  - plus = 0.5 pkt\n- zaliczenie od 6 pkt.\n- Harold i Hermiona\n\nLiteratura\n1. N. Sipsen, Uprowadzenie do teorii obliczeń"
+  },
+  {
+    "file": "frame_000478_t00956.jpg",
+    "timestamp": 956.0,
+    "text": "1. M. Sipser, [nieczytelne]\n2. C. Papadimitriou,\n\n\\[\n\\begin{cases}\n\\text{kolokvia w terminie} \\\\\n\\text{wykładów}\n\\end{cases}\n\\]"
+  },
+  {
+    "file": "frame_000496_t00992.jpg",
+    "timestamp": 992.0,
+    "text": "TOiZO\nUżytkod 1\n\nSprawy organizacyjne\n- UPeL: TOiZO 2026/2027\n  toizo 2627\n- Zaliczenia\n  - 2 kolokvia warte po 6 pkt\n  - 2 zadania (0/1/2 pkt.)\n  - 4 pytania testowe (0.5 pkt.)\n    jednokrotnego wyboru\n  \\{ kolokvia w terminie\n  użytkodów \\}\n- plusy na zajęciach\n  - maks. 4 plusy\n  - maks 1 plus / ciuimad,\n  - plus = 0.5 pkt\n- zaliczenie od 6 pkt.\n- Harold i Hermiona\n\nLiteratura\n1. M. Sipsen, Uprowadzenie do teorii obliczeni\n2. C. Papadimitriou, Złożoność obliczeniowa"
+  },
+  {
+    "file": "frame_000512_t01024.jpg",
+    "timestamp": 1024.0,
+    "text": "Tryb precyzyjny\n\n1. M. Sipser, Uprowadzenie do\n2. C. Papadimitriou, ZTożsamości\n3. D. Bovet, P. Cresce:\n\n\\[\n\\begin{cases}\n\\text{pkt} \\\\\n2 \\text{pkt.)} \\\\\n0.5 \\text{pkt)}\n\\end{cases}\n\\]\n\n\\[\n\\text{Kolokwia w terminie}\n\\]\n\n\\[\n\\text{wykładów}\n\\]"
+  },
+  {
+    "file": "frame_000608_t01216.jpg",
+    "timestamp": 1216.0,
+    "text": "1. M. Sipser, Uprowadzenie do teorii obliczania\n2. C. Papadimitriou, Złożoność obliczeniowa\n3. D. Bovet, P. Crescenzi, Introduction to the theory of complexity, Prentice-Hall 1993\n4. D. Garey, D. Johnson, Komputery i nieporozumiałość, Freeman 1979\n5. A. Koscielski, Teoria Obliczania, Wyd. Uniwersytetu Wrocławskiego"
+  },
+  {
+    "file": "frame_000611_t01222.jpg",
+    "timestamp": 1222.0,
+    "text": "TOiZO\nUżytkod 1\n\nSprawy organizacyjne\n- UPeL: TOiZO 2026/2027\n  toizo 2627\n- Zaliczenia\n  - 2 kolokvia warte po 6 pkt\n  - 2 zadania (0/1/1/2 pkt.)\n  - 4 pytania testowe (0.5 pkt.)\n    jednokrotnego wyboru\n- plusy na zajęciach\n  - maks. 4 plusy\n  - maks. 1 plus / ciuimad,\n  - plus = 0.5 pkt\n- zaliczenie od 6 pkt.\n- Harold i Hermiona\n\nLiteratura\n1. M. Sipser, Uprowadzenie do teorii obliczeń\n2. C. Papadimitriou, Złożoność obliczeniowa\n3. D. Bovet, P. Crescenzi, Introduction to the theory of complexity, Prentice Hall 1993\n4. D. Garey, D. Johnson, Computers and Intractability, Freeman 1979\n5. A. Koscielski, Teoria obliczeń, Wyd. Uniwersytetu Warszawskiego, 1977"
+  },
+  {
+    "file": "frame_000676_t01352.jpg",
+    "timestamp": 1352.0,
+    "text": "TOiZO\nUykTad 1\n\nSprawy organizacyjne\n- UPeL: TOiZO 2026/2027\n  toizo 2627\n- Zaliczenia\n  - 2 kolokvia warte po 6 pkt\n  - 2 zadania (0/1/2 pkt.)\n  - 4 pytania testowe (0.5 pkt.)\n    jednokrotnego wyboru\n  - plusy na zajęciach\n    - maks. 4 plusy\n    - maks 1 plus /ćwiczenie,\n    - plus = 0.5 pkt\n  - zaliczenie od 6 pkt.\n- Harold i Hermiona\n\nLiteratura\n1. M. Sipser, Uprowadzenie do teorii obliczeniowej\n2. C. Papadimitriou, Złożoność obliczeniowa\n3. D. Bovet, P. Crescenzi, Introduction to the theory of complexity, Prentice Hall 1993\n4. D. Garey, D. Johnson, Computers and Intractability, Freeman 1979\n5. A. Koscielski, Teoria obliczeń, Wyd. Uniwersytetu Warszawskiego, 1997"
+  },
+  {
+    "file": "frame_000691_t01382.jpg",
+    "timestamp": 1382.0,
+    "text": "Nie ma żadnych tekstów, formuł matematycznych ani kodu na tej stronie. Strona jest pusta."
+  },
+  {
+    "file": "frame_000823_t01646.jpg",
+    "timestamp": 1646.0,
+    "text": "Cel przedmiotu?\n\n- Co to znaczy \"obliczenie\"?\n- Jakie są granice obliczalności?\n- Jakie są konsekwencje nieobliczalności?\n- Co to znaczy \"efektyne obliczenie\"?\n- Jak sobie radzić ze złożoną w praktyce?"
+  },
+  {
+    "file": "frame_000848_t01696.jpg",
+    "timestamp": 1696.0,
+    "text": "Cel przedmiotu?\n\n- Co to znaczy \"obliczenie\"?\n- Jakie są granice obliczalności?\n- Jakie są konsekwencje nieobliczalności?\n- Co to znaczy \"efektyne obliczenie\"?\n- Jak sobie radzić ze złożoną w praktyce?\n\nProblem:\n\n- nieczytelne"
+  },
+  {
+    "file": "frame_000865_t01730.jpg",
+    "timestamp": 1730.0,
+    "text": "Tryb precyzyjny\n\nNiektóre nieobliczalności?\nNiektóre obliczenia?\nNiektóre [nieczytelne]?\n\nProblem\n- Decyzyjne\n  - TAK/NIE"
+  },
+  {
+    "file": "frame_000874_t01748.jpg",
+    "timestamp": 1748.0,
+    "text": "Cel przedmiotu?\n\n- Co to znaczy \"obliczenie\"?\n- Jakie są granice obliczalności?\n- Jakie są konsekwencje nieobliczalności?\n- Co to znaczy \"efektywne obliczenie\"?\n- Jak sobie radzić ze złożoną w praktyce?\n\nTryb precyzyjny\n\n\\begin{center}\n\\textbf{Problemy}\n\\end{center}\n\n\\begin{itemize}\n    \\item Decyzyjne\n    \\begin{itemize}\n        \\item TAK/NIE\n    \\end{itemize}\n    \\item Funkcjonalne\n    \\begin{itemize}\n        \\item poszukiwawcze\n        \\item optymalizacyjne\n    \\end{itemize}\n\\end{itemize}"
+  },
+  {
+    "file": "frame_000941_t01882.jpg",
+    "timestamp": 1882.0,
+    "text": "Cel przedmiotu?\n\n- Co to znaczy \"obliczenie\"?\n- Jakie są granice obliczalności?\n- Jakie są konsekwencje nieobliczalności?\n- Co to znaczy \"efektywne obliczanie\"?\n- Jak sobie radzić ze złożonością w praktyce?\n\n\\section*{Problemy}\n\n\\begin{itemize}\n    \\item Decyzyjne\n        \\begin{itemize}\n            \\item TAK/NIE\n        \\end{itemize}\n    \\item Funkcjonalne\n        \\begin{itemize}\n            \\item poszukiwawcze: $\\exists x: P(x)$\n            \\item optymalizacyjne: $\\min f(x)$, $\\max f(x)$\n        \\end{itemize}\n\\end{itemize}"
+  },
+  {
+    "file": "frame_000980_t01960.jpg",
+    "timestamp": 1960.0,
+    "text": "Prykład\n\nProblem: Factoring\nDane: \\( n \\in \\mathbb{N} \\)\nZadanie: znajdź rozkład \\( n \\) na czynniki pierwsze"
+  },
+  {
+    "file": "frame_000982_t01964.jpg",
+    "timestamp": 1964.0,
+    "text": "Problem: 1\n\n\\[\n\\text{pod n}\n\\]\n\nnieczytelne"
+  },
+  {
+    "file": "frame_001022_t02044.jpg",
+    "timestamp": 2044.0,
+    "text": "Prykład\n\nProblem: Factoring\nDane: \\( n \\in \\mathbb{N} \\)\nZadanie: znajdź rozkład \\( n \\) na czynniki pierwsze\n\nProblem: Factoring - Dec\nDane: \\( n \\in \\mathbb{N} \\)\nPytanie:"
+  },
+  {
+    "file": "frame_001056_t02112.jpg",
+    "timestamp": 2112.0,
+    "text": "Prykład\n\nProblem: Factoving\nDane: \\( n \\in \\mathbb{N} \\)\nZadanie: znajdź rozkład \\( n \\) na czynniki pierwsze\n\nProblem: Factoving - Dec\nDane: \\( n \\in \\mathbb{N} \\), \\( k \\in \\mathbb{N} \\)\nPytanie: Czy \\( n \\) posiada niechybny czynnik \\( \\leqslant k \\)?"
+  },
+  {
+    "file": "frame_001067_t02134.jpg",
+    "timestamp": 2134.0,
+    "text": "Prykład\n\nProblem: Factoring\nDane: \\( n \\in \\mathbb{N} \\)\nZadanie: znajdź rozkład \\( n \\) na czynniki pierwsze\n\nJeśli potrafisz rozwiązywać Factoring, to potrafisz\n\nProblem: Factoring - Dec\nDane: \\( n \\in \\mathbb{N} \\), \\( k \\in \\mathbb{N} \\)\nPytanie: Czy \\( n \\) posiada niechybny czynnik \\( \\leqslant k \\)?"
+  },
+  {
+    "file": "frame_001076_t02152.jpg",
+    "timestamp": 2152.0,
+    "text": "Prykład\n\nProblem: Factoring\nDane: \\( n \\in \\mathbb{N} \\)\nZadanie: znajdź rozkład \\( n \\) na czynniki pierwsze\n\nJeśli potrzebujesz rozwiązań Factoring, to potrzebujesz rozwiązań Factoring-Dec\n\nProblem: Factoring-Dec\nDane: \\( n \\in \\mathbb{N} \\), \\( k \\in \\mathbb{N} \\)\nPytanie: Czy \\( n \\) posiada nieparzysty czynnik \\( \\leqslant k \\)?\n\nJeśli potrzebujesz rozwiązań Factoring-Dec, to potrzebujesz rozwiązań Factoring-Dec"
+  },
+  {
+    "file": "frame_001089_t02178.jpg",
+    "timestamp": 2178.0,
+    "text": "Prykład\n\nProblem: Factoring\nDane: \\( n \\in \\mathbb{N} \\)\nZadanie: znajdź rozkład \\( n \\) na czynniki pierwsze\n\nProblem: Factoring-Dec\nDane: \\( n \\in \\mathbb{N} \\), \\( k \\in \\mathbb{N} \\)\nPytanie: Czy \\( n \\) posiada nieparzysty czynnik \\( \\leqslant k \\)?\n\nJeśli potrafisz rozwiązywać Factoring, to potrafisz rozwiązywać Factoring-Dec\nJeśli potrafisz rozwiązywać Factoring-Dec, to Factoring."
+  },
+  {
+    "file": "frame_001149_t02298.jpg",
+    "timestamp": 2298.0,
+    "text": "Prykład\n\nProblem: Factoring\nDane: \\( n \\in \\mathbb{N} \\)\nZadanie: znajdź rozkład \\( n \\) na czynniki pierwsze\n\nProblem: Factoring-Dec\nDane: \\( n \\in \\mathbb{N} \\), \\( k \\in \\mathbb{N} \\)\nPytanie: Czy \\( n \\) posiada niechybny czynnik \\( \\leqslant k \\)?\n\nJeśli potrafisz rozwiązywać Factoring, to potrafisz rozwiązywać Factoring-Dec\nJeśli potrafisz rozwiązywać Factoring-Dec, to Factoring też"
+  },
+  {
+    "file": "frame_001158_t02316.jpg",
+    "timestamp": 2316.0,
+    "text": "Prykład\n\nProblem: Factoring\nDane: \\( n \\in \\mathbb{N} \\)\nZadanie: znajdź rozkład \\( n \\) na czynniki pierwsze\n\nProblem: Factoring-Dec\nDane: \\( n \\in \\mathbb{N} \\), \\( k \\in \\mathbb{N} \\)\nPytanie: Czy \\( n \\) posiada niechybny czynnik \\( \\leqslant k \\)?\n\n\\[\n\\text{wymiar danych:} \\quad \\log n\n\\]\n\n- Jeśli potrafisz rozwiązywać Factoring, to potrafisz rozwiązywać Factoring-Dec\n- Jeśli potrafisz rozwiązywać Factoring-Dec, to Factoring też"
+  },
+  {
+    "file": "frame_001221_t02442.jpg",
+    "timestamp": 2442.0,
+    "text": "Prykład\n\nProblem: Factoring\nDane: \\( n \\in \\mathbb{N} \\)\nZadanie: znajdź rozkład \\( n \\) na czynniki pierwsze\n\nProblem: Factoring-Dec\nDane: \\( n \\in \\mathbb{N} \\), \\( k \\in \\mathbb{N} \\)\nPytanie: Czy \\( n \\) posiada niechybny czynnik \\( \\leqslant k \\)?\n\nJeśli potrafisz rozwiązywać Factoring, to potrafisz rozwiązywać Factoring-Dec\nJeśli potrafisz rozwiązywać Factoring-Dec, to Factoring też\n\n\\(\\Theta(\\log n)\\)"
+  },
+  {
+    "file": "frame_001255_t02510.jpg",
+    "timestamp": 2510.0,
+    "text": "Jeśli potrzebuję rozwiązać Factoring, to potrzebuję rozwiązać [nieczytelne]\n\nJeśli potrzebuję rozwiązać Factoring-Dec, to Factoring [nieczytelne]\n\n\\textbf{def} Problem decyzyjny $\\Pi$ to para $(D_{\\Pi}, Y_{\\Pi})$, gdzie $D_{\\Pi}$ to zbior egzemplarzy problemu a $Y_{\\Pi} \\subseteq D_{\\Pi}$ t.c."
+  },
+  {
+    "file": "frame_001266_t02532.jpg",
+    "timestamp": 2532.0,
+    "text": "Prykład\n\nProblem: Factoring\nDane: \\( n \\in \\mathbb{N} \\)\nZadanie: znajdź rozkład \\( n \\) na czynniki pierwsze\n\nProblem: Factoring-Dec\nDane: \\( n \\in \\mathbb{N} \\), \\( k \\in \\mathbb{N} \\)\nPytanie: Czy \\( n \\) posiada nieparzysty czynnik \\( \\leqslant k \\)?\n\n\\[\n\\text{wymiary danych:} \\quad \\Theta(\\log n)\n\\]\n\nTryb precyzyjny\n\n- Jeśli potrafisz rozwiązywać Factoring, to potrafisz rozwiązywać Factoring-Dec\n- Jeśli potrafisz rozwiązywać Factoring-Dec, to Factoring też\n\n\\[\n\\text{def} \\quad \\text{Problem decyzyjny } \\Pi \\text{ to para } (D_\\Pi, Y_\\Pi), \\text{ gdzie } D_\\Pi \\text{ to zbiór egzemplarzy problemu a } Y_\\Pi \\subseteq D_\\Pi \\text{ to zbiór egzemplarzy z odpowiedzią \"tak\"}\n\\]"
+  },
+  {
+    "file": "frame_001280_t02560.jpg",
+    "timestamp": 2560.0,
+    "text": "Poniżej znajduje się tekst zapisany na białym tle, w języku polskim:\n\n```\nTryb precyzyjny\n\nTytuł: [nieczytelne]\n\nczy $\\Pi$ posiada nieznany czynnik $\\leqslant k$?\n\nFactoring, to potrafie rozwiązać Factoring-Dec\n\nFactoring-Dec, to Factoring też\n\npara $(D_{\\Pi}, Y_{\\Pi})$, gdzie\n\na $Y_{\\Pi} \\subseteq D_{\\Pi}$ to\n\nPrylited\n\nTree = $(D_{Tree}, Y_{Tree})$\n\n$D_{Tree}$ = zbiór grafu.\n```"
+  },
+  {
+    "file": "frame_001299_t02598.jpg",
+    "timestamp": 2598.0,
+    "text": "Prykład\n\nProblem: Factoring\nDane: \\( n \\in \\mathbb{N} \\)\nZadanie: znajdź rozkład \\( n \\) na czynniki pierwsze\n\nProblem: Factoring-Dec\nDane: \\( n \\in \\mathbb{N} \\), \\( k \\in \\mathbb{N} \\)\nPytanie: Czy \\( n \\) posiada niebynidny czynnik \\( \\leq k \\)?\n\nJeśli potrafisz rozwiązywać Factoring, to potrafisz rozwiązywać Factoring-Dec\nJeśli potrafisz rozwiązywać Factoring-Dec, to Factoring też\n\ndef\nProblem decyzyjny \\( \\Pi \\) to para \\( (D_\\Pi, Y_\\Pi) \\), gdzie\n\\( D_\\Pi \\) to zbiór egzemplarzy problemu a \\( Y_\\Pi \\subseteq D_\\Pi \\) to zbiór egzemplarzy z odpowiedzią \"tak\"\n\nPrykład\nTree = \\( (D_{\\text{Tree}}, Y_{\\text{Tree}}) \\)\n\\( D_{\\text{Tree}} \\) = zbiór grafów nieskierowanych\n\\( Y_{\\text{Tree}} \\) = zbiór spójnych grafów acyklicznych"
+  },
+  {
+    "file": "frame_001356_t02712.jpg",
+    "timestamp": 2712.0,
+    "text": "Prykład\n\nProblem: Factoring\nDane: \\( n \\in \\mathbb{N} \\)\nZadanie: znajdź rozkład \\( n \\) na czynniki pierwsze\n\nProblem: Factoring-Dec\nDane: \\( n \\in \\mathbb{N} \\), \\( k \\in \\mathbb{N} \\)\nPytanie: Czy \\( n \\) posiada nieprzypadkowy czynnik \\( \\leqslant k \\)?\n\nJeśli potrafisz rozwiązywać Factoring, to potrafisz rozwiązywać Factoring-Dec\nJeśli potrafisz rozwiązywać Factoring-Dec, to Factoring też\n\ndef\nProblem decyzyjny \\(\\Pi\\) to para \\((D_\\Pi, Y_\\Pi)\\), gdzie\n\\(D_\\Pi\\) to zbiór egzemplarzy problemu a \\(Y_\\Pi \\subseteq D_\\Pi\\) to zbiór egzemplarzy z odpowiedzią \"tak\"\n\nPrykład\nTree = \\((D_{\\text{Tree}}, Y_{\\text{Tree}})\\)\n\\(D_{\\text{Tree}}\\) = zbiór grafów nieskierowanych\n\\(Y_{\\text{Tree}}\\) = zbiór spójnych grafów acyklicznych\n\n\\(\\Theta(\\log n)\\)\n\nPrykład\nProblem: \\(\\Pi\\)\nDane: \\( x \\in D_\\Pi \\)\nPytanie: Czy \\( x \\in Y_\\Pi \\)?"
+  },
+  {
+    "file": "frame_001425_t02850.jpg",
+    "timestamp": 2850.0,
+    "text": "Teoria języków formalnych\n\ndef\n\nAlfalet Σ to dowolny, skończony, niepusty zbiór symboli\n\nΣ = {0, 1}, Σ = {a, ..., z}, Σ = {1}\n\nalfabet unarny (np. specjalny)"
+  },
+  {
+    "file": "frame_001435_t02870.jpg",
+    "timestamp": 2870.0,
+    "text": "Teoria języków formalnych\n\ndef\nAlfalet Σ to dowolny, skończony, niepusty zbiór symboli\n\nΣ = {0, 1}, Σ = {a, ..., z}, Σ = {1}\n\ndef\nStosy nad alfaletem"
+  },
+  {
+    "file": "frame_001447_t02894.jpg",
+    "timestamp": 2894.0,
+    "text": "Teoria języków formalnych\n\ndef\nAlfalet Σ to dowolny, skończony, niepusty zbiór symboli\n\nΣ = {0, 1}, Σ = {a, ..., z}, Σ = {1}\n\ndef\nStosy nad alfaletem"
+  },
+  {
+    "file": "frame_001455_t02910.jpg",
+    "timestamp": 2910.0,
+    "text": "Teoria języków formalnych\n\ndef\nAlfalet Σ to dowolny, skończony, niepusty zbiór symboli\n\nΣ = {0, 1}, Σ = {a, ..., z}, Σ = {1}\n\ndef\nStało nad alfaletem Σ to dowolny, skończony"
+  },
+  {
+    "file": "frame_001474_t02948.jpg",
+    "timestamp": 2948.0,
+    "text": "Teoria języków formalnych\n\ndef\nAlfalet Σ to dowolny, skończony, niepusty\nzbiór symboli\n\nΣ = {0, 1}, Σ = {a, ..., z}, Σ = {1}\n\ndef\nStoło nad alfaletem Σ to dowolny, skończony\nciąg symboli\n\n0101, 0000000, ε ← stoło puste (λ)"
+  },
+  {
+    "file": "frame_001491_t02982.jpg",
+    "timestamp": 2982.0,
+    "text": "Tryb precyzyjny\n\n\\[\n\\begin{aligned}\n& \\Sigma = \\{0, 1\\}, \\quad \\Sigma = \\{a, \\ldots, z\\}, \\quad \\Sigma = \\{1\\} \\\\\n& \\text{def} \\\\\n& \\text{Stowo nad alfabetem } \\Sigma \\text{ to dowolny, skończony ciąg symboli} \\\\\n& 0101, \\quad 000000, \\quad \\varepsilon \\leftarrow \\text{stowo puste} (\\lambda) \\\\\n& \\text{def} \\\\\n& \\text{Język } L \\text{ nad alfabetem } \\Sigma \\text{ to dowolny zbiór słów}\n\\end{aligned}\n\\]"
+  },
+  {
+    "file": "frame_001496_t02992.jpg",
+    "timestamp": 2992.0,
+    "text": "Teoria języków formalnych\n\ndef\nAlfalet Σ to dowolny, skończony, niepusty zbiór symboli\n\nΣ = {0, 1}, Σ = {a, ..., z}, Σ = {1}\n\ndef\nStovo nad alfaletem Σ to dowolny, skończony ciąg symboli\n\n0101, 0000000, ε ← stovo puste (λ)\n\ndef\nJęzyk L nad alfaletem Σ to dowolny zbiór stów nad Σ"
+  },
+  {
+    "file": "frame_001511_t03022.jpg",
+    "timestamp": 3022.0,
+    "text": "Teoria języków formalnych\n\ndef\nAlfałet Σ to dowolny, skończony, niepusty zbiór symboli\n\nΣ = {0, 1}, Σ = {a, ..., z}, Σ = {1}\n\ndef\nStovo nad alfałtem Σ to dowolny, skończony ciąg symboli\n\n0101, 0000000, ε ← stovo puste (λ)\n\ndef\nJęzyk L nad alfałtem Σ to dowolny zbiór stołów nad Σ\n\nPowyższy przykład:\nΣ = {0, 1}\nL₁ = {0, 010, 1111}"
+  },
+  {
+    "file": "frame_001522_t03044.jpg",
+    "timestamp": 3044.0,
+    "text": "Teoria języków formalnych\n\ndef\nAlfalet Σ to dowolny, skończony, niepusty zbiór symboli\n\nΣ = {0, 1}, Σ = {a, ..., z}, Σ = {1}\n\ndef\nStovo nad alfaletem Σ to dowolny, skończony ciąg symboli\n\n0101, 0000000, ε ← stovo puste (λ)\n\nPomyłki\nΣ = {0, 1}\n\nL₁ = {0, 010, 1111}\n\nL₂ = {0ⁿ1ⁿ | n ∈ IN}\n\nto dowolny zbiór stołów"
+  },
+  {
+    "file": "frame_001540_t03080.jpg",
+    "timestamp": 3080.0,
+    "text": "Tryb precyzyjny\n\n\\(\\Sigma = \\{0, 1\\}\\)\n\nPrykłady:\n\\[\nL_1 = \\{0, 010, 1111\\}\n\\]\n\\[\nL_2 = \\{0^n 1^n \\mid n \\in \\mathbb{N}\\}\n\\]\n\nciąg n zer, po którym 1.\n\nstowo puste (\\lambda)\n\n\\(\\Sigma = \\{0, 1\\}\\)\n\n\\(\\"
+  },
+  {
+    "file": "frame_001566_t03132.jpg",
+    "timestamp": 3132.0,
+    "text": "Teoria języków formalnych\n\ndef\nAlfałet Σ to dowolny, skończony, niepusty zbiór symboli\n\nΣ = {0, 1}, Σ = {a, ..., z}, Σ = {1}\n\ndef\nStoło nad alfałitem Σ to dowolny, skończony ciąg symboli\n\n0101, 0000000, ε ← stoło puste (λ)\n\ndef\nJęzyk L nad alfałitem Σ to dowolny zbiór stołów nad Σ\n\nPowyższy Σ = {0, 1}\n\nL₁ = {0, 010, 1111}\n\nL₂ = {0ⁿ1ⁿ | n ∈ IN}\n\nciąg n zer, po którym następuje ciąg n jedynek"
+  },
+  {
+    "file": "frame_001579_t03158.jpg",
+    "timestamp": 3158.0,
+    "text": "Teoria języków formalnych\n\n\\textbf{def} \\\\\nAlfałet $\\Sigma$ to dowolny, skończony, niepusty zbiór symboli\n\n\\begin{align*}\n\\Sigma &= \\{0, 1\\}, \\quad \\Sigma = \\{a, \\ldots, z\\} \\quad \\text{(alfałet unarny (przykł. specjalny))} \\\\\n&\\Sigma = \\{1\\}\n\\end{align*}\n\n\\textbf{def} \\\\\nStoło nad alfałtem $\\Sigma$ to dowolny, skończony ciąg symboli\n\n\\begin{align*}\n0101 \\quad \\text{,} \\quad 0000000, \\quad \\varepsilon \\leftarrow \\text{stoło puste} (\\lambda)\n\\end{align*}\n\n\\textbf{def} \\\\\nJęzyk $L$ nad alfałtem $\\Sigma$ to dowolny zbiór stołów nad $\\Sigma$.\n\n\\begin{align*}\n\\text{Przykłady} \\quad \\Sigma = \\{0, 1\\} \\\\\nL_1 &= \\{0, 010, 1111\\} \\\\\nL_2 &= \\{0^n 1^n \\mid n \\in \\mathbb{N}\\} \\\\\nL_3 &= \\{1^p \\mid p \\text{ jest liczbą}\\}\n\\end{align*}"
+  },
+  {
+    "file": "frame_001590_t03180.jpg",
+    "timestamp": 3180.0,
+    "text": "Teoria języków formalnych\n\ndef\nAlfałet Σ to dowolny, skończony, niepusty zbiór symboli\n\nΣ = {0, 1}, Σ = {a, ..., z}, Σ = {1}\n\ndef\nStoło nad alfałitem Σ to dowolny, skończony ciąg symboli\n\n0101, 0000000, ε ← stoło puste (λ)\n\ndef\nJęzyk L nad alfałitem Σ to dowolny zbiór stołów nad Σ\n\nPowyżej Σ = {0, 1}\n\nL₁ = {0, 010, 1111}\n\nL₂ = {0ⁿ1ⁿ | n ∈ IN}\n\nL₃ = {1ᵖ | p jest liczbą pierwszą}\n\nNiektóre z definicji są podkreślone."
+  },
+  {
+    "file": "frame_001615_t03230.jpg",
+    "timestamp": 3230.0,
+    "text": "Tryb precyzyjny\n\nNiepusty\n\nalfabet unaryny\n(tryb specjalny)\n$$\\Sigma = \\{1\\}$$\n\nOperacje na językach\n- Języki: \\(L_1, L_2\\)\n- Unia: \\(L_1 \\cup L_2\\)\n- Intersekcja: \\(L_1 \\cap L_2\\)\n- Język: \\(L\\)-język: \\(LL = L^2\\)\n\nPunktyady\n- Język: \\(L\\)\n- \\(\\Sigma = \\{0, 1\\}\\)"
+  },
+  {
+    "file": "frame_001663_t03326.jpg",
+    "timestamp": 3326.0,
+    "text": "Tryb precyzyjny\n\n\\begin{tabular}{l l}\n$L_{1} \\cup L_{2}$ & \\\\\n$L_{1} \\cap L_{2}$ & \\\\\n$L_{1} \\cdot L_{2} = \\{xy \\mid x \\in L, y \\in L\\}$ & \\\\\n$L \\rightarrow L^{2} = LL, \\quad L^{*} = \\{\\varepsilon\\} \\cup L \\cup L^{2} \\cup L^{3} \\cup \\ldots$ & \\\\\n\\end{tabular}\n\nPomyłki tady\n$\\Sigma = \\{0, 1\\}$\n\n$L_{1} = \\{0, 010, 1111\\}$\n\n$L_{2} = \\{0^{n} 1^{n} \\mid n \\in \\mathbb{N}\\}$"
+  },
+  {
+    "file": "frame_001671_t03342.jpg",
+    "timestamp": 3342.0,
+    "text": "### Teoria języków formalnych\n\n#### Definicje\n\n- **Alfalet** Σ to dowolny, skończony, niepusty zbiór symboli.\n  \\[\n  \\Sigma = \\{0, 1\\}, \\quad \\Sigma = \\{a, \\ldots, z\\}, \\quad \\Sigma = \\{1\\}\n  \\]\n- **Stoje** nad alfaletem Σ to dowolny, skończony ciąg symboli.\n  \\[\n  0101, \\quad 0000000, \\quad \\varepsilon \\leftarrow \\text{stoje puste} (\\lambda)\n  \\]\n- **Język** L nad alfaletem Σ to dowolny zbiór stoje nad Σ.\n\n#### Operacje na językach\n\n- **L₁, L₂ - języki**\n- **L₁ ∪ L₂**\n- **L₁ ∩ L₂**\n- **L₁L₂**\n  \\[\n  L₁L₂ = \\{xy \\mid x \\in L₁, y \\in L₂\\}\n  \\]\n- **L***\n  L^2 = LL, \\quad L^* = \\{\\varepsilon\\} \\cup L \\cup L^2 \\cup L^3 \\cup \\ldots\n\n#### Przykłady\n\n- **Σ = {0, 1}**\n  L₁ = \\{0, 010, 1111\\}\n  L₂ = \\{0^n1^n \\mid n \\in \\mathbb{N}\\}\n  L₃ = \\{1^p \\mid p \\text{ jest liczbą pierwszą}\\}\n\n#### Gramatyka Kleene'a\n\nL₁L₂ = \\{xy \\mid x \\in L₁, y \\in L₂\\}"
+  },
+  {
+    "file": "frame_001674_t03348.jpg",
+    "timestamp": 3348.0,
+    "text": "Wysoka temperatura powoduje [nieczytelne].\n\n- Wskaźnik laserowy\n- Pióro\n- Wyróżnienie\n- Gumka\n- Wymaz całe pismo odręczne na slajdzie\n\nKolor: czarny, czerwony, żółty, zielony, niebieski,"
+  },
+  {
+    "file": "frame_001684_t03368.jpg",
+    "timestamp": 3368.0,
+    "text": "\\[\nL = \\{a, \\text{[nieczytelne]}, aba\\}\n\\]"
+  },
+  {
+    "file": "frame_001686_t03372.jpg",
+    "timestamp": 3372.0,
+    "text": "\\[\n\\mathcal{L} \\{a, u, aba\\}\n\\]\n\\[\n\\mathcal{L}^2.\n\\]"
+  },
+  {
+    "file": "frame_001704_t03408.jpg",
+    "timestamp": 3408.0,
+    "text": "Tryb precyzyjny\n\n\\[\nL = \\{a, w, aba\\}\n\\]\n\n\\[\nL^2 = \\{aa, aw, aaba, wa, www, wbaba, abac\\}\n\\]"
+  },
+  {
+    "file": "frame_001713_t03426.jpg",
+    "timestamp": 3426.0,
+    "text": "\\[\nL = \\{a, w, awa\\}\n\\]\n\\[\nL^2 = \\{aa, aw, aawa, wa, waw, wawa, awaa, awaw, awawa\\}\n\\]"
+  },
+  {
+    "file": "frame_001714_t03428.jpg",
+    "timestamp": 3428.0,
+    "text": "\\[\nL^2 = \\{ aa, ab, aaba, ba, bba, baba, abaa, aba \\}\n\\]"
+  },
+  {
+    "file": "frame_001722_t03444.jpg",
+    "timestamp": 3444.0,
+    "text": "```\nL = {a, w, awa}\nL² = {aa, aw, aawa, wa, waw, wawa, awaa, awaw, awaawa}\nL* = {ε} ∪ L ∪ L² ∪ L³ ∪ ...\n```"
+  },
+  {
+    "file": "frame_001750_t03500.jpg",
+    "timestamp": 3500.0,
+    "text": "\\[\nL = \\{a, u, \\alpha u \\alpha\\}\n\\]\n\\[\nL^2 = \\{aa, au, a\\alpha a, u\\alpha, uu, u\\alpha a, \\alpha aa, \\alpha au, \\alpha a\\alpha a\\}\n\\]\n\\[\nL^* = \\{\\varepsilon\\} \\cup L \\cup L^2 \\cup L^3 \\cup \\ldots\n\\]\na \\underline{u} \\underline{a} \\underline{a} \\underline{a} \\underline{a} \\underline{a} \\underline{a} \\underline{u} \\underline{u} \\underline{u} \\underline{a} \\underline{a} \\underline{a} \\in L^*"
+  },
+  {
+    "file": "frame_001754_t03508.jpg",
+    "timestamp": 3508.0,
+    "text": "```\nL = {a, b, aba}\nL² = {aa, ab, aaba, ba, baba, baba, abaa, abab, ababa}\nL* = {ε} ∪ L ∪ L² ∪ L³ ∪ ...\n\na|b|a|a|a|a|b|a|b|b|b|a|b|a|b ∈ L*\n```"
+  },
+  {
+    "file": "frame_001771_t03542.jpg",
+    "timestamp": 3542.0,
+    "text": "\\[\nL = \\{a, u, aba\\}\n\\]\n\\[\nL^2 = \\{aa, au, aaba, ua, uu, uba, abaa, abau, abaaba\\}\n\\]\n\\[\nL^* = \\{\\varepsilon\\} \\cup L \\cup L^2 \\cup L^3 \\cup \\ldots\n\\]\na \\mid u \\mid a \\mid a \\mid a \\mid b \\mid a \\mid b \\mid u \\mid u \\mid u \\mid a \\mid b"
+  },
+  {
+    "file": "frame_001832_t03664.jpg",
+    "timestamp": 3664.0,
+    "text": "### Teoria języków formalnych\n\n#### Definicje\n\n- **Alfabet** Σ to dowolny, skończony, niepusty zbiór symboli.\n  - Σ = {0, 1}\n  - Σ = {a, ..., z}\n  - Σ = {1}\n\n- **Stoje nad alfabetem** Σ to dowolny, skończony ciąg symboli.\n  - 0101\n  - 0000000\n  - ε ← stoje puste (λ)\n\n- **Język** L nad alfabetem Σ to dowolny zbiór stoje nad Σ.\n\n#### Operacje na językach\n\n- **L₁, L₂ - języki**\n- **L₁ ∪ L₂** - unia Kleene'a\n- **L₁ ∩ L₂**\n- **L₁ ∩ L₂ = {xy | x ∈ L₁, y ∈ L₂}**\n- **L₁ → L₂ = L₁L₂**\n- **L² = LL**\n- **L* = {ε} ∪ L ∪ L² ∪ L³ ∪ ...**\n\n#### Przykłady\n\n- Σ = {0, 1}\n- L₁ = {0, 010, 1111}\n- L₂ = {0ⁿ1ⁿ | n ∈ IN}\n- L₃ = {1ᵖ | p jest liczbą pierwszą}"
+  },
+  {
+    "file": "frame_001873_t03746.jpg",
+    "timestamp": 3746.0,
+    "text": "\\[\nL = \\{a, u, aba\\}\n\\]\n\\[\nL^2 = \\{aa, au, aaba, ua, uu, uba, abaa, abau, abaaba\\}\n\\]\n\\[\nL^* = \\{\\varepsilon\\} \\cup L \\cup L^2 \\cup L^3 \\cup \\ldots\n\\]\na \\mid u \\mid a \\mid a \\mid a \\mid b \\mid a \\mid b \\mid u \\mid u \\mid u \\mid a \\mid b"
+  },
+  {
+    "file": "frame_001956_t03912.jpg",
+    "timestamp": 3912.0,
+    "text": "Każdy język L definiuje problem decyzyjny:\n\nProblem: $\\Pi_L$\n\nDane: $x \\in \\Sigma^*$\n\nPytanie: Czy $x \\in L$?\n\nKażdy (sensowny) problem decyzyjny definiuje język."
+  },
+  {
+    "file": "frame_002036_t04072.jpg",
+    "timestamp": 4072.0,
+    "text": "Kiedy język L definiuje problem decyzyjny:\n\nProblem: $\\Pi_L$\n\nDane: $x \\in \\Sigma^*$ (zbiór wszystkich napisów nad $\\Sigma$)\n\nPytanie: Czy $x \\in L$?\n\nKiedy (sensowny) problem decyzyjny definiuje język\n\n$\\rightarrow$ zatem: posiadamy funkcję kodującą $\\langle x \\rangle$ (napis jednoznacznie i efektywnie kodujący x)\n\n$\\rightarrow$ jeśli x jest obiektem matematycznym"
+  },
+  {
+    "file": "frame_002043_t04086.jpg",
+    "timestamp": 4086.0,
+    "text": "Tryb precyzyjny\n\n\\begin{itemize}\n    \\item \\textbf{(sensowny) problem decyzyjny definiuje język}\n    \\item \\textbf{Założenie: posiadamy funkcję kodującą $\\langle x \\rangle$}\n    \\item \\textbf{napis jednoznacznie i efektywnie koduje $x$}\n    \\item \\textbf{Jeśli $x$ jest obiektem matematycznym to}\n    \\item \\textbf{$\\langle x \\rangle$ jest jego kodowaniem.}\n\\end{itemize}"
+  },
+  {
+    "file": "frame_002050_t04100.jpg",
+    "timestamp": 4100.0,
+    "text": "Tryb precyzyjny\n\nnad Σ\n\nDefiniuje język\n\n< x > koduje\n\nPowyżej\n\nx ∈ N → !\n\nnapis jednoznacznie i efektywnie koduje x"
+  },
+  {
+    "file": "frame_002073_t04146.jpg",
+    "timestamp": 4146.0,
+    "text": "Tryb precyzyjny\n\nPowyżej język\n\n\\begin{itemize}\n    \\item \\textbf{Definiuje język}\n    \\item \\textbf{<x>}\n        \\begin{itemize}\n            \\item \\textbf{jednoznacznie i}\n            \\item \\textbf{unik koduje} x\n        \\end{itemize}\n\\end{itemize}\n\n\\begin{itemize}\n    \\item \\textbf{Powyższy}\n            \\item \\textbf{x} \\in \\mathbb{N} \\rightarrow \\langle x \\rangle \\leftarrow zapis liniowy x\n            \\item \\textbf{x, y} \\in \\mathbb{N} \\rightarrow \\langle x, y \\rangle = \\langle x \\rangle \\# \\langle y \\rangle\n            \\item \\textbf{G - graf} \\rightarrow \\langle G \\rangle = zahwodna.\n        \\end{itemize}"
+  },
+  {
+    "file": "frame_002096_t04192.jpg",
+    "timestamp": 4192.0,
+    "text": "Kiedy język L definiuje problem decyzyjny:\n\nProblem: $\\Pi_L$\n\nDane: $x \\in \\Sigma^*$\n\nPytanie: Czy $x \\in L$?\n\nKiedy (sensowny) problem decyzyjny definiuje język\n\n$\\begin{cases}\n\\text{zatoicwie: posiadamy funkcję kodującą } \\langle x \\rangle \\\\\n\\text{napis jednoznacznie i efektywnie kodujemy } x \\\\\n\\text{jeśli } x \\text{ jest obiektem matematycznym, to} \\\\\n\\langle x \\rangle \\text{ jest jego kodowaniem.}\n\\end{cases}$\n\n$\\begin{cases}\n\\Sigma = \\{0, 1\\} \\\\\nx = 3 \\\\\ny = 2\n\\end{cases}$\n\nPowyżej\n\n$x \\in \\mathbb{N} \\rightarrow \\langle x \\rangle \\leftarrow \\text{zapis liniowy } x$\n\n$x, y \\in \\mathbb{N} \\rightarrow \\langle x, y \\rangle = \\langle x \\rangle \\# \\langle y \\rangle$\n\n$G - \\text{graf} \\rightarrow \\langle G \\rangle = \\text{zahodowana macierz sąsiedztwa}$"
+  },
+  {
+    "file": "frame_002188_t04376.jpg",
+    "timestamp": 4376.0,
+    "text": "Kiedy język L definiuje problem decyzyjny:\n\nProblem: $\\Pi_L$\n\nDane: $x \\in \\Sigma^*$\n\nPytanie: Czy $x \\in L$?\n\nKiedy (sensowny) problem decyzyjny definiuje język\n\n$\\rightarrow$ zatem: posiadamy funkcję kodującą $\\langle x \\rangle$\n\nnapis jednoznacznie i efektywnie kodującą x\n\njeśli x jest obiektem matematycznym to\n\n$\\langle x \\rangle$ jest jego kodowaniem.\n\n$\\begin{cases}\n\\Sigma = \\{0, 1\\} \\\\\nx = 3 \\quad \\langle x \\rangle = \\frac{1}{10} \\frac{1}{1} \\\\\ny = 2 \\quad \\langle y \\rangle = \\frac{1}{10} \\frac{0}{1} \\\\\n\\langle x, y \\rangle = \\frac{1}{10} \\frac{11}{1} \\frac{10}{0} \\frac{01}{1}\n\\end{cases}$\n\nPowyżej\n\n$x \\in \\mathbb{N} \\rightarrow \\langle x \\rangle \\leftarrow \\text{zapis binarny } x$\n\n$x, y \\notin \\mathbb{N} \\rightarrow \\langle x, y \\rangle = \\langle x \\rangle \\# \\langle y \\rangle$\n\n$G - \\text{graf} \\rightarrow \\langle G \\rangle = \\text{zahodowana macierz sąsiedztwa}$"
+  },
+  {
+    "file": "frame_002265_t04530.jpg",
+    "timestamp": 4530.0,
+    "text": "Każdy język L definiuje problem decyzyjny:\n\nProblem: $\\Pi_L$\n\nDane: $x \\in \\Sigma^*$\n\nPytanie: Czy $x \\in L$?\n\nKiedy (sensowny) problem decyzyjny definiuje język\n\n$\\rightarrow$ zatem: posiadamy funkcję kodującą $\\langle x \\rangle$\n\nnapis jednoznacznie i efektywnie kodującą $x$\n\njeśli $x$ jest obiektem matematycznym to\n\n$\\langle x \\rangle$ jest jego kodowaniem.\n\n$\\Pi = (\\mathcal{D}_\\Pi, \\mathcal{Y}_\\Pi) \\longrightarrow L_\\Pi = \\{ \\langle x \\rangle \\mid x \\in \\mathcal{Y}_\\Pi \\}$\n\n$\\begin{cases}\n\\mathcal{S} = \\{0, 1\\} \\\\\nx = 3 \\quad \\langle x \\rangle = \\overbrace{1011}^{1} \\overbrace{11}^{1} \\\\\ny = 2 \\quad \\langle y \\rangle = \\overbrace{1001}^{1} \\overbrace{1}^{0} \\\\\n\\langle x, y \\rangle = \\overbrace{1011}^{1} \\overbrace{1001}^{1}\n\\end{cases}$\n\nPowyżej\n\n$x \\in \\mathbb{N} \\rightarrow \\langle x \\rangle \\leftarrow zapis binarny x$\n\n$x, y \\notin \\mathbb{N} \\rightarrow \\langle x, y \\rangle = \\langle x \\rangle \\# \\langle y \\rangle$\n\n$G - graf \\rightarrow \\langle G \\rangle = zahodowana macierz sąsiedztwa$"
+  },
+  {
+    "file": "frame_002308_t04616.jpg",
+    "timestamp": 4616.0,
+    "text": "Slajd jest pusty."
+  },
+  {
+    "file": "frame_002320_t04640.jpg",
+    "timestamp": 4640.0,
+    "text": "Na slajdzie znajduje się napis w języku polskim:\n\n```\nJak się wykłada obliczanie?\n```\n\nPoniżej napisu znajduje się pusty obszar, gdzie nie ma żadnych dodatkowych elementów tekstu, formuł matematycznych ani kodu. Slajd jest pusty."
+  },
+  {
+    "file": "frame_002323_t04646.jpg",
+    "timestamp": 4646.0,
+    "text": "Jako system, nie widzę żadnych formuł matematycznych ani żadnych diagramów na tej slide. Tekst na slide jest następujący:\n\n```\nTryb precyzyjny\nJaki się wykonuje obliczenia?\nmatemat.\n```"
+  },
+  {
+    "file": "frame_002324_t04648.jpg",
+    "timestamp": 4648.0,
+    "text": "Slajd jest pusty."
+  },
+  {
+    "file": "frame_002331_t04662.jpg",
+    "timestamp": 4662.0,
+    "text": "Na białym tle znajduje się napis:\n\n```\nJak się wykonuje obliczenia?\nmatematyk\nmaszyna\n```"
+  },
+  {
+    "file": "frame_002332_t04664.jpg",
+    "timestamp": 4664.0,
+    "text": "matematyk\n\n[nieczytelne]"
+  },
+  {
+    "file": "frame_002339_t04678.jpg",
+    "timestamp": 4678.0,
+    "text": "Na białym tle znajduje się napis:\n\n```\nJak się wykonać obliczenia?\n\nmatematyk\n- ma kartkę papieru\n    →\nmaszyna\n```\n\nW tekście nie ma żadnych formuł matematycznych ani kodu."
+  },
+  {
+    "file": "frame_002340_t04680.jpg",
+    "timestamp": 4680.0,
+    "text": "Nie ma żadnych tekstów, formuł matematycznych ani kodu na tej stronie."
+  },
+  {
+    "file": "frame_002349_t04698.jpg",
+    "timestamp": 4698.0,
+    "text": "Jako system, nie widzę żadnych formuł matematycznych ani kodu na tej slide. Zamiast tego widzę napisy w języku polskim i rysunek. Napisy brzmią:\n\n```\nJak się urzącunie obliczać?\nmatematyk\n- ma kartkę papieru\nmaszyna\n```\n\nRysunek przedstawia prostą linię z napisem \"matematyk\" na jednym końcu i \"maszyna\" na drugim końcu, z wskazówką w postaci strzałki wiodącej z \"matematyka\" do \"maszyny\"."
+  },
+  {
+    "file": "frame_002379_t04758.jpg",
+    "timestamp": 4758.0,
+    "text": "Slajd zawiera ręcznie narysowany diagram i tekst w języku polskim. Tekst i diagram są następujące:\n\n```\nJak się wykonuje obliczenia?\n\nmatematyk\n- ma kartkę papieru\n- ma ołówki i gumki\n\nmaszyna\n- nieskończona taśma\n- głowica pisząco-czytająca\n```\n\nDiagram przedstawia proces obliczeń, gdzie matematyk korzysta z kartki papieru i ołówków i gumek, aby wprowadzić dane do maszyny, która ma nieskończoną taśmę i głowicę pisząco-czytającą."
+  },
+  {
+    "file": "frame_002402_t04804.jpg",
+    "timestamp": 4804.0,
+    "text": "```\nJak się wykonuje obliczenia?\n\nmatematyk\n- ma kartkę papieru\n- ma ołówki i gumki\n- wie na jakim etapie obliczeń\n  się znajduje\n```"
+  },
+  {
+    "file": "frame_002417_t04834.jpg",
+    "timestamp": 4834.0,
+    "text": "```\nJak się wykonuje obliczenie?\n\nmatematyk\n- ma kartkę papieru\n- ma ołówki i gumki\n- wie na jakim etapie obliczenia się znajduje\n- nie jak się wykonuje obliczenie\n\nmaszyna\n- nieskończona taśma\n- głowica pisząco-czytająca\n- stan\n```"
+  },
+  {
+    "file": "frame_002423_t04846.jpg",
+    "timestamp": 4846.0,
+    "text": "Tryb precyzyjny\n\numk$ \\quad $ etapie ollinie $ \\quad $ głośnica pisząca $ \\quad $ stan $ \\quad $ $ \\delta $: udzić symbol"
+  },
+  {
+    "file": "frame_002436_t04872.jpg",
+    "timestamp": 4872.0,
+    "text": "### Slajd:\n\n#### Jak się wykonuje obliczenie?\n\n- **matematyk**\n  - ma kartkę papieru\n  - ma ołówki i gumki\n  - wie na jakim etapie obliczenia się znajduje\n  - nie jak się wykonuje obliczenie\n\n#### Maszyna\n\n- **Tryb precyzyjny**\n  - **nieskończona taśma**\n  - **głowica pisząco-czytająca**\n  - **stan**\n\n- **S**: widząc symbol \\( s \\) i będąc w stanie \\( q \\), zmien \\( s \\) na \\( s' \\), przejdź do stanu \\( q' \\)\n\n### Diagram:\n\n- **Maszyna**\n  - **Tryb precyzyjny**\n  - **nieskończona taśma**\n  - **głowica pisząco-czytająca**\n  - **stan**\n\n- **S**: widząc symbol \\( s \\) i będąc w stanie \\( q \\), zmien \\( s \\) na \\( s' \\), przejdź do stanu \\( q' \\)"
+  },
+  {
+    "file": "frame_002442_t04884.jpg",
+    "timestamp": 4884.0,
+    "text": "Jaki się wykonuje obliczenie?\n\n- matematyk\n  - ma kartkę papieru\n  - ma otwór i gumkę\n  - wie na jakim etapie obliczenia się znajduje\n  - nie jak się wykonuje obliczenie\n\nmaszyna\n- nieskończona taśma\n  - głośnica pisząco-czytająca\n  - stan\n\nS: widząc symbol s i będąc w stanie q,\nzmien s na s', przejdź do stanu q'\ni przesuń głowicę o jedno."
+  },
+  {
+    "file": "frame_002477_t04954.jpg",
+    "timestamp": 4954.0,
+    "text": "### Slajd:\n\n#### Jak się wykonuje obliczenie?\n\n- **matematyk**\n  - ma kartkę papieru\n  - ma ołówki i gumki\n  - wie na jakim etapie obliczenia się znajduje\n  - nie jak się wykonuje obliczenie\n\n#### Maszyna\n- **nieskończona taśma**\n  - **głowica pisząco-czytająca**\n  - **stan**\n  - **δ: widząc symbol s i będąc w stanie q, zmieni s na s', przejdź do stanu q' i przesun głowicę o jedno pole**\n\n### Opis:\n\nSlajd przedstawia proces obliczeń matematycznego problemu przy użyciu maszyny Turinga. Na slajdzie wyjaśniono, jak matematyk wykonuje obliczenia, opisując proces za pomocą maszyny Turinga. Slajd zawiera listę czynności matematyka, a także diagram przedstawiający maszynę Turinga z nieskończoną taśmą, głowicą pisząco-czytającą, stanem maszyny oraz opisem reguły przejścia δ."
+  },
+  {
+    "file": "frame_002540_t05080.jpg",
+    "timestamp": 5080.0,
+    "text": "```\nTryb precyzyjny\n\ndef\nMaszyna Turinga M to 8-elementka\nM = (Σ, Γ, Q, δ, qS, qY, qN, □)\n\ngdy:\nΣ - alfabet wejściowy (□∉Σ)\nΓ - alfabet roboczy (□∈Γ)\n□ - symbol pusty\n```"
+  },
+  {
+    "file": "frame_002588_t05176.jpg",
+    "timestamp": 5176.0,
+    "text": "```\ndef\nMaszyna Turinga M to 8-pleka\nM = (Σ, Γ, Q, δ, qS, qY, qN, □)\n\ngdy:\nΣ - alfabet wejściowy (□∉Σ)\nΓ - alfabet roboczy (□∈Γ)\n□ - symbol pusty\nQ - skojarzony zbiór stanów (qS, qY, qN ∈ Q)\nqS - stan startowy\nqY - stan akceptujący\nqN - stan odrzucający\n```"
+  },
+  {
+    "file": "frame_002605_t05210.jpg",
+    "timestamp": 5210.0,
+    "text": "def\nMaszyna Turinga M to osiemka\n\\[ M = (\\Sigma, \\Gamma, Q, \\delta, q_s, q_y, q_N, \\square) \\]\n\ngdy:\n- \\(\\Sigma\\) - alfabet wejściowy (\\(\\square \\notin \\Sigma\\))\n- \\(\\Gamma\\) - alfabet roboczy (\\(\\square \\in \\Gamma\\))\n- \\(\\square\\) - symbol pusty\n- \\(Q\\) - skojarzony zbiór stanów (\\(q_s, q_y, q_N \\in Q\\))\n- \\(q_s\\) - stan startowy\n- \\(q_y\\) - stan akceptujący\n- \\(q_N\\) - stan odrzucający\n- \\(\\delta: (\\Gamma \\times Q) \\rightarrow (\\Gamma \\times Q \\times \\{ \\leftarrow, \\rightarrow \\})\\)"
+  },
+  {
+    "file": "frame_002627_t05254.jpg",
+    "timestamp": 5254.0,
+    "text": "def\nMaszyna Turinga M to osiemka\n\nM = (Σ, Γ, Q, δ, q_s, q_y, q_N, □)\n\ngdzie:\nΣ - alfabet wejściowy (□∉Σ)\nΓ - alfabet roboczy (□∈Γ)\n□ - symbol pusty\nQ - skończony zbiór stanów (q_s, q_y, q_N ∈ Q)\nq_s - stan startowy\nq_y - stan akceptujący\nq_N - stan odrzucający\nδ: (Γ × Q) → (Γ × Q × {←, →})"
+  },
+  {
+    "file": "frame_002637_t05274.jpg",
+    "timestamp": 5274.0,
+    "text": "def\nMaszyna Turinga M to osiemka\n\nM = (Σ, Γ, Q, δ, q_s, q_y, q_N, □)\n\ngdzie:\nΣ - alfabet wejściowy (□∉Σ)\nΓ - alfabet roboczy (□∈Γ), Σ⊂Γ\n□ - symbol pusty\nQ - skończony zbiór stanów (q_s, q_y, q_N∈Q)\nq_s - stan startowy\nq_y - stan akceptujący\nq_N - stan odrzucający\nδ: (Γ × Q) → (Γ × Q × {←, →})"
+  },
+  {
+    "file": "frame_002643_t05286.jpg",
+    "timestamp": 5286.0,
+    "text": "Slajd jest pusty."
+  },
+  {
+    "file": "frame_002644_t05288.jpg",
+    "timestamp": 5288.0,
+    "text": "Nie ma żadnych tekstów, formuł matematycznych ani kodu na tej slide."
+  },
+  {
+    "file": "frame_002680_t05360.jpg",
+    "timestamp": 5360.0,
+    "text": "Tryb precyzyjny\n\n\\textbf{def} Konfiguracja maszyny Turinga M to dowolny napis postaci\n\n\\[\n\\alpha q \\beta \\quad \\text{gdzie} \\quad \\alpha, \\beta \\in \\Gamma^*\n\\]\n\n\\[\n|\\beta| \\geq 1\n\\]\n\n\\[\nq \\in Q\n\\]\n\n(czytamy solie, że za \\(\\beta\\) jest nieskończonym...)"
+  },
+  {
+    "file": "frame_002689_t05378.jpg",
+    "timestamp": 5378.0,
+    "text": "\\documentclass{article}\n\\usepackage{amsmath}\n\n\\begin{document}\n\n\\textbf{def} Maszyna Turinga $M$ to jasemka\n\\begin{equation}\nM = (\\Sigma, \\Gamma, Q, \\delta, q_s, q_y, q_N, \\square)\n\\end{equation}\ngdzie:\n\\begin{itemize}\n    \\item $\\Sigma$ - alfabet wejściowy ($\\square \\notin \\Sigma$)\n    \\item $\\Gamma$ - alfabet roboczy ($\\square \\in \\Gamma$), $\\Sigma \\subseteq \\Gamma$\n    \\item $\\square$ - symbol pusty\n    \\item $Q$ - skończony zbiór stanów ($q_s, q_y, q_N \\in Q$)\n    \\item $q_s$ - stan statowy\n    \\item $q_y$ - stan akceptujący\n    \\item $q_N$ - stan odrzucający\n    \\item $\\delta: (\\Gamma \\times Q) \\rightarrow (\\Gamma \\times Q \\times \\{\\leftarrow, \\rightarrow\\})$ - funkcja przejścia\n\\end{itemize}\n\n\\textbf{def} Konfiguracja maszyny Turinga $M$ to dowolny napis pustoci\n\\begin{equation}\n\\alpha q \\beta, \\text{ gdzie } \\alpha, \\beta \\in \\Gamma^*, |\\beta| \\geq 1, q \\in Q\n\\end{equation}\n(nieokreślony solic, że za $\\beta$ jest nieskończonie wiele symboli $\\square$)\n\n\\end{document}"
+  },
+  {
+    "file": "frame_002690_t05380.jpg",
+    "timestamp": 5380.0,
+    "text": "To dowolny napis postaci:\n\n\\[\n\\alpha q \\beta \\quad \\text{gdzie} \\quad \\alpha, \\beta \\in \\Gamma^*\n\\]\n\n\\[\n|\\beta| \\geq 1\n\\]\n\n\\[\nq \\in \\mathbb{Q}\n\\]\n\n(czyli oznacza, że za \\(\\beta\\) jest nieskończenie wiele symboli \\(\\square\\))"
+  },
+  {
+    "file": "frame_002749_t05498.jpg",
+    "timestamp": 5498.0,
+    "text": "```\ndef\nMaszyna Turinga M to osiemka\nM = (Σ, Γ, Q, δ, qS, qY, qN, □)\n\ngdzie:\nΣ - alfabet wejściowy (□∉Σ)\nΓ - alfabet roboczy (□∈Γ), Σ⊂Γ\n□ - symbol pusty\nQ - skończony zbiór stanów (qS, qY, qN∈Q)\nqS - stan statyczny\nqY - stan akceptujący\nqN - stan odrzucający\nδ: (Γ×Q) → (Γ×Q×{←,→}) - funkcja przejścia\n\ndef Konfiguracja maszyny Turinga M\nto dowolny napis pustoci\nα q β, gdzie α, β ∈ Γ*, |β| ≥ 1\nq ∈ Q\n\n(nieco zbyt niskie, że za β jest nieskończono\nile symboli □)\n\n[1/011] qY [011]\n```"
+  },
+  {
+    "file": "frame_002750_t05500.jpg",
+    "timestamp": 5500.0,
+    "text": "### Definicja Maszyny Turinga M to osiemka\n\n\\[\nM = (\\Sigma, \\Gamma, Q, \\delta, q_s, q_y, q_N, \\square)\n\\]\n\ngdzie:\n- \\(\\Sigma\\) - alfabet wejściowy (\\(\\square \\notin \\Sigma\\))\n- \\(\\Gamma\\) - alfabet roboczy (\\(\\square \\in \\Gamma\\)), \\(\\Sigma \\subseteq \\Gamma\\)\n- \\(\\square\\) - symbol pusty\n- \\(Q\\) - skończony zbiór stanów (\\(q_s, q_y, q_N \\in Q\\))\n- \\(q_s\\) - stan statowy\n- \\(q_y\\) - stan akceptujący\n- \\(q_N\\) - stan odrzucający\n- \\(\\delta: (\\Gamma \\times Q) \\rightarrow (\\Gamma \\times Q \\times \\{\\leftarrow, \\rightarrow\\})\\) - funkcja przejścia\n\n### Definicja Konfiguracji Maszyny Turinga M\n\nto dowolny napis pustoci\n\n\\[\n\\alpha q \\beta, \\text{gdzie } \\alpha, \\beta \\in \\Gamma^*, |\\beta| \\geq 1, q \\in Q\n\\]\n\n(czytamy solic, że za \\(\\beta\\) jest nieskończonie wiele symboli \\(\\square\\))\n\n\\[\n\\begin{array}{c}"
+  },
+  {
+    "file": "frame_002811_t05622.jpg",
+    "timestamp": 5622.0,
+    "text": "Prykład\n\nProblem: Factoring\nDane: \\( n \\in \\mathbb{N} \\)\nZadanie: znajdź rozkład \\( n \\) na czynniki pierwsze\n\nProblem: Factoring-Dec\nDane: \\( n \\in \\mathbb{N} \\), \\( k \\in \\mathbb{N} \\)\nPytanie: Czy \\( n \\) posiada nieparzysty czynnik \\( \\leqslant k \\)?\n\nJeśli potrafisz rozwiązywać Factoring, to potrafisz rozwiązywać Factoring-Dec\nJeśli potrafisz rozwiązywać Factoring-Dec, to Factoring też\n\ndef\nProblem decyzyjny \\(\\Pi\\) to para \\((D_\\Pi, Y_\\Pi)\\), gdzie\n\\(D_\\Pi\\) to zbiór egzemplarzy problemu a \\(Y_\\Pi \\subseteq D_\\Pi\\) to zbiór egzemplarzy z odpowiedzią \"tak\"\n\nPrykład\nTree = \\((D_{\\text{Tree}}, Y_{\\text{Tree}})\\)\n\\(D_{\\text{Tree}}\\) = zbiór grafów nieskierowanych\n\\(Y_{\\text{Tree}}\\) = zbiór spójnych grafów acyklicznych\n\n\\(\\Theta(\\log n)\\)\n\nPrykład\nDane: \\( x \\in D_\\Pi \\)\nPytanie: Czy \\( x \\in Y_\\Pi \\)?"
+  },
+  {
+    "file": "frame_002931_t05862.jpg",
+    "timestamp": 5862.0,
+    "text": "Prykład\n\nProblem: Factoring\nDane: \\( n \\in \\mathbb{N} \\)\nZadanie: znajdź rozkład \\( n \\) na czynniki pierwsze\n\nProblem: Factoring-Dec\nDane: \\( n \\in \\mathbb{N} \\), \\( k \\in \\mathbb{N} \\)\nPytanie: Czy \\( n \\) posiada nieparzysty czynnik \\( \\leqslant k \\)?\n\nJeśli potrafisz rozwiązywać Factoring, to potrafisz rozwiązywać Factoring-Dec\nJeśli potrafisz rozwiązywać Factoring-Dec, to Factoring też\n\ndef\nProblem decyzyjny \\(\\Pi\\) to para \\((D_\\Pi, Y_\\Pi)\\), gdzie\n\\(D_\\Pi\\) to zbiór egzemplarzy problemu a \\(Y_\\Pi \\subseteq D_\\Pi\\) to zbiór egzemplarzy z odpowiedzią \"tak\"\n\nPrykład\nTree = \\((D_{\\text{Tree}}, Y_{\\text{Tree}})\\)\n\\(D_{\\text{Tree}}\\) = zbiór grafów nieskierowanych\n\\(Y_{\\text{Tree}}\\) = zbiór spójnych grafów acyklicznych\n\n\\(\\Theta(\\log n)\\)"
+  },
+  {
+    "file": "frame_002954_t05908.jpg",
+    "timestamp": 5908.0,
+    "text": "### Jak się wykonuje obliczenie?\n\n- **matematyk**\n  - ma kartkę papieru\n  - ma ołówki i gumki\n  - wie na jakim etapie obliczenia się znajduje\n  - nie jak się wykonuje obliczenie\n\n- **maszyna**\n  - **nieskończona taśma**\n  - **głowica pisząco-czytająca**\n  - **stan**\n\n  \\[\n  \\delta: \\text{widząc symbol } s \\text{ i będąc w stanie } q,\n  \\]\n  \\[\n  \\text{zamieni } s \\text{ na } s',\n  \\]\n  \\[\n  \\text{przejdź do stanu } q'\n  \\]\n  \\text{i przenosi głowicę o jedno pole}"
+  },
+  {
+    "file": "frame_003015_t06030.jpg",
+    "timestamp": 6030.0,
+    "text": "```\ndef\nMaszyna Turinga M to osiemka\nM = (Σ, Γ, Q, δ, qS, qY, qN, □)\n\ngdzie:\nΣ - alfabet wejściowy (□∉Σ)\nΓ - alfabet roboczy (□∈Γ), Σ⊂Γ\n□ - symbol pusty\nQ - skojarzony zbiór stanów (qS, qY, qN∈Q)\nqS - stan statyczny\nqY - stan akceptujący\nqN - stan odrzucający\nδ: (Γ × Q) → (Γ × Q × {←, →})\nfunkcja przejścia\n\ndef Konfiguracja maszyny Turinga M\nto dowolny napis pustoci\nα q β, gdzie α, β ∈ Γ*\n|β| ≥ 1\nq ∈ Q\n\n(czytamy solic, że za β jest nieskończonie wiele symboli □)\n\n[1/011] qY [011]\n```\n\nDiagram:\n- Na diagramie jest przedstawiony stan maszyny Turinga w konfiguracji [1/011] qY [011].\n- Symbol qY jest zaznaczony czerwonym krzyżykiem.\n- Symbol qY jest połączony czerwonymi strzałkami z innymi symbolami na diagramie."
+  }
+]

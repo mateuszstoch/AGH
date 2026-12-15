@@ -1,0 +1,5917 @@
+[
+  {
+    "start": 6.9,
+    "end": 10.78,
+    "text": "Więc już zaraz zaczynamy. Jeszcze musimy sobie wybrać Harolda."
+  },
+  {
+    "start": 15.01,
+    "end": 17.35,
+    "text": "Będzie to pan Mateusz Luciński."
+  },
+  {
+    "start": 17.91,
+    "end": 19.95,
+    "text": "Pan Mateusz Luciński. Haroldzie, czy jesteś z nami?"
+  },
+  {
+    "start": 31.75,
+    "end": 32.77,
+    "text": "Pan Mateusz Luciński."
+  },
+  {
+    "start": 33.39,
+    "end": 33.91,
+    "text": "Tak, słuchajcie?"
+  },
+  {
+    "start": 34.25,
+    "end": 35.07,
+    "text": "Przepraszam, mam to pytanie."
+  },
+  {
+    "start": 42.04,
+    "end": 46.88,
+    "text": "Czy byłeś albo czy jesteś na bieżąco z wykładem poprzednim?"
+  },
+  {
+    "start": 48.38,
+    "end": 50.0,
+    "text": "Tak, tak, byłem na poprzednim wykładzie."
+  },
+  {
+    "start": 50.0,
+    "end": 55.02,
+    "text": "W takim razie, jak mam nadzieję pamiętasz, skończyliśmy na tym,"
+  },
+  {
+    "start": 55.18,
+    "end": 58.96,
+    "text": "że wspomnieliśmy o twierdzeniu charakteryzującym klasy RE"
+  },
+  {
+    "start": 58.96,
+    "end": 61.4,
+    "text": "i brzmiało ono następująco."
+  },
+  {
+    "start": 62.22,
+    "end": 67.2,
+    "text": "Chcieliśmy mieć takie twierdzenie zamiast budowania zawsze maszyn Turinga od zera."
+  },
+  {
+    "start": 68.48,
+    "end": 81.31,
+    "text": "Twierdzenie mówiło, że język A należy do klasy RE wtedy i tylko wtedy,"
+  },
+  {
+    "start": 81.31,
+    "end": 92.64,
+    "text": "gdy istnieje język B, to tylko wtedy, gdy istnieje język rozstrzygalny B, takiże."
+  },
+  {
+    "start": 93.58,
+    "end": 101.48,
+    "text": "No i można przedstawić nam ten język A w takiej postaci, że jest to zbiór słów,"
+  },
+  {
+    "start": 103.3,
+    "end": 110.2,
+    "text": "czyli x należące do sigma gwiazdka, takieże, istnieje słowo y,"
+  },
+  {
+    "start": 110.2,
+    "end": 113.06,
+    "text": "także należące do sigma-gwiazdka,"
+  },
+  {
+    "start": 115.14,
+    "end": 121.31,
+    "text": "że x, y, już ta cała para, należy do b."
+  },
+  {
+    "start": 125.06,
+    "end": 127.24,
+    "text": "I to twierdzenie podaliśmy poprzednio,"
+  },
+  {
+    "start": 127.62,
+    "end": 131.08,
+    "text": "nawet podaliśmy, użyliśmy go do pokazania"
+  },
+  {
+    "start": 131.08,
+    "end": 133.48,
+    "text": "przy należności do r, e jednego z języków."
+  },
+  {
+    "start": 134.18,
+    "end": 136.84,
+    "text": "Natomiast nie pokazaliśmy dowodu i to teraz zrobimy."
+  },
+  {
+    "start": 138.48,
+    "end": 139.82,
+    "text": "Czy samo twierdzenie pamiętasz?"
+  },
+  {
+    "start": 142.35,
+    "end": 143.55,
+    "text": "Czy coś w tym stylu powiedzmy?"
+  },
+  {
+    "start": 144.51,
+    "end": 146.75,
+    "text": "Myślę, że w miarę kojarzę to z wykłady,"
+  },
+  {
+    "start": 146.75,
+    "end": 147.59,
+    "text": "do obmiary rozumieniu."
+  },
+  {
+    "start": 151.09,
+    "end": 151.73,
+    "text": "Okej."
+  },
+  {
+    "start": 152.27,
+    "end": 153.71,
+    "text": "No to powiedziałbym pierwsza rzecz,"
+  },
+  {
+    "start": 154.03,
+    "end": 155.17,
+    "text": "czy pierwszy punkt dowodu."
+  },
+  {
+    "start": 158.79,
+    "end": 159.39,
+    "text": "Jeśli"
+  },
+  {
+    "start": 159.39,
+    "end": 163.67,
+    "text": "nasz język jest takiej postaci,"
+  },
+  {
+    "start": 163.75,
+    "end": 164.33,
+    "text": "jak tutaj podaliśmy,"
+  },
+  {
+    "start": 165.01,
+    "end": 165.93,
+    "text": "czyli jeśli"
+  },
+  {
+    "start": 165.93,
+    "end": 167.77,
+    "text": "a"
+  },
+  {
+    "start": 167.77,
+    "end": 169.55,
+    "text": "jest"
+  },
+  {
+    "start": 169.55,
+    "end": 172.11,
+    "text": "taki, jak"
+  },
+  {
+    "start": 172.11,
+    "end": 174.83,
+    "text": "w twierdzeniu,"
+  },
+  {
+    "start": 174.83,
+    "end": 177.87,
+    "text": "to a należy do r."
+  },
+  {
+    "start": 178.67,
+    "end": 180.57,
+    "text": "Czy to jest dla Ciebie oczywiste, Haroldzie?"
+  },
+  {
+    "start": 182.94,
+    "end": 187.8,
+    "text": "Znaczy oczywiste może tak nie od razu, ale no tak biorę to trochę na wiarę z tego."
+  },
+  {
+    "start": 187.8,
+    "end": 191.86,
+    "text": "Okej, nie, ale nie bierzmy tego na wiarę. Dowód to jest dowód."
+  },
+  {
+    "start": 192.82,
+    "end": 200.06,
+    "text": "No to jeśli tak, to mamy A takie jak w twierdzeniu, mamy B rozstrzygalne,"
+  },
+  {
+    "start": 200.66,
+    "end": 204.34,
+    "text": "to możemy stworzyć maszynę, która akceptuje A."
+  },
+  {
+    "start": 204.34,
+    "end": 212.46,
+    "text": "Czyli tworzymy MA akceptującą."
+  },
+  {
+    "start": 217.64,
+    "end": 222.0,
+    "text": "Robimy to w ten sposób, że nasza maszyna MA, mając na wejściu słowo X."
+  },
+  {
+    "start": 222.66,
+    "end": 225.9,
+    "text": "I teraz jej obowiązek ma zaakceptować wszystkie takie X,"
+  },
+  {
+    "start": 226.06,
+    "end": 229.36,
+    "text": "że istnieje Y taki, że para XY należy do B."
+  },
+  {
+    "start": 230.08,
+    "end": 232.88,
+    "text": "No to możemy to zrobić prosto."
+  },
+  {
+    "start": 232.88,
+    "end": 240.38,
+    "text": "Teraz przeglądamy wszystkie y, czyli for y należące do sigma gwiazdka."
+  },
+  {
+    "start": 240.8,
+    "end": 244.52,
+    "text": "W domyśle w kolejności rosnących długości, ale to znaczy po prostu tak,"
+  },
+  {
+    "start": 244.7,
+    "end": 246.92,
+    "text": "żeby na każdego y w pewnym momencie spojrzeć."
+  },
+  {
+    "start": 248.66,
+    "end": 251.58,
+    "text": "Czyli for y należące do sigma gwiazdka."
+  },
+  {
+    "start": 252.3,
+    "end": 261.0,
+    "text": "Jeśli xy należy do b, no to akceptuj."
+  },
+  {
+    "start": 263.11,
+    "end": 264.09,
+    "text": "No a w przeciwnym razie"
+  },
+  {
+    "start": 264.09,
+    "end": 266.57,
+    "text": "zawiesimy się w nieskończoność."
+  },
+  {
+    "start": 267.07,
+    "end": 268.27,
+    "text": "Znaczy, jeśli takiego"
+  },
+  {
+    "start": 268.27,
+    "end": 269.25,
+    "text": "Y nie ma."
+  },
+  {
+    "start": 270.25,
+    "end": 271.97,
+    "text": "No i tutaj przy okazji też wiemy,"
+  },
+  {
+    "start": 274.73,
+    "end": 276.19,
+    "text": "że to jest warunek rozstrzygalny."
+  },
+  {
+    "start": 279.68,
+    "end": 281.06,
+    "text": "Warunek rozstrzygalny"
+  },
+  {
+    "start": 281.06,
+    "end": 287.07,
+    "text": "z założenia,"
+  },
+  {
+    "start": 291.55,
+    "end": 292.63,
+    "text": "że B należy do R."
+  },
+  {
+    "start": 294.57,
+    "end": 294.99,
+    "text": "Prawda?"
+  },
+  {
+    "start": 294.99,
+    "end": 297.15,
+    "text": "Czy teraz ta maszna Cię przekonuje,"
+  },
+  {
+    "start": 297.53,
+    "end": 298.95,
+    "text": "że jeśli A jest"
+  },
+  {
+    "start": 298.95,
+    "end": 300.29,
+    "text": "takiej postaci, jak tutaj zapisaliśmy,"
+  },
+  {
+    "start": 300.87,
+    "end": 302.63,
+    "text": "no to ta maszna MA po prostu szuka"
+  },
+  {
+    "start": 302.63,
+    "end": 304.85,
+    "text": "tego Y, który zaświadczy,"
+  },
+  {
+    "start": 304.89,
+    "end": 306.55,
+    "text": "że x, y faktycznie należy do b."
+  },
+  {
+    "start": 307.23,
+    "end": 309.11,
+    "text": "A gdy x, y będzie należać do b,"
+  },
+  {
+    "start": 309.17,
+    "end": 310.01,
+    "text": "no to my zaakceptujemy."
+  },
+  {
+    "start": 310.51,
+    "end": 311.93,
+    "text": "Czyli jeśli dostaniemy x z języka,"
+  },
+  {
+    "start": 312.07,
+    "end": 313.19,
+    "text": "no to taki y znajdziemy."
+  },
+  {
+    "start": 314.17,
+    "end": 315.29,
+    "text": "No a jeśli takiego y nie ma,"
+  },
+  {
+    "start": 315.39,
+    "end": 317.33,
+    "text": "no to siłą rzeczy będziemy tutaj krążyć w nieskończoność."
+  },
+  {
+    "start": 318.51,
+    "end": 320.11,
+    "text": "Tak, tak. Ja to najbardziej nie przekonuję."
+  },
+  {
+    "start": 321.11,
+    "end": 321.51,
+    "text": "Świetnie."
+  },
+  {
+    "start": 322.51,
+    "end": 325.03,
+    "text": "Czyli pokazaliśmy sobie dowód w jedną stronę,"
+  },
+  {
+    "start": 325.71,
+    "end": 327.55,
+    "text": "ale potrzebujemy jeszcze dowód z drugą."
+  },
+  {
+    "start": 329.64,
+    "end": 331.38,
+    "text": "Wobec czego w drugą stronę"
+  },
+  {
+    "start": 331.38,
+    "end": 334.52,
+    "text": "mamy"
+  },
+  {
+    "start": 334.52,
+    "end": 356.19,
+    "text": "A należy do RE, wobec czego istnieje jakaś MA, maszyna akceptująca A."
+  },
+  {
+    "start": 356.79,
+    "end": 359.03,
+    "text": "Chcemy wyrazić A tak jak w twierdzeniu."
+  },
+  {
+    "start": 360.37,
+    "end": 373.57,
+    "text": "Chcemy wyrazić A w taki sposób jak w twierdzeniu."
+  },
+  {
+    "start": 377.67,
+    "end": 378.75,
+    "text": "No to co możemy zrobić?"
+  },
+  {
+    "start": 380.41,
+    "end": 387.59,
+    "text": "Możemy na pewno zapisać, że z definicji język A"
+  },
+  {
+    "start": 387.59,
+    "end": 392.33,
+    "text": "to jest zbiór takich x-ów należących do sigma gwiazdka,"
+  },
+  {
+    "start": 395.38,
+    "end": 401.54,
+    "text": "że mA x akceptuje."
+  },
+  {
+    "start": 406.79,
+    "end": 407.03,
+    "text": "Prawda?"
+  },
+  {
+    "start": 407.21,
+    "end": 408.85,
+    "text": "No to jest, mam nadzieję, takie w miarę oczywiste."
+  },
+  {
+    "start": 411.33,
+    "end": 411.53,
+    "text": "Prawda?"
+  },
+  {
+    "start": 412.13,
+    "end": 413.03,
+    "text": "Tak, tak, oczywiście."
+  },
+  {
+    "start": 413.03,
+    "end": 419.41,
+    "text": "Okej. I chcemy przejść od takiego zapisu a do tego zapisu zistnieje."
+  },
+  {
+    "start": 420.17,
+    "end": 422.59,
+    "text": "No to pierwsza rzecz, którą możemy tutaj zrobić,"
+  },
+  {
+    "start": 423.51,
+    "end": 426.63,
+    "text": "no to jak mamy takiego x, którego m, a, x akceptuje,"
+  },
+  {
+    "start": 426.75,
+    "end": 428.67,
+    "text": "to znaczy on akceptuje w jakiejś liczbie kroków."
+  },
+  {
+    "start": 429.81,
+    "end": 439.77,
+    "text": "x należy do sigma gwiazdka, takie że istnieje jakieś tam k należące do n,"
+  },
+  {
+    "start": 439.77,
+    "end": 442.64,
+    "text": "takie, że"
+  },
+  {
+    "start": 442.64,
+    "end": 445.74,
+    "text": "m, a, x"
+  },
+  {
+    "start": 445.74,
+    "end": 450.43,
+    "text": "akceptuje w k krokach."
+  },
+  {
+    "start": 452.46,
+    "end": 453.18,
+    "text": "Akceptuje"
+  },
+  {
+    "start": 453.18,
+    "end": 456.97,
+    "text": "w k krokach."
+  },
+  {
+    "start": 464.9,
+    "end": 465.86,
+    "text": "Okej, to wygląda już"
+  },
+  {
+    "start": 465.86,
+    "end": 467.88,
+    "text": "podobniej do tego, co mamy"
+  },
+  {
+    "start": 467.88,
+    "end": 468.56,
+    "text": "w twierdzeniu a,"
+  },
+  {
+    "start": 469.64,
+    "end": 471.66,
+    "text": "ale ten y miało być"
+  },
+  {
+    "start": 471.66,
+    "end": 473.62,
+    "text": "sigma gwiazdka, tutaj mamy liczbę naturalną."
+  },
+  {
+    "start": 474.24,
+    "end": 475.42,
+    "text": "Nic nam to nie szkodzi."
+  },
+  {
+    "start": 475.94,
+    "end": 477.02,
+    "text": "Możemy przejść na y"
+  },
+  {
+    "start": 477.02,
+    "end": 479.48,
+    "text": "jako napis."
+  },
+  {
+    "start": 480.4,
+    "end": 481.2,
+    "text": "Więc to się równa."
+  },
+  {
+    "start": 481.2,
+    "end": 484.2,
+    "text": "x należący do sigma gwiazdka,"
+  },
+  {
+    "start": 487.0,
+    "end": 490.84,
+    "text": "istnieje y należący do sigma gwiazdka,"
+  },
+  {
+    "start": 492.3,
+    "end": 492.84,
+    "text": "taki, że"
+  },
+  {
+    "start": 492.84,
+    "end": 495.86,
+    "text": "m, a, x"
+  },
+  {
+    "start": 495.86,
+    "end": 503.48,
+    "text": "akceptuje w długość y krokach."
+  },
+  {
+    "start": 509.6,
+    "end": 511.22,
+    "text": "No i to już jest w zasadzie"
+  },
+  {
+    "start": 511.22,
+    "end": 512.82,
+    "text": "to, co byśmy chcieli,"
+  },
+  {
+    "start": 513.82,
+    "end": 516.06,
+    "text": "no bo zwróćmy uwagę, że jeśli w tym momencie"
+  },
+  {
+    "start": 516.06,
+    "end": 520.22,
+    "text": "dołożymy sobie tutaj definicję języka B,"
+  },
+  {
+    "start": 520.22,
+    "end": 544.46,
+    "text": "W ten sposób, że B to będzie ogół zakodowanych par X, Y takich, że M, A, X akceptuje w długość Y krokach."
+  },
+  {
+    "start": 548.26,
+    "end": 550.54,
+    "text": "Możemy sobie taki język zdefiniować w ten sposób."
+  },
+  {
+    "start": 551.62,
+    "end": 554.28,
+    "text": "I co więcej, widzimy, że B jest rozstrzygalne."
+  },
+  {
+    "start": 555.34,
+    "end": 556.1,
+    "text": "Czy zgadzasz się z tym?"
+  },
+  {
+    "start": 560.14,
+    "end": 562.32,
+    "text": "Myślę, że tak, tak, tak. Wszystko jasne."
+  },
+  {
+    "start": 562.68,
+    "end": 566.86,
+    "text": "Jak mamy x i y, znamy maszynę, po prostu symulujemy tę długość y kroków i jest."
+  },
+  {
+    "start": 568.12,
+    "end": 571.78,
+    "text": "No to w tym momencie po prostu wyszło nam,"
+  },
+  {
+    "start": 572.22,
+    "end": 575.28,
+    "text": "że to nasze a to jest x należące do sigma gwiazdka,"
+  },
+  {
+    "start": 578.32,
+    "end": 580.92,
+    "text": "takie, że istnieje y należące do sigma gwiazdka,"
+  },
+  {
+    "start": 580.92,
+    "end": 584.72,
+    "text": "to takie, że nasza para x, y należy do b."
+  },
+  {
+    "start": 592.52,
+    "end": 593.56,
+    "text": "No i to jest koniec dowodu."
+  },
+  {
+    "start": 594.82,
+    "end": 597.72,
+    "text": "Czyli pokazaliśmy z jednej strony, że jeśli a jest takiej postaci,"
+  },
+  {
+    "start": 597.72,
+    "end": 599.42,
+    "text": "jak w stwierdzeniu, no to jest w RE."
+  },
+  {
+    "start": 600.02,
+    "end": 601.76,
+    "text": "Z drugiej strony, jeśli jest w RE, no to"
+  },
+  {
+    "start": 601.76,
+    "end": 603.72,
+    "text": "da się go wyrazić w takiej postaci, jak w dowodzie."
+  },
+  {
+    "start": 604.68,
+    "end": 606.02,
+    "text": "No, czyli całość zrobiona."
+  },
+  {
+    "start": 607.62,
+    "end": 607.8,
+    "text": "Czy"
+  },
+  {
+    "start": 607.8,
+    "end": 609.88,
+    "text": "tutaj są jakieś wątpliwości, czy to jest dla Ciebie"
+  },
+  {
+    "start": 609.88,
+    "end": 610.94,
+    "text": "też do przyjęcia?"
+  },
+  {
+    "start": 612.0,
+    "end": 613.2,
+    "text": "Myślę, że nie mam wątpliwości."
+  },
+  {
+    "start": 614.7,
+    "end": 615.94,
+    "text": "Dobrze. To poproszę"
+  },
+  {
+    "start": 615.94,
+    "end": 617.58,
+    "text": "niewielką liczbę."
+  },
+  {
+    "start": 618.82,
+    "end": 619.66,
+    "text": "Niech będzie trzy."
+  },
+  {
+    "start": 620.56,
+    "end": 621.66,
+    "text": "Dobrze. To będzie rzut w dół."
+  },
+  {
+    "start": 622.08,
+    "end": 623.9,
+    "text": "Raz, dwa, trzy. Michał Nowak."
+  },
+  {
+    "start": 624.6,
+    "end": 625.84,
+    "text": "Nowy Haroldzie, czy jesteś z nami?"
+  },
+  {
+    "start": 626.72,
+    "end": 627.28,
+    "text": "Michał Nowak."
+  },
+  {
+    "start": 627.72,
+    "end": 629.18,
+    "text": "Halo, chodź mnie."
+  },
+  {
+    "start": 629.7,
+    "end": 631.98,
+    "text": "Tak, czy dla Ciebie też to jest zrozumiałe?"
+  },
+  {
+    "start": 633.36,
+    "end": 634.82,
+    "text": "Tak, jest dla mnie zrozumiałe."
+  },
+  {
+    "start": 635.56,
+    "end": 636.12,
+    "text": "Świetnie."
+  },
+  {
+    "start": 636.54,
+    "end": 640.46,
+    "text": "Ja mam jeszcze jeszcze pytanie, może z nim przejdziemy."
+  },
+  {
+    "start": 641.24,
+    "end": 648.56,
+    "text": "Bo tu zapisaliśmy, że K należy do nekuralnych liczb, a nielicznie przekształciliśmy do Y."
+  },
+  {
+    "start": 649.56,
+    "end": 653.88,
+    "text": "I gdzie to było na podstawie, czy to tak zdecydowaliśmy, żeby tak zrobić?"
+  },
+  {
+    "start": 653.88,
+    "end": 662.88,
+    "text": "Znaczy zrobiliśmy tak dlatego, że formalnie w twierdzeniu mamy tylko istnieje y należący do zbioru słów, czyli y będący słowem."
+  },
+  {
+    "start": 662.88,
+    "end": 672.88,
+    "text": "Tutaj mieliśmy k jako liczbę, chcemy użyć liczby, więc jedna z najprostszych rzeczy to po prostu bierzemy słowo i jako tę liczbę używamy jego długość."
+  },
+  {
+    "start": 672.88,
+    "end": 680.88,
+    "text": "Równie dobrze moglibyśmy potraktować to na przykład y jako liczbę zakodowaną binarnie, czy w jakimś systemie pozycyjnym."
+  },
+  {
+    "start": 680.88,
+    "end": 689.88,
+    "text": "No jakkolwiek formalnie chcieliśmy mieć, twierdzenie mówiło, że mają tutaj być napisy, no to dlatego przeszliśmy na napisy."
+  },
+  {
+    "start": 689.88,
+    "end": 691.88,
+    "text": "Ok, dziękuję."
+  },
+  {
+    "start": 691.88,
+    "end": 696.88,
+    "text": "Natomiast jak będziemy z tego twierdzenia korzystać w praktyce, to tych przejść nie będziemy już robić."
+  },
+  {
+    "start": 696.88,
+    "end": 701.88,
+    "text": "Po prostu kwantyfikacja po liczbach będzie dla nas równie dobra."
+  },
+  {
+    "start": 701.88,
+    "end": 703.88,
+    "text": "Ok."
+  },
+  {
+    "start": 703.88,
+    "end": 710.82,
+    "text": "Dobrze. Więc mamy twierdzenie, które opowiedziało nam o przynależności do R.E."
+  },
+  {
+    "start": 711.46,
+    "end": 714.7,
+    "text": "Bardzo podobne twierdzenie mówi także o przynależności do K.R.E."
+  },
+  {
+    "start": 714.7,
+    "end": 736.86,
+    "text": "Czyli mamy twierdzenie, że język A należy do K.R.E. wtedy i tylko wtedy, gdy istnieje język C rozstrzygalny."
+  },
+  {
+    "start": 737.24,
+    "end": 756.53,
+    "text": "taki że, no i teraz możemy zapisać sobie a w postaci, a to jest tym razem o ogół słów x,"
+  },
+  {
+    "start": 757.03,
+    "end": 770.12,
+    "text": "taki że, dla każdego y należącego do sigma gwiazdka, para xy należy do c."
+  },
+  {
+    "start": 772.33,
+    "end": 775.35,
+    "text": "Czyli jest to bardzo podobne sformułowanie jak poprzednio,"
+  },
+  {
+    "start": 775.35,
+    "end": 778.21,
+    "text": "no ale też formalnie wymaga dowodu."
+  },
+  {
+    "start": 780.07,
+    "end": 784.65,
+    "text": "I żeby udowodnić to twierdzenie, to tym razem będzie nam trochę łatwiej,"
+  },
+  {
+    "start": 784.73,
+    "end": 786.39,
+    "text": "no bo mamy już ten wynik poprzedni."
+  },
+  {
+    "start": 787.89,
+    "end": 791.35,
+    "text": "I tym razem weźmiemy sobie jakiś dowolny język należący do kore."
+  },
+  {
+    "start": 793.46,
+    "end": 798.7,
+    "text": "Jeśli a należy do kore, to z tego wynika,"
+  },
+  {
+    "start": 798.7,
+    "end": 806.19,
+    "text": "czy to jest w zasadzie równoważne, że dopełnienie a należy do re."
+  },
+  {
+    "start": 808.86,
+    "end": 817.52,
+    "text": "A to jest z kolei wtedy i tylko wtedy, gdy istnieje b rozstrzygalne,"
+  },
+  {
+    "start": 817.52,
+    "end": 819.16,
+    "text": "taki, że"
+  },
+  {
+    "start": 819.16,
+    "end": 821.78,
+    "text": "i możemy napisać"
+  },
+  {
+    "start": 821.78,
+    "end": 823.56,
+    "text": "a, dopełnienie,"
+  },
+  {
+    "start": 824.24,
+    "end": 825.54,
+    "text": "no to zgodnie z naszym twierdzeniem"
+  },
+  {
+    "start": 825.54,
+    "end": 826.74,
+    "text": "zbiór x-ów"
+  },
+  {
+    "start": 826.74,
+    "end": 829.82,
+    "text": "taki, że istnieje"
+  },
+  {
+    "start": 829.82,
+    "end": 834.92,
+    "text": "y, że"
+  },
+  {
+    "start": 834.92,
+    "end": 836.72,
+    "text": "para x, y jest w b."
+  },
+  {
+    "start": 842.72,
+    "end": 843.96,
+    "text": "No ale na tej podstawie"
+  },
+  {
+    "start": 843.96,
+    "end": 845.66,
+    "text": "wiemy, że"
+  },
+  {
+    "start": 845.66,
+    "end": 851.13,
+    "text": "to oznacza, że"
+  },
+  {
+    "start": 851.13,
+    "end": 852.61,
+    "text": "jak z kolei zapiszemy język a,"
+  },
+  {
+    "start": 853.25,
+    "end": 854.85,
+    "text": "to jest to po prostu ten sam język, tylko że"
+  },
+  {
+    "start": 854.85,
+    "end": 856.05,
+    "text": "z zanegowanym warunkiem."
+  },
+  {
+    "start": 857.61,
+    "end": 858.79,
+    "text": "No taka jest natura"
+  },
+  {
+    "start": 858.79,
+    "end": 861.29,
+    "text": "do pełnienia, czyli"
+  },
+  {
+    "start": 861.29,
+    "end": 862.75,
+    "text": "jest to nieprawda,"
+  },
+  {
+    "start": 863.71,
+    "end": 865.57,
+    "text": "że istnieje"
+  },
+  {
+    "start": 865.57,
+    "end": 867.37,
+    "text": "y należący do sigma gwiazdka,"
+  },
+  {
+    "start": 869.71,
+    "end": 870.05,
+    "text": "także"
+  },
+  {
+    "start": 870.05,
+    "end": 875.1,
+    "text": "xy należy do b."
+  },
+  {
+    "start": 875.64,
+    "end": 877.04,
+    "text": "Czy do tej pory się zgadzasz"
+  },
+  {
+    "start": 877.04,
+    "end": 878.18,
+    "text": "z tym, Haroldzie?"
+  },
+  {
+    "start": 878.66,
+    "end": 882.58,
+    "text": "Tak, zgadzam się."
+  },
+  {
+    "start": 883.38,
+    "end": 885.16,
+    "text": "No to teraz jak tą negację"
+  },
+  {
+    "start": 885.16,
+    "end": 886.4,
+    "text": "wypchniemy pod warunek,"
+  },
+  {
+    "start": 887.28,
+    "end": 889.46,
+    "text": "wypchniemy dalej, no to będziemy mieli"
+  },
+  {
+    "start": 889.46,
+    "end": 891.66,
+    "text": "x należące do sigma gwiazdka."
+  },
+  {
+    "start": 892.62,
+    "end": 893.04,
+    "text": "Takieże."
+  },
+  {
+    "start": 893.04,
+    "end": 895.58,
+    "text": "Teraz negacja zamienia kwantyfikator na dla każdego,"
+  },
+  {
+    "start": 896.44,
+    "end": 898.86,
+    "text": "dla każdego y należącego do sigma gwiazdka."
+  },
+  {
+    "start": 900.0,
+    "end": 902.04,
+    "text": "No ale warunek też trzeba potem zanegować,"
+  },
+  {
+    "start": 902.16,
+    "end": 908.94,
+    "text": "czyli nie xy należy do b, tylko xy nie należy do b."
+  },
+  {
+    "start": 908.94,
+    "end": 915.75,
+    "text": "A to można z kolei zapisać jako x sigma gwiazdka,"
+  },
+  {
+    "start": 916.67,
+    "end": 921.03,
+    "text": "takieże dla każdego y sigma gwiazdka."
+  },
+  {
+    "start": 921.03,
+    "end": 926.59,
+    "text": "x, y należy do dopełnienia b."
+  },
+  {
+    "start": 928.37,
+    "end": 929.99,
+    "text": "I tutaj też zgoda, Haroldzie?"
+  },
+  {
+    "start": 933.05,
+    "end": 934.71,
+    "text": "Tak, pełna zgoda z zasad logiki."
+  },
+  {
+    "start": 935.49,
+    "end": 940.01,
+    "text": "Jasne. No więc wystarczy na tym etapie wziąć język c,"
+  },
+  {
+    "start": 940.25,
+    "end": 941.61,
+    "text": "to jest po prostu dopełnienie b,"
+  },
+  {
+    "start": 944.2,
+    "end": 950.56,
+    "text": "i mamy dokładnie to, co chcieliśmy otrzymać."
+  },
+  {
+    "start": 951.56,
+    "end": 955.72,
+    "text": "Więc jest to x należący do sigma gwiazdka."
+  },
+  {
+    "start": 956.66,
+    "end": 967.2,
+    "text": "Takie, że dla każdego y należącego do też sigma gwiazdka xy należy do c."
+  },
+  {
+    "start": 967.52,
+    "end": 968.38,
+    "text": "No i to kończy dowód."
+  },
+  {
+    "start": 969.8,
+    "end": 972.74,
+    "text": "Nie ma tutaj jakichś szczególnych, trudnych rzeczy."
+  },
+  {
+    "start": 973.66,
+    "end": 975.54,
+    "text": "Jako przykład zastosowania tego twierdzenia,"
+  },
+  {
+    "start": 975.64,
+    "end": 978.18,
+    "text": "bo poprzednie twierdzenie na poprzednim wykładzie przykład podaliśmy."
+  },
+  {
+    "start": 979.66,
+    "end": 982.34,
+    "text": "Tutaj jako przykład weźmiemy drugi język,"
+  },
+  {
+    "start": 982.34,
+    "end": 985.18,
+    "text": "o którym też wspominaliśmy na poprzednim wykładzie."
+  },
+  {
+    "start": 988.2,
+    "end": 992.36,
+    "text": "I mamy rzecz następującą."
+  },
+  {
+    "start": 992.84,
+    "end": 1007.22,
+    "text": "Mieliśmy jakiś język L, zawierający opisy dwóch maszyn M1 i M2, takich, że nie istnieje x, który jest akceptowany przez obie te maszyny."
+  },
+  {
+    "start": 1008.58,
+    "end": 1021.08,
+    "text": "Nie istnieje x akceptowany przez M1 i M2."
+  },
+  {
+    "start": 1021.08,
+    "end": 1026.23,
+    "text": "przez m1, m2."
+  },
+  {
+    "start": 1026.87,
+    "end": 1028.61,
+    "text": "No i teraz powiedzmy, że chcemy się przekonać"
+  },
+  {
+    "start": 1028.61,
+    "end": 1032.95,
+    "text": "do jakiej klasy należy ten język,"
+  },
+  {
+    "start": 1033.91,
+    "end": 1036.55,
+    "text": "więc możemy go zapisać przy przyjących kwantyfikatorów"
+  },
+  {
+    "start": 1036.55,
+    "end": 1039.97,
+    "text": "i to zrobimy to wprost,"
+  },
+  {
+    "start": 1040.15,
+    "end": 1044.15,
+    "text": "czyli tak jakbyśmy, nie myśląc wiele,"
+  },
+  {
+    "start": 1044.71,
+    "end": 1046.09,
+    "text": "po prostu zapiszmy ten warunek."
+  },
+  {
+    "start": 1047.29,
+    "end": 1048.87,
+    "text": "Nie istnieje, to jest nieprawda, że istnieje."
+  },
+  {
+    "start": 1048.87,
+    "end": 1068.53,
+    "text": "Nieprawda, że istnieje x należący do sigma gwiazdka taki, że m1x akceptuje i m2x akceptuje."
+  },
+  {
+    "start": 1074.52,
+    "end": 1078.54,
+    "text": "I teraz zgadzasz się, Haraldziu, że to jest cały czas ten sam zbiór, że ta równość jest tutaj prawidłowa?"
+  },
+  {
+    "start": 1081.24,
+    "end": 1082.9,
+    "text": "Tak, jest ona prawidłowa."
+  },
+  {
+    "start": 1083.8,
+    "end": 1085.9,
+    "text": "Natomiast mamy dwa problemy."
+  },
+  {
+    "start": 1086.9,
+    "end": 1088.26,
+    "text": "Mamy być może więcej problemów."
+  },
+  {
+    "start": 1088.26,
+    "end": 1092.42,
+    "text": "Przede wszystkim te nasze twierdzenia musiały mieć tutaj albo istnieje, albo dla każdego."
+  },
+  {
+    "start": 1092.8,
+    "end": 1098.78,
+    "text": "Wiemy, że jak przepchniemy tą negację, no to pewnie zostanie nam jeden kwantyfikator, będzie w porządku."
+  },
+  {
+    "start": 1099.48,
+    "end": 1101.66,
+    "text": "Ale ten warunek tutaj także jest nierozstrzygalny."
+  },
+  {
+    "start": 1102.88,
+    "end": 1110.38,
+    "text": "Wobec czego możemy jeszcze sobie zrobić to dalej, m1, m2."
+  },
+  {
+    "start": 1112.16,
+    "end": 1115.74,
+    "text": "Powiedzmy, że przepchnijmy najpierw negację,"
+  },
+  {
+    "start": 1115.74,
+    "end": 1134.16,
+    "text": "czyli dla każdego x należącego do sigma gwiazdka M1x nie akceptuje lub M2x nie akceptuje."
+  },
+  {
+    "start": 1137.83,
+    "end": 1142.31,
+    "text": "Czyli teraz format tutaj nam się z przodu zgadza, ale to jest wciąż nierozstrzygalne."
+  },
+  {
+    "start": 1142.99,
+    "end": 1146.99,
+    "text": "To trzeba dokładać kwantyfikatory, ale kwantyfikatory najlepiej dokładać tam,"
+  },
+  {
+    "start": 1147.19,
+    "end": 1151.45,
+    "text": "gdzie one faktycznie naturalnie wynikają, a dopiero potem je przesuwać,"
+  },
+  {
+    "start": 1151.45,
+    "end": 1155.87,
+    "text": "więc mamy dla każdego x należącego do sigma gwiazdka."
+  },
+  {
+    "start": 1156.47,
+    "end": 1162.87,
+    "text": "Teraz m1 nie akceptuje, to oznacza, że po prostu dla każdego t1 naturalnego"
+  },
+  {
+    "start": 1162.87,
+    "end": 1175.99,
+    "text": "m1x nie akceptuje w t1 krokach, czyli w najwyżej t1 krokach."
+  },
+  {
+    "start": 1175.99,
+    "end": 1196.22,
+    "text": "Lub, i teraz mamy to samo, dla każdego T2 naturalnego M2X nie akceptuje w T2 krokach."
+  },
+  {
+    "start": 1200.62,
+    "end": 1201.06,
+    "text": "Zamykamy."
+  },
+  {
+    "start": 1201.4,
+    "end": 1204.94,
+    "text": "No okej, zupełnie się nam ten format teraz nie zgadza, ale nie szkodzi."
+  },
+  {
+    "start": 1204.94,
+    "end": 1210.58,
+    "text": "Bo jak mamy taką alternatywę, to możemy ten kwantyfikator wyciągnąć przed nawias."
+  },
+  {
+    "start": 1211.6,
+    "end": 1212.42,
+    "text": "Więc to się równa."
+  },
+  {
+    "start": 1214.89,
+    "end": 1221.42,
+    "text": "M1, M2, dla każdego X należącego do sigma gwiazdka,"
+  },
+  {
+    "start": 1224.08,
+    "end": 1227.52,
+    "text": "dla każdego T1 naturalnego."
+  },
+  {
+    "start": 1227.58,
+    "end": 1230.4,
+    "text": "I tu już wiemy, że zamiast dla każdego T1 naturalnego"
+  },
+  {
+    "start": 1230.4,
+    "end": 1233.24,
+    "text": "mógłby być napis, więc się tym nie przejmujemy."
+  },
+  {
+    "start": 1233.64,
+    "end": 1235.18,
+    "text": "Dla każdego T2 naturalnego."
+  },
+  {
+    "start": 1235.18,
+    "end": 1247.04,
+    "text": "No i zostaje nam M1 X nie akceptuje T1 w krokach"
+  },
+  {
+    "start": 1247.04,
+    "end": 1260.68,
+    "text": "lub M2 X nie akceptuje T2."
+  },
+  {
+    "start": 1260.86,
+    "end": 1270.87,
+    "text": "I teraz ostatnia rzecz, którą już nawet w tym wypadku nie będziemy nawet zapisywać,"
+  },
+  {
+    "start": 1271.89,
+    "end": 1273.87,
+    "text": "ale chyba, że będziesz chciał."
+  },
+  {
+    "start": 1274.59,
+    "end": 1277.71,
+    "text": "Te trzy kwantyfikatory można zawsze zbić w jeden kwantyfikator,"
+  },
+  {
+    "start": 1278.35,
+    "end": 1283.41,
+    "text": "czyli można powiedzieć, że dla każdego z należącego do sigma gwiazdka,"
+  },
+  {
+    "start": 1287.46,
+    "end": 1296.62,
+    "text": "takiego, że z koduje x, t1, t2,"
+  },
+  {
+    "start": 1300.23,
+    "end": 1302.29,
+    "text": "Tutaj mamy implikacje, no i to co?"
+  },
+  {
+    "start": 1303.59,
+    "end": 1304.15,
+    "text": "Tutaj dalej."
+  },
+  {
+    "start": 1304.47,
+    "end": 1306.11,
+    "text": "Czyli ponieważ zawsze takie przejście,"
+  },
+  {
+    "start": 1306.37,
+    "end": 1308.25,
+    "text": "takie sklejenie kwantyfikatorów można zrobić,"
+  },
+  {
+    "start": 1309.25,
+    "end": 1311.43,
+    "text": "no to nie musimy się tym przejmować."
+  },
+  {
+    "start": 1312.53,
+    "end": 1313.55,
+    "text": "Co za tym idzie?"
+  },
+  {
+    "start": 1314.41,
+    "end": 1316.61,
+    "text": "Mamy język postaci."
+  },
+  {
+    "start": 1319.3,
+    "end": 1321.5,
+    "text": "Możemy to sobie zapisać w ten sposób,"
+  },
+  {
+    "start": 1322.58,
+    "end": 1324.22,
+    "text": "że mamy język postaci."
+  },
+  {
+    "start": 1324.22,
+    "end": 1327.46,
+    "text": "No, te nasze M1, M2"
+  },
+  {
+    "start": 1327.46,
+    "end": 1347.29,
+    "text": "Dla każdego należy do języka i C jest rozstrzygalny, więc to oznacza, że mamy kore."
+  },
+  {
+    "start": 1351.15,
+    "end": 1352.85,
+    "text": "Czy jest to dla ciebie jasne, Haroldzie?"
+  },
+  {
+    "start": 1355.53,
+    "end": 1364.31,
+    "text": "Tutaj zastanawiam, czy ta trzecia od dołu linijkę nie jest już, że tak powiem, w odpowiedniej postaci,"
+  },
+  {
+    "start": 1364.45,
+    "end": 1369.93,
+    "text": "bo pan profesor mówił, że trzeba było jeszcze tą trzecią linijkę od dołu doprowadzić jeszcze raz."
+  },
+  {
+    "start": 1369.93,
+    "end": 1373.43,
+    "text": "Ok, trzecia od dołu, czyli ta tutaj?"
+  },
+  {
+    "start": 1374.33,
+    "end": 1375.93,
+    "text": "A nie, jeszcze jedną w górę."
+  },
+  {
+    "start": 1377.23,
+    "end": 1377.73,
+    "text": "A tutaj?"
+  },
+  {
+    "start": 1378.23,
+    "end": 1379.23,
+    "text": "O to, tak, tak."
+  },
+  {
+    "start": 1379.39,
+    "end": 1386.75,
+    "text": "Ok, ona o tyle nie jest w porządku, że mamy mieć jednak najpierw kwantyfikatory, a potem warunek."
+  },
+  {
+    "start": 1387.19,
+    "end": 1390.49,
+    "text": "Tutaj mamy kwantyfikatory, tutaj warunek z kwantyfikatorem, warunek z kwantyfikatorem."
+  },
+  {
+    "start": 1391.91,
+    "end": 1396.91,
+    "text": "Więc to jednak muszą być, najpierw musi być ciąg kwantyfikatowy, a dopiero potem warunek rozstrzygalny."
+  },
+  {
+    "start": 1396.91,
+    "end": 1401.26,
+    "text": "No bo twierdzenie wymaga, żeby był taki format."
+  },
+  {
+    "start": 1401.56,
+    "end": 1416.43,
+    "text": "A tak hipotetycznie, gdyby jeden z tych kwantyfikatorów po prawej nie był dla każdego, tylko istnieje to i po tym wyciągnięciu, o ile dałoby się wyciągnąć, to by była poprawna forma?"
+  },
+  {
+    "start": 1417.19,
+    "end": 1420.43,
+    "text": "Znaczy ona byłaby poprawna, tylko że nie dałaby nam cholera."
+  },
+  {
+    "start": 1422.01,
+    "end": 1428.17,
+    "text": "Gdybyśmy to wyciągnęli jako dla każdego, dla każdego istnieje, to byłoby to okej."
+  },
+  {
+    "start": 1428.25,
+    "end": 1431.23,
+    "text": "Gdybyśmy zrobili dla każdego istnienie, dla każdego także byłoby to okej."
+  },
+  {
+    "start": 1431.23,
+    "end": 1438.23,
+    "text": "Natomiast to by było coś trochę innego i do tego jeszcze pewnie dzisiaj dojdziemy, ale o tym za chwilę."
+  },
+  {
+    "start": 1438.23,
+    "end": 1443.23,
+    "text": "To byłby przykład przynależności do szerszej klasy języków."
+  },
+  {
+    "start": 1443.23,
+    "end": 1449.9,
+    "text": "Dobrze, rozumiem."
+  },
+  {
+    "start": 1449.9,
+    "end": 1455.9,
+    "text": "Ale rozumiem, że przynajmniej tutaj ta przynależność do KR w takim razie teraz jest już jasna."
+  },
+  {
+    "start": 1455.9,
+    "end": 1460.08,
+    "text": "Jest jasna, tak."
+  },
+  {
+    "start": 1460.08,
+    "end": 1462.08,
+    "text": "Świetnie."
+  },
+  {
+    "start": 1462.08,
+    "end": 1465.08,
+    "text": "Dobrze, to poproszę jakąś niewielką liczbę."
+  },
+  {
+    "start": 1465.08,
+    "end": 1468.96,
+    "text": "Trzy."
+  },
+  {
+    "start": 1469.96,
+    "end": 1474.18,
+    "text": "znowu rzut w dół, raz, dwa, trzy, Paweł Gryboś"
+  },
+  {
+    "start": 1474.18,
+    "end": 1475.66,
+    "text": "i z następnym paroldem."
+  },
+  {
+    "start": 1476.9,
+    "end": 1477.68,
+    "text": "Tak, jestem."
+  },
+  {
+    "start": 1478.44,
+    "end": 1479.66,
+    "text": "Dla Ciebie też było w porządku?"
+  },
+  {
+    "start": 1480.6,
+    "end": 1481.54,
+    "text": "Myślę, że tak."
+  },
+  {
+    "start": 1482.08,
+    "end": 1483.86,
+    "text": "Zastanawiam się tylko nad jedną rzeczą,"
+  },
+  {
+    "start": 1484.0,
+    "end": 1486.98,
+    "text": "bo tutaj mamy, że dla dowolnego,"
+  },
+  {
+    "start": 1487.4,
+    "end": 1488.86,
+    "text": "znaczy tak, to w tym przypadku"
+  },
+  {
+    "start": 1488.86,
+    "end": 1490.94,
+    "text": "to jest w miarę zrozumiałe,"
+  },
+  {
+    "start": 1491.02,
+    "end": 1493.56,
+    "text": "no bo to, że jeżeli mamy dla dowolnych"
+  },
+  {
+    "start": 1493.56,
+    "end": 1495.06,
+    "text": "te jedna, te dwa,"
+  },
+  {
+    "start": 1495.06,
+    "end": 1496.66,
+    "text": "no to możemy sobie to spokojnie"
+  },
+  {
+    "start": 1496.66,
+    "end": 1499.94,
+    "text": "przed ten nawias wynieść."
+  },
+  {
+    "start": 1499.96,
+    "end": 1504.38,
+    "text": "i jeden i drugi kwantyfikator, o ile właśnie zastanawiam się,"
+  },
+  {
+    "start": 1504.46,
+    "end": 1508.06,
+    "text": "jak to będzie w przyszłości, jak się pojawia jakiś inny kwantyfikator,"
+  },
+  {
+    "start": 1508.14,
+    "end": 1508.96,
+    "text": "ale to zobaczymy."
+  },
+  {
+    "start": 1509.68,
+    "end": 1512.52,
+    "text": "Także nie tyle zobaczymy, co wiemy tu też z logiki,"
+  },
+  {
+    "start": 1512.6,
+    "end": 1514.34,
+    "text": "no bo to jest zwykła logika pierwszego rzędu."
+  },
+  {
+    "start": 1514.7,
+    "end": 1519.0,
+    "text": "Tak, tylko mówiąc szczerze, jeszcze jej trochę nie pamiętam,"
+  },
+  {
+    "start": 1519.14,
+    "end": 1519.92,
+    "text": "więc muszę sobie ją..."
+  },
+  {
+    "start": 1519.92,
+    "end": 1522.76,
+    "text": "No ale tam generalnie w takich sytuacjach, ponieważ to są niezależne,"
+  },
+  {
+    "start": 1522.76,
+    "end": 1526.44,
+    "text": "zmienne, to czy tam by było lub, czy i, i jakie to są kwantyfikatory,"
+  },
+  {
+    "start": 1526.54,
+    "end": 1528.06,
+    "text": "wolno je wyciągać przed nawias."
+  },
+  {
+    "start": 1528.06,
+    "end": 1530.16,
+    "text": "Dobrze."
+  },
+  {
+    "start": 1532.54,
+    "end": 1539.44,
+    "text": "Okej, to kolejna rzecz, to jak pamiętasz, a mam nadzieję, że pamiętasz,"
+  },
+  {
+    "start": 1540.04,
+    "end": 1543.44,
+    "text": "na poprzednim wykładzie mówiliśmy też o problemie kafelkowania."
+  },
+  {
+    "start": 1544.3,
+    "end": 1544.92,
+    "text": "Pamiętasz to?"
+  },
+  {
+    "start": 1545.4,
+    "end": 1546.24,
+    "text": "Tak, pamiętam."
+  },
+  {
+    "start": 1546.7,
+    "end": 1550.94,
+    "text": "To teraz pokażemy sobie, że problem kafelkowania, problem kafelek"
+  },
+  {
+    "start": 1550.94,
+    "end": 1556.46,
+    "text": "faktycznie należy do KRE, bo myśmy udowodnili jego KRE trudność"
+  },
+  {
+    "start": 1557.32,
+    "end": 1558.62,
+    "text": "I powiedzieliśmy, że uzasadnienie"
+  },
+  {
+    "start": 1558.62,
+    "end": 1560.8,
+    "text": "KRE zupełności, czyli przynależności"
+  },
+  {
+    "start": 1560.8,
+    "end": 1562.92,
+    "text": "do KRE dopiero za jakiś czas,"
+  },
+  {
+    "start": 1563.06,
+    "end": 1564.72,
+    "text": "ale teraz już mamy te narzędzia, które nam są"
+  },
+  {
+    "start": 1564.72,
+    "end": 1565.22,
+    "text": "potrzebne."
+  },
+  {
+    "start": 1566.92,
+    "end": 1568.46,
+    "text": "Chociaż i tak będzie tutaj trochę pracy."
+  },
+  {
+    "start": 1570.26,
+    "end": 1571.6,
+    "text": "Więc mamy przykład"
+  },
+  {
+    "start": 1571.6,
+    "end": 1575.6,
+    "text": "kafelki."
+  },
+  {
+    "start": 1580.69,
+    "end": 1581.73,
+    "text": "I jak pamiętamy,"
+  },
+  {
+    "start": 1581.73,
+    "end": 1582.85,
+    "text": "język kafelki"
+  },
+  {
+    "start": 1582.85,
+    "end": 1585.71,
+    "text": "to był"
+  },
+  {
+    "start": 1585.71,
+    "end": 1587.81,
+    "text": "język"
+  },
+  {
+    "start": 1587.81,
+    "end": 1590.09,
+    "text": "opisów, kafelek, jakiś tam K1 do KN"
+  },
+  {
+    "start": 1590.09,
+    "end": 1595.25,
+    "text": "i"
+  },
+  {
+    "start": 1595.25,
+    "end": 1604.76,
+    "text": "można zapełnić całe z kwadrat"
+  },
+  {
+    "start": 1604.76,
+    "end": 1617.08,
+    "text": "używając kafelek k1 do kn,"
+  },
+  {
+    "start": 1618.58,
+    "end": 1620.22,
+    "text": "oczywiście zgodnie z zasadami."
+  },
+  {
+    "start": 1620.22,
+    "end": 1629.22,
+    "text": "Zgodnie z zasadami z poprzedniego wykładu."
+  },
+  {
+    "start": 1629.22,
+    "end": 1635.52,
+    "text": "Z poprzedniego wykładu."
+  },
+  {
+    "start": 1636.12,
+    "end": 1643.12,
+    "text": "Chyba nie zmieniłem koloru, więc..."
+  },
+  {
+    "start": 1643.12,
+    "end": 1644.9,
+    "text": "Okej, mamy język kafelki."
+  },
+  {
+    "start": 1646.08,
+    "end": 1650.28,
+    "text": "I teraz będę chciał wykorzystać twierdzenie to charakteryzujące jako R.E."
+  },
+  {
+    "start": 1651.32,
+    "end": 1659.55,
+    "text": "I zapiszę, że to się równa zbiór kafelek, czy ogóły kafelek K1 do KN,"
+  },
+  {
+    "start": 1659.55,
+    "end": 1680.95,
+    "text": "rakierza dla każdego m naturalnego kafelkami k1 do kn"
+  },
+  {
+    "start": 1680.95,
+    "end": 1699.1,
+    "text": "można wypełnić kwadrat o boku 2m plus 1 na 2m plus 1."
+  },
+  {
+    "start": 1699.1,
+    "end": 1701.0,
+    "text": "No jak kwadrat, no to musi być równe."
+  },
+  {
+    "start": 1701.0,
+    "end": 1709.98,
+    "text": "OK. I teraz pytanie, czy ta równość jest dla Ciebie oczywista, Haroldzie,"
+  },
+  {
+    "start": 1710.1,
+    "end": 1713.1,
+    "text": "czy coś jest tutaj może mniej jasne?"
+  },
+  {
+    "start": 1714.26,
+    "end": 1718.7,
+    "text": "Znaczy, tak naprawdę jest jasna. Zastanawiam się tylko,"
+  },
+  {
+    "start": 1718.8,
+    "end": 1723.8,
+    "text": "dlaczego akurat jest dobrana tutaj 2m plus 1, ale to pewnie za niedługo zobaczę."
+  },
+  {
+    "start": 1724.42,
+    "end": 1729.86,
+    "text": "No póki co jest jasna, ponieważ jeżeli tutaj myślimy o całej przestrzeni z kwadrat,"
+  },
+  {
+    "start": 1729.86,
+    "end": 1732.46,
+    "text": "no to dla dowolnego M"
+  },
+  {
+    "start": 1732.46,
+    "end": 1734.36,
+    "text": "no będziemy sobie to M coraz bardziej"
+  },
+  {
+    "start": 1734.36,
+    "end": 1736.22,
+    "text": "zwiększać, to ten kwadrat nam się będzie"
+  },
+  {
+    "start": 1736.22,
+    "end": 1737.9,
+    "text": "coraz bardziej powiększał i w końcu"
+  },
+  {
+    "start": 1737.9,
+    "end": 1739.8,
+    "text": "wypełni całą przestrzeń."
+  },
+  {
+    "start": 1741.0,
+    "end": 1742.54,
+    "text": "I bym nie intuicyjnie"
+  },
+  {
+    "start": 1742.54,
+    "end": 1743.76,
+    "text": "tylko, że"
+  },
+  {
+    "start": 1743.76,
+    "end": 1746.34,
+    "text": "jest to niestety ten sam"
+  },
+  {
+    "start": 1746.34,
+    "end": 1748.6,
+    "text": "problem, co jeśli mamy dla każdego"
+  },
+  {
+    "start": 1748.6,
+    "end": 1750.76,
+    "text": "N naturalnego"
+  },
+  {
+    "start": 1750.76,
+    "end": 1754.54,
+    "text": "1 nad N jest większy"
+  },
+  {
+    "start": 1754.54,
+    "end": 1758.24,
+    "text": "od 0, no to chcielibyśmy"
+  },
+  {
+    "start": 1758.24,
+    "end": 1759.8,
+    "text": "to tak jakby z tego"
+  },
+  {
+    "start": 1759.8,
+    "end": 1760.48,
+    "text": "wywnioskować,"
+  },
+  {
+    "start": 1761.36,
+    "end": 1767.54,
+    "text": "że limes przy n dążącym do nieskończoności 1 nad n jest większy od zera."
+  },
+  {
+    "start": 1768.64,
+    "end": 1780.04,
+    "text": "To jest oczywiście nieprawda. To jest oczywiste, Haraldzie, prawda?"
+  },
+  {
+    "start": 1782.0,
+    "end": 1785.48,
+    "text": "Znaczy, no bo tam mamy wtedy asymptotę, prawda?"
+  },
+  {
+    "start": 1785.96,
+    "end": 1789.5,
+    "text": "Mhm, ale chodzi o to, że pokazaliśmy,"
+  },
+  {
+    "start": 1790.98,
+    "end": 1795.88,
+    "text": "że coś zachodzi dla każdej liczby naturalnej,"
+  },
+  {
+    "start": 1795.88,
+    "end": 1799.0,
+    "text": "ale nie zachodzi w nieskończoności."
+  },
+  {
+    "start": 1799.0,
+    "end": 1805.7,
+    "text": "a tutaj chcę powiedzieć, że coś zachodzi dla każdej liczby naturalnej,"
+  },
+  {
+    "start": 1807.32,
+    "end": 1809.84,
+    "text": "no to da się całe nieskończone z kwadrat pokryć."
+  },
+  {
+    "start": 1812.18,
+    "end": 1814.56,
+    "text": "Czyli to absolutnie nie jest oczywista równość."
+  },
+  {
+    "start": 1815.88,
+    "end": 1820.68,
+    "text": "Czyli musimy jeszcze coś do tego dołożyć, żeby kogoś przekonać do tego."
+  },
+  {
+    "start": 1821.76,
+    "end": 1823.74,
+    "text": "Tak, czy widzisz w tym momencie, że to nie jest oczywiste?"
+  },
+  {
+    "start": 1824.54,
+    "end": 1830.22,
+    "text": "Tak, znaczy to jest coś, co musimy po prostu jeszcze pokazać,"
+  },
+  {
+    "start": 1830.22,
+    "end": 1832.06,
+    "text": "bo inaczej ktoś na mnie uwierzy."
+  },
+  {
+    "start": 1832.06,
+    "end": 1839.26,
+    "text": "Tak. No to spróbujmy się tym zająć."
+  },
+  {
+    "start": 1841.48,
+    "end": 1844.36,
+    "text": "Czyli pokażemy, że ta równość jednak zachodzi."
+  },
+  {
+    "start": 1849.6,
+    "end": 1872.95,
+    "text": "Pokażemy, że równość, albo nawet to, a już za późno, zachodzi."
+  },
+  {
+    "start": 1875.91,
+    "end": 1882.41,
+    "text": "Innymi słowy pokażemy sobie, że z faktu, że, no bo jeśli da się pokafelkować całe z kwadrat,"
+  },
+  {
+    "start": 1882.77,
+    "end": 1884.89,
+    "text": "no to oczywiście dla każdej tej liczby naturalnej"
+  },
+  {
+    "start": 1884.89,
+    "end": 1886.01,
+    "text": "kwadrat da się osiągnąć."
+  },
+  {
+    "start": 1887.15,
+    "end": 1889.09,
+    "text": "Więc tak naprawdę musimy pokazać w drugą stronę."
+  },
+  {
+    "start": 1889.19,
+    "end": 1891.33,
+    "text": "Jeśli da się wypełnić każdy kwadrat,"
+  },
+  {
+    "start": 1892.91,
+    "end": 1897.57,
+    "text": "to znaczy, że da się wypełnić całą przestrzeń."
+  },
+  {
+    "start": 1901.65,
+    "end": 1904.03,
+    "text": "Czyli jest jasne, to jest naszym celem, prawda?"
+  },
+  {
+    "start": 1906.03,
+    "end": 1906.51,
+    "text": "Tak."
+  },
+  {
+    "start": 1907.15,
+    "end": 1909.61,
+    "text": "Dobrze, to zróbmy sobie teraz krok pierwszy rozumowania."
+  },
+  {
+    "start": 1911.21,
+    "end": 1911.79,
+    "text": "Krok pierwszy."
+  },
+  {
+    "start": 1912.41,
+    "end": 1918.16,
+    "text": "I teraz tak, mamy kwadraty, mamy kwadrat o boku 3 na 3, prawda?"
+  },
+  {
+    "start": 1918.34,
+    "end": 1921.28,
+    "text": "I zgodnie z naszą, da się go wypełnić kafelkami."
+  },
+  {
+    "start": 1923.02,
+    "end": 1938.65,
+    "text": "Mamy kwadrat o boku 5 na 5, 7 na 7 i tak dalej, prawda?"
+  },
+  {
+    "start": 1939.37,
+    "end": 1940.17,
+    "text": "To wszystko istnieje."
+  },
+  {
+    "start": 1946.77,
+    "end": 1947.87,
+    "text": "Dalej 9 na 9."
+  },
+  {
+    "start": 1956.6,
+    "end": 1958.74,
+    "text": "Jak rozumiem, nie ma żadnych zastrzeżni, prawda?"
+  },
+  {
+    "start": 1958.98,
+    "end": 1963.24,
+    "text": "Jeszcze wiemy, że to jest zawsze ta sama kafelka na środku,"
+  },
+  {
+    "start": 1963.24,
+    "end": 1971.87,
+    "text": "bo to były zasady naszego układania kafelek."
+  },
+  {
+    "start": 1972.45,
+    "end": 1974.69,
+    "text": "Tak, na razie jest w porządku."
+  },
+  {
+    "start": 1974.85,
+    "end": 1993.81,
+    "text": "Ok. I teraz wiemy, że jakiś kwadrat 3x3 powtarza się nieskończenie wiele razy."
+  },
+  {
+    "start": 1999.72,
+    "end": 2001.7,
+    "text": "Czyli być może to nie jest ten pierwszy kwadrat 3x3,"
+  },
+  {
+    "start": 2001.7,
+    "end": 2009.4,
+    "text": "ale może na przykład ten, który się pojawia w 5 na 5, to jest akurat ten sam,"
+  },
+  {
+    "start": 2010.0,
+    "end": 2018.64,
+    "text": "może na przykład w 7 na 7 też to jest ten sam, kwadrat 3 na 3, w 9 na 9 akurat inny i tak dalej, i tak dalej."
+  },
+  {
+    "start": 2019.44,
+    "end": 2025.32,
+    "text": "Ale któryś układ 3 na 3 musi się na środku powtarzać nieskończenie wiele razy,"
+  },
+  {
+    "start": 2025.68,
+    "end": 2032.9,
+    "text": "no bo mamy tylko skończenie wiele kafelek, więc ten układ 3 na 3 można tylko na skończenie wiele razy powtórzyć,"
+  },
+  {
+    "start": 2032.9,
+    "end": 2035.28,
+    "text": "a kwadratów jest nieskończenie wiele. Zgadzasz się?"
+  },
+  {
+    "start": 2036.16,
+    "end": 2036.68,
+    "text": "Tak."
+  },
+  {
+    "start": 2037.16,
+    "end": 2059.51,
+    "text": "To teraz tak. Skreślamy kwadraty, które nie zawierają tego nieskończenie powtarzalnego,"
+  },
+  {
+    "start": 2060.21,
+    "end": 2074.28,
+    "text": "nieskończenie powtarzalnego, czy powtarzającego się kwadratu 3 na 3."
+  },
+  {
+    "start": 2074.28,
+    "end": 2081.48,
+    "text": "Czyli tam, gdzie go nie było,"
+  },
+  {
+    "start": 2084.44,
+    "end": 2085.24,
+    "text": "to..."
+  },
+  {
+    "start": 2085.24,
+    "end": 2094.86,
+    "text": "A, dobrze, widzę już."
+  },
+  {
+    "start": 2095.86,
+    "end": 2096.8,
+    "text": "Czyli skreślamy sobie."
+  },
+  {
+    "start": 2103.13,
+    "end": 2104.29,
+    "text": "OK? Ale"
+  },
+  {
+    "start": 2104.29,
+    "end": 2106.85,
+    "text": "możemy teraz"
+  },
+  {
+    "start": 2106.85,
+    "end": 2109.83,
+    "text": "wytworzyć od nowa takie kwadraty,"
+  },
+  {
+    "start": 2110.27,
+    "end": 2111.43,
+    "text": "używając tych mniejszych."
+  },
+  {
+    "start": 2113.37,
+    "end": 2114.77,
+    "text": "Znaczy większych."
+  },
+  {
+    "start": 2116.29,
+    "end": 2116.63,
+    "text": "I teraz"
+  },
+  {
+    "start": 2116.63,
+    "end": 2123.88,
+    "text": "w miejsce skreślonych,"
+  },
+  {
+    "start": 2123.88,
+    "end": 2142.88,
+    "text": "W miejsce skreślonych wpisujemy nowe kwadraty wycięte z większych."
+  },
+  {
+    "start": 2148.63,
+    "end": 2156.73,
+    "text": "Czyli w szczególności, na przykład tutaj, wpisujemy ten nasz 3x3."
+  },
+  {
+    "start": 2162.38,
+    "end": 2165.5,
+    "text": "Po prostu wzięliśmy ten fragment 3x3, który był już tutaj i wpisujemy."
+  },
+  {
+    "start": 2166.16,
+    "end": 2168.94,
+    "text": "Tak samo w miejsce tutaj gdzieś nam się pojawia kolejny."
+  },
+  {
+    "start": 2168.94,
+    "end": 2172.26,
+    "text": "No już tutaj nie narysuję, ale on się pojawi, prawda?"
+  },
+  {
+    "start": 2172.5,
+    "end": 2176.94,
+    "text": "Czyli w efekcie tego kroku zapewniłem sobie,"
+  },
+  {
+    "start": 2177.22,
+    "end": 2180.84,
+    "text": "że każdy z naszych nieskończenie wielu kwadratów"
+  },
+  {
+    "start": 2180.84,
+    "end": 2183.78,
+    "text": "ma ten sam układ 3 na środku."
+  },
+  {
+    "start": 2187.52,
+    "end": 2195.1,
+    "text": "Czyli jeśli teraz narysuję sobie krok drugi, krok 2,"
+  },
+  {
+    "start": 2196.24,
+    "end": 2200.56,
+    "text": "i teraz mam kwadrat 3 na 3, 5 na 5,"
+  },
+  {
+    "start": 2206.82,
+    "end": 2209.68,
+    "text": "i teraz tutaj jest to samo 3 na 3,"
+  },
+  {
+    "start": 2209.68,
+    "end": 2215.83,
+    "text": "to samo 3 na 3 z x,"
+  },
+  {
+    "start": 2215.83,
+    "end": 2229.45,
+    "text": "Dalej będzie 7 na 7, który będzie miał to samo 3 na 3 w środku, 9 na 9 i tak dalej."
+  },
+  {
+    "start": 2231.51,
+    "end": 2232.13,
+    "text": "Zgoda, Haroldzie?"
+  },
+  {
+    "start": 2233.73,
+    "end": 2237.87,
+    "text": "Tak, no bo tutaj wypełniliśmy te wszystkie kwadraty,"
+  },
+  {
+    "start": 2238.05,
+    "end": 2242.01,
+    "text": "znaczy uzupełniliśmy je, więc wszystkie teraz mają ten sam w środku."
+  },
+  {
+    "start": 2242.71,
+    "end": 2246.91,
+    "text": "Tak, i teraz robię to samo, co poprzednio dla kwadratu 5 na 5."
+  },
+  {
+    "start": 2246.91,
+    "end": 2253.32,
+    "text": "robię to, co poprzednio"
+  },
+  {
+    "start": 2253.32,
+    "end": 2260.08,
+    "text": "dla kwadratu 5 na 5"
+  },
+  {
+    "start": 2260.08,
+    "end": 2262.76,
+    "text": "czyli w szczególności na przykład"
+  },
+  {
+    "start": 2262.76,
+    "end": 2264.92,
+    "text": "może być tak, że tym razem"
+  },
+  {
+    "start": 2264.92,
+    "end": 2268.26,
+    "text": "akurat taki nieskończenie powtarzający się kwadrat 5 na 5"
+  },
+  {
+    "start": 2268.26,
+    "end": 2270.54,
+    "text": "to jest na przykład ten tutaj"
+  },
+  {
+    "start": 2270.54,
+    "end": 2273.5,
+    "text": "który pojawia się też tutaj"
+  },
+  {
+    "start": 2273.5,
+    "end": 2276.58,
+    "text": "i ileś tam razy później się też pojawia"
+  },
+  {
+    "start": 2276.58,
+    "end": 2280.66,
+    "text": "no i znowu skreślę sobie te kwadraty"
+  },
+  {
+    "start": 2280.66,
+    "end": 2281.74,
+    "text": "które go nie zawierały"
+  },
+  {
+    "start": 2281.9,
+    "end": 2304.91,
+    "text": "czyli na przykład ten, a w jego miejscu umieszcza, tutaj akurat byłby to wygenerowany stąd fragment, który ma to wszystko tak, jak bym chciał."
+  },
+  {
+    "start": 2308.56,
+    "end": 2310.78,
+    "text": "Okej, czy widzisz to, Haroldzie?"
+  },
+  {
+    "start": 2312.12,
+    "end": 2317.78,
+    "text": "No i teraz, jeżeli dobrze rozumiem, to tak jakby będziemy mieli..."
+  },
+  {
+    "start": 2317.78,
+    "end": 2321.54,
+    "text": "Teraz wszystkie kwadarty mają, no pierwszy jest 3x3,"
+  },
+  {
+    "start": 2321.88,
+    "end": 2325.64,
+    "text": "ale kolejny jest 5x5 i wszystkie teraz mają ten środek 5x5 taki sam."
+  },
+  {
+    "start": 2326.58,
+    "end": 2330.74,
+    "text": "No właśnie, ale też mają w szczególności w środku jeszcze te 3x3 takie samo."
+  },
+  {
+    "start": 2330.74,
+    "end": 2331.98,
+    "text": "Tak, siłą rzeczy."
+  },
+  {
+    "start": 2332.66,
+    "end": 2336.2,
+    "text": "No bo skoro mają takie samo 5x5, no to mają też takie samo 3x3."
+  },
+  {
+    "start": 2337.68,
+    "end": 2341.64,
+    "text": "Okej, i teraz wykonuję ileś tam tych kolejnych kroków."
+  },
+  {
+    "start": 2343.0,
+    "end": 2347.64,
+    "text": "Jak mam jakiś krok i, no to będę miał..."
+  },
+  {
+    "start": 2350.94,
+    "end": 2363.1,
+    "text": "aż do kwadratu 2i plus 1 na 2i plus 1 i tak dalej."
+  },
+  {
+    "start": 2378.08,
+    "end": 2380.44,
+    "text": "No i teraz zrobię to samo dla tego kwadratu."
+  },
+  {
+    "start": 2380.8,
+    "end": 2382.36,
+    "text": "Może on mi się akurat powtórzy gdzieś tutaj"
+  },
+  {
+    "start": 2382.36,
+    "end": 2388.4,
+    "text": "i znowu będę coś tam skreślał, coś kopiował."
+  },
+  {
+    "start": 2389.32,
+    "end": 2389.6,
+    "text": "Prawda?"
+  },
+  {
+    "start": 2390.12,
+    "end": 2407.14,
+    "text": "Już wskoczy mi jakiś alternery."
+  },
+  {
+    "start": 2408.56,
+    "end": 2409.6,
+    "text": "I tak dalej."
+  },
+  {
+    "start": 2409.6,
+    "end": 2426.16,
+    "text": "I to będzie sobie dążyło, że tak powiem, kolejne, mogę wykonywać te kroki, no w nieskończoność."
+  },
+  {
+    "start": 2431.62,
+    "end": 2436.38,
+    "text": "Prawda? Być może jeszcze nie do końca widać, co mi to daje, ale mogę, prawda?"
+  },
+  {
+    "start": 2438.18,
+    "end": 2438.52,
+    "text": "Tak."
+  },
+  {
+    "start": 2438.52,
+    "end": 2445.16,
+    "text": "I teraz co robię? Korzystając z tego faktu, znaczy to nie jest implikacja,"
+  },
+  {
+    "start": 2445.16,
+    "end": 2447.04,
+    "text": "to jest, znaczy jest to wykorzystanie"
+  },
+  {
+    "start": 2447.04,
+    "end": 2448.26,
+    "text": "tej konstrukcji tutaj,"
+  },
+  {
+    "start": 2448.94,
+    "end": 2450.82,
+    "text": "to mi, znaczy w zasadzie jest to implikacja nawet,"
+  },
+  {
+    "start": 2451.36,
+    "end": 2455.34,
+    "text": "czyli istnieje"
+  },
+  {
+    "start": 2455.34,
+    "end": 2457.34,
+    "text": "istnieje funkcja"
+  },
+  {
+    "start": 2457.34,
+    "end": 2461.59,
+    "text": "f"
+  },
+  {
+    "start": 2461.59,
+    "end": 2463.81,
+    "text": "x, y"
+  },
+  {
+    "start": 2463.81,
+    "end": 2465.77,
+    "text": "gdzie"
+  },
+  {
+    "start": 2465.77,
+    "end": 2468.11,
+    "text": "x, y to są liczby"
+  },
+  {
+    "start": 2468.11,
+    "end": 2470.57,
+    "text": "całkowite,"
+  },
+  {
+    "start": 2472.57,
+    "end": 2473.19,
+    "text": "która mówi,"
+  },
+  {
+    "start": 2475.38,
+    "end": 2477.5,
+    "text": "która mówi"
+  },
+  {
+    "start": 2477.5,
+    "end": 2479.8,
+    "text": "jaki kafelek"
+  },
+  {
+    "start": 2479.8,
+    "end": 2483.14,
+    "text": "postawić"
+  },
+  {
+    "start": 2483.14,
+    "end": 2487.88,
+    "text": "na pozycji"
+  },
+  {
+    "start": 2487.88,
+    "end": 2493.38,
+    "text": "x, y. Konkretnie"
+  },
+  {
+    "start": 2493.38,
+    "end": 2496.44,
+    "text": "f od x, y"
+  },
+  {
+    "start": 2496.44,
+    "end": 2497.68,
+    "text": "to jest"
+  },
+  {
+    "start": 2497.68,
+    "end": 2499.82,
+    "text": "kafelek,"
+  },
+  {
+    "start": 2502.17,
+    "end": 2503.61,
+    "text": "który"
+  },
+  {
+    "start": 2503.61,
+    "end": 2506.64,
+    "text": "po"
+  },
+  {
+    "start": 2506.64,
+    "end": 2509.62,
+    "text": "niech to będzie"
+  },
+  {
+    "start": 2509.62,
+    "end": 2515.42,
+    "text": "nie wiem, moduł z x plus"
+  },
+  {
+    "start": 2515.42,
+    "end": 2517.0,
+    "text": "moduł z y krokach"
+  },
+  {
+    "start": 2517.0,
+    "end": 2520.28,
+    "text": "poprzedniego rozumowania"
+  },
+  {
+    "start": 2520.28,
+    "end": 2529.71,
+    "text": "byłby"
+  },
+  {
+    "start": 2529.71,
+    "end": 2533.03,
+    "text": "na pozycji x, y"
+  },
+  {
+    "start": 2533.03,
+    "end": 2542.43,
+    "text": "x, y"
+  },
+  {
+    "start": 2542.43,
+    "end": 2545.15,
+    "text": "wspólnego środka."
+  },
+  {
+    "start": 2545.21,
+    "end": 2555.24,
+    "text": "Tutaj nawet ten moduł X, Y to jest nawet za dużo kroków."
+  },
+  {
+    "start": 2555.56,
+    "end": 2559.84,
+    "text": "W sensie chodzi o to, że wykonuję tych kroków,"
+  },
+  {
+    "start": 2560.0,
+    "end": 2563.28,
+    "text": "czy rozważam te konstrukcje do tego momentu tyle kroków,"
+  },
+  {
+    "start": 2564.7,
+    "end": 2568.82,
+    "text": "że dany X, Y, na przykład kafelek w tym miejscu już tutaj dawno jest."
+  },
+  {
+    "start": 2571.35,
+    "end": 2572.51,
+    "text": "Czy jest to dla Ciebie jasne, Harrodzie?"
+  },
+  {
+    "start": 2573.37,
+    "end": 2573.85,
+    "text": "Tak."
+  },
+  {
+    "start": 2574.45,
+    "end": 2576.69,
+    "text": "No i teraz zwróćmy uwagę, że ta funkcja jest dobrze zdefiniowana."
+  },
+  {
+    "start": 2576.69,
+    "end": 2580.23,
+    "text": "Ta funkcja przyjmuje tylko i wyłącznie pozycję kafelka,"
+  },
+  {
+    "start": 2580.23,
+    "end": 2584.19,
+    "text": "pozycję w układzie współrzędnych"
+  },
+  {
+    "start": 2584.19,
+    "end": 2585.45,
+    "text": "no i mówi, jaki tam dać kafelak."
+  },
+  {
+    "start": 2586.17,
+    "end": 2588.35,
+    "text": "Czyli skoro to jest dobrze zdefiniowane"
+  },
+  {
+    "start": 2588.35,
+    "end": 2588.73,
+    "text": "dla"
+  },
+  {
+    "start": 2588.73,
+    "end": 2591.67,
+    "text": "każdej pary x, y,"
+  },
+  {
+    "start": 2592.47,
+    "end": 2593.07,
+    "text": "no bo"
+  },
+  {
+    "start": 2593.07,
+    "end": 2595.77,
+    "text": "wszystko się będzie zgadzać, ponieważ"
+  },
+  {
+    "start": 2595.77,
+    "end": 2598.03,
+    "text": "zawsze biorę"
+  },
+  {
+    "start": 2598.03,
+    "end": 2600.09,
+    "text": "ten fragment, który da się rozwinąć,"
+  },
+  {
+    "start": 2602.21,
+    "end": 2603.05,
+    "text": "no to"
+  },
+  {
+    "start": 2603.05,
+    "end": 2605.87,
+    "text": "mogę przy pomocy tej funkcji po prostu wypełnić"
+  },
+  {
+    "start": 2605.87,
+    "end": 2606.81,
+    "text": "całe z kwadrat."
+  },
+  {
+    "start": 2607.51,
+    "end": 2609.71,
+    "text": "Fakt, że da się pokryć całe z kwadrat"
+  },
+  {
+    "start": 2609.71,
+    "end": 2611.77,
+    "text": "to jest dokładnie to, że taka funkcja istnieje."
+  },
+  {
+    "start": 2613.07,
+    "end": 2618.17,
+    "text": "Czyli to kończy dowód i to nam pokazało, że ta równość faktycznie jest prawdziwa."
+  },
+  {
+    "start": 2619.67,
+    "end": 2622.75,
+    "text": "No i teraz z kolei mamy dla każdego i mamy warunek rozstrzygalny,"
+  },
+  {
+    "start": 2622.75,
+    "end": 2627.07,
+    "text": "no bo zawsze możemy sprawdzić wszystkie możliwe układy 2m plus 1 na 2m plus 1."
+  },
+  {
+    "start": 2627.71,
+    "end": 2632.17,
+    "text": "No to z tego mamy wniosek, że kafelki należą do kore."
+  },
+  {
+    "start": 2635.71,
+    "end": 2637.51,
+    "text": "Czy jest to jasne?"
+  },
+  {
+    "start": 2638.55,
+    "end": 2641.63,
+    "text": "Tak, no bo mamy ten kwantyfikator dla każdego,"
+  },
+  {
+    "start": 2641.63,
+    "end": 2644.81,
+    "text": "no i mamy warunek rozstrzygalny w tych nawiasach kwadratowych."
+  },
+  {
+    "start": 2646.51,
+    "end": 2647.11,
+    "text": "Świetnie."
+  },
+  {
+    "start": 2647.89,
+    "end": 2651.73,
+    "text": "To w takim razie poproszę znowu od Ciebie jakąś nie za wielką liczbę."
+  },
+  {
+    "start": 2652.55,
+    "end": 2653.71,
+    "text": "A może być trzy."
+  },
+  {
+    "start": 2658.94,
+    "end": 2660.38,
+    "text": "Raz, dwa, trzy."
+  },
+  {
+    "start": 2661.1,
+    "end": 2662.98,
+    "text": "I następny jest Pan Szymon Kuźba."
+  },
+  {
+    "start": 2664.68,
+    "end": 2666.18,
+    "text": "Nowy Haraldzie, czy jesteś z nami?"
+  },
+  {
+    "start": 2667.74,
+    "end": 2668.02,
+    "text": "Z czym?"
+  },
+  {
+    "start": 2668.66,
+    "end": 2671.96,
+    "text": "Czy dla Ciebie to rozmowanie było jasne, czy chcesz, żeby coś powtórzyć?"
+  },
+  {
+    "start": 2673.0,
+    "end": 2674.32,
+    "text": "Myślę, że nie trzeba."
+  },
+  {
+    "start": 2675.38,
+    "end": 2676.16,
+    "text": "Dobrze."
+  },
+  {
+    "start": 2676.16,
+    "end": 2677.46,
+    "text": "Ja mam takie pytanie."
+  },
+  {
+    "start": 2678.22,
+    "end": 2679.4,
+    "text": "Może, że"
+  },
+  {
+    "start": 2679.4,
+    "end": 2682.34,
+    "text": "jest te kwadratki i te kaszalki,"
+  },
+  {
+    "start": 2682.86,
+    "end": 2683.66,
+    "text": "a na przykład"
+  },
+  {
+    "start": 2683.66,
+    "end": 2685.94,
+    "text": "to dostajemy jakby"
+  },
+  {
+    "start": 2685.94,
+    "end": 2688.06,
+    "text": "na zamianę nic do tego, co nie chcę"
+  },
+  {
+    "start": 2688.06,
+    "end": 2689.68,
+    "text": "jakieś randomowe, nowe,"
+  },
+  {
+    "start": 2689.9,
+    "end": 2691.72,
+    "text": "żeby wypełnić jakby resztę"
+  },
+  {
+    "start": 2691.72,
+    "end": 2693.08,
+    "text": "z tych, bo mamy..."
+  },
+  {
+    "start": 2693.08,
+    "end": 2696.34,
+    "text": "Pani, mikrofon"
+  },
+  {
+    "start": 2696.34,
+    "end": 2697.8,
+    "text": "ma lekki pogłos, więc"
+  },
+  {
+    "start": 2697.8,
+    "end": 2700.4,
+    "text": "jeśli może Pani powtórzyć to samo, mówiąc troszkę wolniej."
+  },
+  {
+    "start": 2700.4,
+    "end": 2703.72,
+    "text": "Okej, na przykład mamy"
+  },
+  {
+    "start": 2703.72,
+    "end": 2705.24,
+    "text": "kafelek, gdzie"
+  },
+  {
+    "start": 2705.24,
+    "end": 2710.26,
+    "text": "nie ma tam go."
+  },
+  {
+    "start": 2711.12,
+    "end": 2713.52,
+    "text": "Przepraszam, bo coś przerwało, nie słyszę."
+  },
+  {
+    "start": 2715.93,
+    "end": 2716.71,
+    "text": "Okej, znaczy"
+  },
+  {
+    "start": 2716.71,
+    "end": 2719.35,
+    "text": "jak skreślamy"
+  },
+  {
+    "start": 2719.35,
+    "end": 2721.33,
+    "text": "te kafelki, to"
+  },
+  {
+    "start": 2721.33,
+    "end": 2723.27,
+    "text": "żeby uzupełnić"
+  },
+  {
+    "start": 2723.27,
+    "end": 2724.57,
+    "text": "ich kolejnymi"
+  },
+  {
+    "start": 2724.57,
+    "end": 2726.85,
+    "text": "kafelkami, których jakby potrzebujemy,"
+  },
+  {
+    "start": 2727.03,
+    "end": 2728.79,
+    "text": "które szukamy, żeby"
+  },
+  {
+    "start": 2728.79,
+    "end": 2730.93,
+    "text": "uzupełnić, to co jest"
+  },
+  {
+    "start": 2730.93,
+    "end": 2732.99,
+    "text": "na miejscu poza tymi kafelkami"
+  },
+  {
+    "start": 2732.99,
+    "end": 2738.71,
+    "text": "i na przykład jak mamy 3 na 3 wewnątrz 9 na 9, żeby to tak wstawić,"
+  },
+  {
+    "start": 2739.29,
+    "end": 2742.03,
+    "text": "to to jest na brzegach poza 3 na 3."
+  },
+  {
+    "start": 2742.23,
+    "end": 2744.53,
+    "text": "Okej, nie wiem, czy to jest do końca to pytanie,"
+  },
+  {
+    "start": 2744.63,
+    "end": 2746.15,
+    "text": "ale wyobraźmy sobie ten przypadek tutaj."
+  },
+  {
+    "start": 2746.63,
+    "end": 2750.51,
+    "text": "Czyli mieliśmy 3 na 3, 5 na 5, 7 na 7, 9 na 9."
+  },
+  {
+    "start": 2751.29,
+    "end": 2755.23,
+    "text": "I teraz chcieliśmy, żeby zostawić ten fragment 5 na 5."
+  },
+  {
+    "start": 2756.03,
+    "end": 2759.45,
+    "text": "On nie występuje w 7 na 7, ale w 9 na 9 już tak."
+  },
+  {
+    "start": 2759.45,
+    "end": 2767.03,
+    "text": "Więc jeśli chcemy znaleźć sobie to 7x7, w którym występuje nasze 5x5,"
+  },
+  {
+    "start": 2767.31,
+    "end": 2770.79,
+    "text": "to patrzymy na pierwszy z brzegu większy, w którym on występuje,"
+  },
+  {
+    "start": 2770.97,
+    "end": 2772.31,
+    "text": "czyli w tym wypadku to 9x9."
+  },
+  {
+    "start": 2773.61,
+    "end": 2778.77,
+    "text": "Wycinamy z niego fragment o wielkości 7x7, taki jak tutaj potrzebujemy"
+  },
+  {
+    "start": 2778.77,
+    "end": 2780.81,
+    "text": "i to on jest naszym nowym 7x7."
+  },
+  {
+    "start": 2782.41,
+    "end": 2786.23,
+    "text": "Aha, okej. Dziękuję."
+  },
+  {
+    "start": 2786.95,
+    "end": 2787.51,
+    "text": "Proszę."
+  },
+  {
+    "start": 2787.51,
+    "end": 2805.39,
+    "text": "Okej. No to w takim razie, jeśli ten dowód jest jasny, to zaczynamy następny, znaczy nie zajmie nam to może dużo czasu, ale jest ważną rzeczą,"
+  },
+  {
+    "start": 2805.39,
+    "end": 2812.39,
+    "text": "znaczy raz po prostu ważną, a dwa często pojawia się na kolokwiach, a mianowicie temat hierarchii arytmetycznej."
+  },
+  {
+    "start": 2812.39,
+    "end": 2828.18,
+    "text": "Hierarchia arytmatyczna."
+  },
+  {
+    "start": 2836.15,
+    "end": 2840.49,
+    "text": "Teraz idea jest taka, że zdefiniowaliśmy sobie RE i CORE za pomocą kwantyfikatorów,"
+  },
+  {
+    "start": 2841.59,
+    "end": 2847.19,
+    "text": "ale można używać większych kombinacji, tak jak zresztą pojawiło się tutaj jakieś takie nawiązujące już do tego pytanie."
+  },
+  {
+    "start": 2847.19,
+    "end": 2853.99,
+    "text": "Czyli idea zdefiniowaliśmy, czy scharakteryzowaliśmy raczej,"
+  },
+  {
+    "start": 2854.79,
+    "end": 2857.11,
+    "text": "nawet scharakteryzowaliśmy będzie lepszym tutaj słowem,"
+  },
+  {
+    "start": 2857.11,
+    "end": 2878.05,
+    "text": "Scharakteryzowaliśmy RE i KRE za pomocą kwantyfikatorów."
+  },
+  {
+    "start": 2878.05,
+    "end": 2897.23,
+    "text": "Za pomocą kwantyfikatorów, ale można użyć dłuższych sekwencji."
+  },
+  {
+    "start": 2898.45,
+    "end": 2907.19,
+    "text": "Dłuższych, naprzemiennych sekwencji."
+  },
+  {
+    "start": 2907.43,
+    "end": 2913.32,
+    "text": "ich istnieje i dla każdego."
+  },
+  {
+    "start": 2914.28,
+    "end": 2916.44,
+    "text": "I to nam daje definicję nową."
+  },
+  {
+    "start": 2917.18,
+    "end": 2917.82,
+    "text": "Definicja."
+  },
+  {
+    "start": 2918.92,
+    "end": 2920.18,
+    "text": "Zdefiniujemy sobie klasy tak."
+  },
+  {
+    "start": 2920.8,
+    "end": 2925.14,
+    "text": "Klasa sigma 0 jest równa klasie pi 0"
+  },
+  {
+    "start": 2925.14,
+    "end": 2928.38,
+    "text": "i to jest klasa języków rozstrzygalnych."
+  },
+  {
+    "start": 2929.56,
+    "end": 2933.28,
+    "text": "Następnie klasa sigma 1 to jest re."
+  },
+  {
+    "start": 2934.62,
+    "end": 2938.46,
+    "text": "Klasa pi 1 to jest ko-re."
+  },
+  {
+    "start": 2938.46,
+    "end": 2958.81,
+    "text": "A następnie powiemy, że język A należy do sigma i dla jakiegoś i większego lub równego 1,"
+  },
+  {
+    "start": 2961.64,
+    "end": 2968.78,
+    "text": "jeśli istnieje, czyli teraz B rozstrzygalne,"
+  },
+  {
+    "start": 2969.44,
+    "end": 2971.72,
+    "text": "czyli tak naprawdę robimy to trochę tak jak w naszych twierdzeniach,"
+  },
+  {
+    "start": 2971.72,
+    "end": 2975.74,
+    "text": "tylko że teraz używamy tego do definicji."
+  },
+  {
+    "start": 2975.74,
+    "end": 2981.76,
+    "text": "Jeśli istnieje b na 100 r, takiże, takiże."
+  },
+  {
+    "start": 2981.9,
+    "end": 2989.88,
+    "text": "I teraz możemy wyrazić język a w następujący sposób."
+  },
+  {
+    "start": 2989.88,
+    "end": 3004.9,
+    "text": "A to jest ogół x-ów, czy ogół napisów x, takichże istnieje y1 należący do sigma gwiazdka,"
+  },
+  {
+    "start": 3007.34,
+    "end": 3016.37,
+    "text": "takiże dla każdego y2 należącego do sigma gwiazdka istnieje."
+  },
+  {
+    "start": 3016.37,
+    "end": 3021.29,
+    "text": "y3 należący do sigma gwiazdka, no i tak dalej, i tak dalej,"
+  },
+  {
+    "start": 3022.33,
+    "end": 3033.64,
+    "text": "aż do kwantyfikatora i tego, aż do kwantyfikatora jakiegoś tam qi,"
+  },
+  {
+    "start": 3035.0,
+    "end": 3038.12,
+    "text": "że yi należy do sigma gwiazdka,"
+  },
+  {
+    "start": 3039.72,
+    "end": 3043.56,
+    "text": "gdzie qi, to jest odpowiednio istnieje,"
+  },
+  {
+    "start": 3045.08,
+    "end": 3047.82,
+    "text": "jeśli i jest parzysta, a jeśli jest nieparzysta,"
+  },
+  {
+    "start": 3047.82,
+    "end": 3051.66,
+    "text": "jest nieparzysty"
+  },
+  {
+    "start": 3051.66,
+    "end": 3055.22,
+    "text": "lub dla każdego,"
+  },
+  {
+    "start": 3055.54,
+    "end": 3056.7,
+    "text": "jeśli i jest parzysta,"
+  },
+  {
+    "start": 3061.67,
+    "end": 3063.67,
+    "text": "no takie, że ten cały"
+  },
+  {
+    "start": 3063.67,
+    "end": 3065.29,
+    "text": "układ x, y, 1"
+  },
+  {
+    "start": 3065.29,
+    "end": 3067.87,
+    "text": "do y, i"
+  },
+  {
+    "start": 3067.87,
+    "end": 3071.73,
+    "text": "należy do b,"
+  },
+  {
+    "start": 3071.91,
+    "end": 3073.63,
+    "text": "co zapewne wielkim zaskoczeniem nie jest."
+  },
+  {
+    "start": 3076.17,
+    "end": 3076.93,
+    "text": "OK."
+  },
+  {
+    "start": 3078.09,
+    "end": 3079.73,
+    "text": "Natomiast klasa"
+  },
+  {
+    "start": 3079.73,
+    "end": 3082.38,
+    "text": "pi,"
+  },
+  {
+    "start": 3082.64,
+    "end": 3088.3,
+    "text": "to z kolei jest po prostu"
+  },
+  {
+    "start": 3088.3,
+    "end": 3092.36,
+    "text": "ko sigma i, czyli jest to zbiór"
+  },
+  {
+    "start": 3092.36,
+    "end": 3095.86,
+    "text": "języków L"
+  },
+  {
+    "start": 3095.86,
+    "end": 3100.18,
+    "text": "dopełnienie, takich, że L należy"
+  },
+  {
+    "start": 3100.18,
+    "end": 3104.12,
+    "text": "do sigma i, tak?"
+  },
+  {
+    "start": 3105.98,
+    "end": 3108.32,
+    "text": "Natomiast z punktu widzenia kwantyfikatorów to jest to samo"
+  },
+  {
+    "start": 3108.32,
+    "end": 3114.55,
+    "text": "tylko, że zaczynamy od dla każdego. Czy jest to dla Ciebie"
+  },
+  {
+    "start": 3114.55,
+    "end": 3118.63,
+    "text": "Haroldzie jasne? Na razie tak."
+  },
+  {
+    "start": 3118.63,
+    "end": 3133.03,
+    "text": "Znaczy tu nie ma wiele więcej do zrozumienia. W zasadzie przede mi już całkiem, no dość niewiele jak chodzi o sam temat tej. Zbliżamy się do końca tego, co będziemy przedstawiać w ramach teorii obliczeń."
+  },
+  {
+    "start": 3133.03,
+    "end": 3136.31,
+    "text": "możemy sobie"
+  },
+  {
+    "start": 3136.31,
+    "end": 3139.15,
+    "text": "zobaczyć jeszcze przykład."
+  },
+  {
+    "start": 3139.79,
+    "end": 3141.61,
+    "text": "I tylko pytanie, czy wolisz..."
+  },
+  {
+    "start": 3141.61,
+    "end": 3142.87,
+    "text": "Mamy do wyboru"
+  },
+  {
+    "start": 3142.87,
+    "end": 3145.47,
+    "text": "albo mogę pokazać przykład sigma 2,"
+  },
+  {
+    "start": 3146.21,
+    "end": 3147.05,
+    "text": "albo sigma 3,"
+  },
+  {
+    "start": 3147.87,
+    "end": 3148.67,
+    "text": "albo pi 2."
+  },
+  {
+    "start": 3149.21,
+    "end": 3149.67,
+    "text": "Który wolisz?"
+  },
+  {
+    "start": 3153.22,
+    "end": 3155.02,
+    "text": "No ten, który może jest najcięższy"
+  },
+  {
+    "start": 3155.02,
+    "end": 3157.44,
+    "text": "do pokazania."
+  },
+  {
+    "start": 3159.12,
+    "end": 3161.12,
+    "text": "No to pewnie podejrzewam, że w takim razie"
+  },
+  {
+    "start": 3161.12,
+    "end": 3161.76,
+    "text": "jest sigma 3."
+  },
+  {
+    "start": 3161.76,
+    "end": 3165.46,
+    "text": "Im większy pewnie, tym cięższy,"
+  },
+  {
+    "start": 3165.52,
+    "end": 3166.64,
+    "text": "no to spróbujemy z sigma 3."
+  },
+  {
+    "start": 3166.9,
+    "end": 3167.86,
+    "text": "No to ten największy."
+  },
+  {
+    "start": 3169.18,
+    "end": 3169.82,
+    "text": "Dobrze."
+  },
+  {
+    "start": 3171.82,
+    "end": 3173.88,
+    "text": "Wobec czego? Weźmy sobie język L."
+  },
+  {
+    "start": 3182.65,
+    "end": 3183.23,
+    "text": "Mamy L."
+  },
+  {
+    "start": 3185.17,
+    "end": 3186.11,
+    "text": "Jest to ogół"
+  },
+  {
+    "start": 3186.11,
+    "end": 3188.09,
+    "text": "takich maszyn M,"
+  },
+  {
+    "start": 3190.59,
+    "end": 3190.75,
+    "text": "że"
+  },
+  {
+    "start": 3190.75,
+    "end": 3193.11,
+    "text": "dopełnienie"
+  },
+  {
+    "start": 3193.11,
+    "end": 3195.01,
+    "text": "LM"
+  },
+  {
+    "start": 3195.01,
+    "end": 3197.47,
+    "text": "jest skończone."
+  },
+  {
+    "start": 3204.54,
+    "end": 3205.78,
+    "text": "No i teraz nasze zadanie"
+  },
+  {
+    "start": 3205.78,
+    "end": 3207.08,
+    "text": "polega na tym, żeby to rozpisać"
+  },
+  {
+    "start": 3207.08,
+    "end": 3208.28,
+    "text": "przy pomocy kwantyfikatorów."
+  },
+  {
+    "start": 3209.54,
+    "end": 3211.18,
+    "text": "No i w ogóle możemy się zastanowić,"
+  },
+  {
+    "start": 3211.74,
+    "end": 3212.62,
+    "text": "co to w ogóle znaczy,"
+  },
+  {
+    "start": 3213.98,
+    "end": 3214.2,
+    "text": "że"
+  },
+  {
+    "start": 3214.2,
+    "end": 3216.44,
+    "text": "dopełnienie języka jest skończone."
+  },
+  {
+    "start": 3217.18,
+    "end": 3218.06,
+    "text": "No to moglibyśmy"
+  },
+  {
+    "start": 3218.06,
+    "end": 3220.86,
+    "text": "sobie zrobić taki rysunek poglądowy."
+  },
+  {
+    "start": 3221.76,
+    "end": 3222.32,
+    "text": "Język L."
+  },
+  {
+    "start": 3223.84,
+    "end": 3225.0,
+    "text": "Powiedzmy, że niech to będzie jakaś"
+  },
+  {
+    "start": 3225.0,
+    "end": 3225.5,
+    "text": "taka linia."
+  },
+  {
+    "start": 3226.64,
+    "end": 3227.88,
+    "text": "I on gdzieś tutaj ma"
+  },
+  {
+    "start": 3227.88,
+    "end": 3231.98,
+    "text": "jakieś tam słowa."
+  },
+  {
+    "start": 3232.76,
+    "end": 3234.36,
+    "text": "Powiedzmy, że to są od długości"
+  },
+  {
+    "start": 3234.36,
+    "end": 3236.3,
+    "text": "0 do kolejnych, tutaj na przykład"
+  },
+  {
+    "start": 3236.3,
+    "end": 3238.36,
+    "text": "są długości 1, długości 2"
+  },
+  {
+    "start": 3238.36,
+    "end": 3238.82,
+    "text": "i tak dalej."
+  },
+  {
+    "start": 3240.18,
+    "end": 3242.34,
+    "text": "A te kolejne, te kropki"
+  },
+  {
+    "start": 3242.34,
+    "end": 3244.22,
+    "text": "na grubo to są fragmenty słowa, które należą,"
+  },
+  {
+    "start": 3244.84,
+    "end": 3246.36,
+    "text": "a tutaj powiedzmy, nie rysuję tego,"
+  },
+  {
+    "start": 3246.5,
+    "end": 3248.2,
+    "text": "ale takie puste kropki to by były"
+  },
+  {
+    "start": 3248.2,
+    "end": 3249.54,
+    "text": "słowa, które nie należą."
+  },
+  {
+    "start": 3250.2,
+    "end": 3252.1,
+    "text": "Czy intencja tego rysunku jest jasna, Haroldzie?"
+  },
+  {
+    "start": 3255.1,
+    "end": 3255.72,
+    "text": "Jest, tak."
+  },
+  {
+    "start": 3257.96,
+    "end": 3258.54,
+    "text": "No to jeśli"
+  },
+  {
+    "start": 3258.54,
+    "end": 3260.08,
+    "text": "bym wziął teraz"
+  },
+  {
+    "start": 3260.08,
+    "end": 3264.34,
+    "text": "jeśli bym"
+  },
+  {
+    "start": 3264.34,
+    "end": 3265.9,
+    "text": "wziął teraz dopełnienie L"
+  },
+  {
+    "start": 3265.9,
+    "end": 3271.82,
+    "text": "i narysował podobnie,"
+  },
+  {
+    "start": 3272.26,
+    "end": 3273.48,
+    "text": "no to on będzie miał coś tutaj,"
+  },
+  {
+    "start": 3274.44,
+    "end": 3275.8,
+    "text": "coś tutaj, coś tutaj,"
+  },
+  {
+    "start": 3275.82,
+    "end": 3279.94,
+    "text": "jak mamy to rysować"
+  },
+  {
+    "start": 3279.94,
+    "end": 3280.36,
+    "text": "tak dalej"
+  },
+  {
+    "start": 3280.36,
+    "end": 3283.36,
+    "text": "tutaj znowu, znowu"
+  },
+  {
+    "start": 3283.36,
+    "end": 3285.3,
+    "text": "po tej stronie, a coś tu"
+  },
+  {
+    "start": 3285.3,
+    "end": 3287.42,
+    "text": "i tak dalej"
+  },
+  {
+    "start": 3287.42,
+    "end": 3289.24,
+    "text": "więc gdyby, jeśli ten"
+  },
+  {
+    "start": 3289.24,
+    "end": 3291.08,
+    "text": "dopełnienie L miałoby być skończone"
+  },
+  {
+    "start": 3291.08,
+    "end": 3293.6,
+    "text": "to znaczy, że musiałby być w pewnym momencie"
+  },
+  {
+    "start": 3293.6,
+    "end": 3297.02,
+    "text": "taki punkt, że od tego"
+  },
+  {
+    "start": 3297.02,
+    "end": 3298.08,
+    "text": "momentu"
+  },
+  {
+    "start": 3298.08,
+    "end": 3301.36,
+    "text": "wszystko należy do L"
+  },
+  {
+    "start": 3301.36,
+    "end": 3306.4,
+    "text": "zgadzasz się, Harodzie?"
+  },
+  {
+    "start": 3309.82,
+    "end": 3310.92,
+    "text": "bo zgadamy, że to L"
+  },
+  {
+    "start": 3310.92,
+    "end": 3312.2,
+    "text": "może być nieskończone, tak?"
+  },
+  {
+    "start": 3312.2,
+    "end": 3313.48,
+    "text": "czy l'prim jest skończone?"
+  },
+  {
+    "start": 3315.32,
+    "end": 3315.8,
+    "text": "Tak."
+  },
+  {
+    "start": 3317.02,
+    "end": 3318.5,
+    "text": "Czy l może być nieskończone?"
+  },
+  {
+    "start": 3318.6,
+    "end": 3319.4,
+    "text": "Czy to jest definicja?"
+  },
+  {
+    "start": 3320.12,
+    "end": 3322.54,
+    "text": "Język l może być zawsze nieskończony, to jak najbardziej."
+  },
+  {
+    "start": 3323.3,
+    "end": 3324.34,
+    "text": "Ale jeśli chcę, żeby"
+  },
+  {
+    "start": 3324.34,
+    "end": 3325.94,
+    "text": "dopełnienie jego było skończone,"
+  },
+  {
+    "start": 3326.84,
+    "end": 3328.6,
+    "text": "to znaczy, że w nim coś się dzieje,"
+  },
+  {
+    "start": 3328.76,
+    "end": 3330.24,
+    "text": "ale od pewnego momentu on już zawiera"
+  },
+  {
+    "start": 3330.24,
+    "end": 3330.88,
+    "text": "wszystkie słowa."
+  },
+  {
+    "start": 3331.96,
+    "end": 3334.5,
+    "text": "No bo nic więcej nie może trafić do dopełnienia,"
+  },
+  {
+    "start": 3334.6,
+    "end": 3335.74,
+    "text": "żeby dopełnienie było skończone."
+  },
+  {
+    "start": 3336.68,
+    "end": 3337.56,
+    "text": "No to tak, jeżeli tam,"
+  },
+  {
+    "start": 3337.72,
+    "end": 3339.42,
+    "text": "zakładamy, że jest wszystko, to tam musi być nic."
+  },
+  {
+    "start": 3341.28,
+    "end": 3341.72,
+    "text": "Czyli"
+  },
+  {
+    "start": 3341.72,
+    "end": 3347.74,
+    "text": "I będzie jakiś taki moment, od którego wszystko należy do języka."
+  },
+  {
+    "start": 3348.68,
+    "end": 3355.32,
+    "text": "Czyli możemy powiedzieć, że w takim razie jest to ogół maszyn M takich,"
+  },
+  {
+    "start": 3355.32,
+    "end": 3372.12,
+    "text": "że powiedzmy, że istnieje takie T, że sigma, większe lub równe T, zawiera się w LM."
+  },
+  {
+    "start": 3372.12,
+    "end": 3401.36,
+    "text": "Prawda? Czyli istnieje taka długość, taka, że od tego momentu zbiór wszystkich słów dłuższych lub równych temu T jest w języku LM."
+  },
+  {
+    "start": 3402.02,
+    "end": 3406.8,
+    "text": "Zgoda? No jest to, z grubsza rzeczą, ilustracja tego rysunku."
+  },
+  {
+    "start": 3418.33,
+    "end": 3419.67,
+    "text": "To jest zgoda, czy jest coś niejasnego?"
+  },
+  {
+    "start": 3420.39,
+    "end": 3422.39,
+    "text": "bo nie słyszę o przejdzień."
+  },
+  {
+    "start": 3422.39,
+    "end": 3424.39,
+    "text": "Tak, oczywiście."
+  },
+  {
+    "start": 3424.39,
+    "end": 3426.39,
+    "text": "No ale znowu,"
+  },
+  {
+    "start": 3426.39,
+    "end": 3428.39,
+    "text": "to jest cały czas oczywiście warunek nierozstrzygalny."
+  },
+  {
+    "start": 3428.39,
+    "end": 3430.39,
+    "text": "Nie widać jakby napisać maszynę,"
+  },
+  {
+    "start": 3430.39,
+    "end": 3432.39,
+    "text": "która o nim rozstrzyga, więc jedziemy"
+  },
+  {
+    "start": 3432.39,
+    "end": 3434.39,
+    "text": "dalej."
+  },
+  {
+    "start": 3434.39,
+    "end": 3436.39,
+    "text": "To się równa."
+  },
+  {
+    "start": 3436.39,
+    "end": 3438.39,
+    "text": "Ogół takich m,"
+  },
+  {
+    "start": 3438.39,
+    "end": 3440.39,
+    "text": "że istnieje t naturalna."
+  },
+  {
+    "start": 3440.39,
+    "end": 3443.86,
+    "text": "No i teraz co chcę powiedzieć."
+  },
+  {
+    "start": 3443.86,
+    "end": 3445.86,
+    "text": "Teraz chcielibym jakoś"
+  },
+  {
+    "start": 3445.86,
+    "end": 3447.86,
+    "text": "ogarnąć te wszystkie napisy"
+  },
+  {
+    "start": 3447.86,
+    "end": 3449.86,
+    "text": "odpowiednio długie."
+  },
+  {
+    "start": 3449.86,
+    "end": 3452.04,
+    "text": "powiedziałbym, że dla każdego x, który jest napisem,"
+  },
+  {
+    "start": 3452.3,
+    "end": 3455.02,
+    "text": "czyli dla każdego x należącego do sigma gwiazdka,"
+  },
+  {
+    "start": 3456.5,
+    "end": 3466.27,
+    "text": "powiedziałbym, że długość x jest mniejsza od t"
+  },
+  {
+    "start": 3466.27,
+    "end": 3471.09,
+    "text": "lub x należy do lm."
+  },
+  {
+    "start": 3475.35,
+    "end": 3478.03,
+    "text": "Mógłbym też napisać po prostu, że z faktu,"
+  },
+  {
+    "start": 3478.11,
+    "end": 3480.11,
+    "text": "że x jest długości większej lub równej t,"
+  },
+  {
+    "start": 3480.55,
+    "end": 3481.95,
+    "text": "wynika, że x należy do lm,"
+  },
+  {
+    "start": 3482.79,
+    "end": 3485.67,
+    "text": "ale implikacje mają w sobie ukryte negacje,"
+  },
+  {
+    "start": 3485.79,
+    "end": 3487.17,
+    "text": "więc to jest nieprzyjemna rzecz."
+  },
+  {
+    "start": 3488.35,
+    "end": 3490.79,
+    "text": "Dlatego od razu to rozpisałem jako alternatywa."
+  },
+  {
+    "start": 3491.29,
+    "end": 3493.75,
+    "text": "Ale tak naprawdę jest to implikacja taka ukryta,"
+  },
+  {
+    "start": 3494.07,
+    "end": 3496.69,
+    "text": "tylko już nie mam tej schowanej negacji."
+  },
+  {
+    "start": 3497.19,
+    "end": 3500.51,
+    "text": "Czyli schowałem implikacje po to, żeby negacja wyszła na zewnątrz."
+  },
+  {
+    "start": 3501.35,
+    "end": 3504.17,
+    "text": "Czy zgadzasz się, że to jest dalej ten sam język"
+  },
+  {
+    "start": 3504.17,
+    "end": 3505.33,
+    "text": "i ta równość była poprawna?"
+  },
+  {
+    "start": 3508.24,
+    "end": 3508.64,
+    "text": "Tak."
+  },
+  {
+    "start": 3509.78,
+    "end": 3512.74,
+    "text": "No to teraz, jak popatrzę sobie na ten warunek,"
+  },
+  {
+    "start": 3512.74,
+    "end": 3516.36,
+    "text": "to jedyna rzecz, która mnie powstrzymuje przed tym, że to jest rozstrzygalne,"
+  },
+  {
+    "start": 3516.44,
+    "end": 3520.84,
+    "text": "to jest, że x należy do Lm, czyli jest jakaś liczba kroków, w której to się musi dziać."
+  },
+  {
+    "start": 3521.62,
+    "end": 3529.26,
+    "text": "No to mogę cały czas to zrobić ostrożnie, czyli jest to m takie, że istnieje t naturalne,"
+  },
+  {
+    "start": 3530.26,
+    "end": 3538.5,
+    "text": "takie, że dla każdego x sigma gwiazdka długość x jest mniejsza od t"
+  },
+  {
+    "start": 3538.5,
+    "end": 3552.96,
+    "text": "lub istnieje liczba kroków naturalna, że mx akceptuje w k krokach."
+  },
+  {
+    "start": 3558.77,
+    "end": 3563.73,
+    "text": "No a to mogę z kolei teraz, mogę zwyczajnie ten kwantyfikator istnieje wyciągnąć przed nawias"
+  },
+  {
+    "start": 3563.73,
+    "end": 3571.21,
+    "text": "i dostaję ogół maszyn m, takich, że istnieje t naturalna,"
+  },
+  {
+    "start": 3571.21,
+    "end": 3579.03,
+    "text": "takie, że dla każdego x w sigma gwiazdka"
+  },
+  {
+    "start": 3579.03,
+    "end": 3583.65,
+    "text": "istnieje liczba kroków naturalna"
+  },
+  {
+    "start": 3583.65,
+    "end": 3590.15,
+    "text": "no i takie, że długość x jest mniejsza od t"
+  },
+  {
+    "start": 3590.15,
+    "end": 3600.43,
+    "text": "lub mx akceptuje w k krokach."
+  },
+  {
+    "start": 3604.64,
+    "end": 3606.78,
+    "text": "No i teraz już widać, że jest to warunek rozstrzygalny."
+  },
+  {
+    "start": 3607.16,
+    "end": 3608.28,
+    "text": "Mam nadzieję, że widać."
+  },
+  {
+    "start": 3609.92,
+    "end": 3619.68,
+    "text": "Czyli to jest rozstrzygalne."
+  },
+  {
+    "start": 3619.68,
+    "end": 3623.65,
+    "text": "tutaj mamy trzy kwantyfikatory"
+  },
+  {
+    "start": 3623.65,
+    "end": 3631.16,
+    "text": "i tutaj jest"
+  },
+  {
+    "start": 3631.16,
+    "end": 3634.44,
+    "text": "istnieje, wobec czego"
+  },
+  {
+    "start": 3634.44,
+    "end": 3638.79,
+    "text": "to wszystko razem"
+  },
+  {
+    "start": 3638.79,
+    "end": 3643.74,
+    "text": "pozwala stwierdzić, że"
+  },
+  {
+    "start": 3643.74,
+    "end": 3644.7,
+    "text": "L"
+  },
+  {
+    "start": 3644.7,
+    "end": 3647.46,
+    "text": "należy do sigma 3."
+  },
+  {
+    "start": 3651.52,
+    "end": 3652.86,
+    "text": "Prawda? Istnieje"
+  },
+  {
+    "start": 3652.86,
+    "end": 3654.7,
+    "text": "więc sigma, trzy kwantyfikatory,"
+  },
+  {
+    "start": 3654.84,
+    "end": 3656.8,
+    "text": "więc sigma 3, no i warunek rozstrzygalny,"
+  },
+  {
+    "start": 3656.88,
+    "end": 3658.16,
+    "text": "czyli w ogóle można było to zrobić."
+  },
+  {
+    "start": 3660.84,
+    "end": 3662.52,
+    "text": "Czy to było, czy to jest raz"
+  },
+  {
+    "start": 3662.52,
+    "end": 3664.54,
+    "text": "dobrze, czy było to jasne, Haroldzie?"
+  },
+  {
+    "start": 3666.85,
+    "end": 3670.27,
+    "text": "No tak, trochę lepiej to rozjaśnijmy, ale na pewno trzeba sobie jeszcze to powtórzyć."
+  },
+  {
+    "start": 3673.21,
+    "end": 3679.57,
+    "text": "Okej. I teraz w zasadzie ostatnia rzecz, którą o hierarchii arytmetycznej powiem."
+  },
+  {
+    "start": 3680.95,
+    "end": 3684.23,
+    "text": "Hierarchia arytmetyczna jest fajna, bo ona nam pozwala właśnie zobaczyć,"
+  },
+  {
+    "start": 3684.23,
+    "end": 3692.21,
+    "text": "że jakieś problemy są potencjalnie trudniejsze niż inne, nawet patrząc w głąb nierozstrzygalności."
+  },
+  {
+    "start": 3692.93,
+    "end": 3694.59,
+    "text": "Czyli problem, który jest na poziomie sigma-3,"
+  },
+  {
+    "start": 3695.59,
+    "end": 3697.73,
+    "text": "zwłaszcza jeśli on byłby sigma-3 zupełny,"
+  },
+  {
+    "start": 3698.29,
+    "end": 3701.39,
+    "text": "a ten akurat jest i generalnie takie problemy,"
+  },
+  {
+    "start": 3701.51,
+    "end": 3705.11,
+    "text": "z którymi się spotykamy, to one na ogół są zupełne w tych klasach."
+  },
+  {
+    "start": 3707.89,
+    "end": 3710.21,
+    "text": "No to siłą rzeczy on jest dużo trudniejszy niż na przykład cokolwiek,"
+  },
+  {
+    "start": 3710.35,
+    "end": 3712.79,
+    "text": "co jest w RE, nawet jakby było RE zupełna."
+  },
+  {
+    "start": 3713.57,
+    "end": 3716.95,
+    "text": "I w szczególności można powiedzieć,"
+  },
+  {
+    "start": 3717.43,
+    "end": 3721.05,
+    "text": "że nasz rysunek klas złożności obliczeniowej,"
+  },
+  {
+    "start": 3721.05,
+    "end": 3727.45,
+    "text": "czy nasza wizja klas złożności obliczeniowej w tym momencie wygląda tak,"
+  },
+  {
+    "start": 3727.55,
+    "end": 3742.49,
+    "text": "że powiedzmy mamy RE, tutaj mamy KORE, mamy oczywiście języki rozstrzygalne,"
+  },
+  {
+    "start": 3743.55,
+    "end": 3750.0,
+    "text": "tutaj gdzieś mamy RE zupełne, tutaj z kolei KORE zupełne."
+  },
+  {
+    "start": 3752.88,
+    "end": 3764.52,
+    "text": "I teraz to wszystko mieści się w klasie sigma2 oraz w klasie pi2."
+  },
+  {
+    "start": 3764.52,
+    "end": 3767.8,
+    "text": "I te zawierania się powinny być w miarę jasne,"
+  },
+  {
+    "start": 3768.7,
+    "end": 3773.86,
+    "text": "no bo struktura kwantyfikatorów w sigma2 to jest istnieje dla każdego."
+  },
+  {
+    "start": 3774.04,
+    "end": 3777.0,
+    "text": "Tutaj dla każdego istnieje, a tu mamy tylko istnieje,"
+  },
+  {
+    "start": 3777.08,
+    "end": 3778.2,
+    "text": "tutaj mamy tylko dla każdego."
+  },
+  {
+    "start": 3778.62,
+    "end": 3783.58,
+    "text": "Czyli w pi2 da się z powodzeniem całe RE i całe kore ująć."
+  },
+  {
+    "start": 3784.36,
+    "end": 3786.52,
+    "text": "No i oczywiście mamy tutaj też jak naj..."
+  },
+  {
+    "start": 3786.52,
+    "end": 3789.5,
+    "text": "O, to zepsułem."
+  },
+  {
+    "start": 3789.5,
+    "end": 3792.56,
+    "text": "ale chciałem powiedzieć, że mamy tak samo"
+  },
+  {
+    "start": 3792.56,
+    "end": 3795.08,
+    "text": "problemy zupełne w klasie"
+  },
+  {
+    "start": 3795.08,
+    "end": 3797.94,
+    "text": "sigma 2, pi 2 i tak dalej"
+  },
+  {
+    "start": 3797.94,
+    "end": 3800.02,
+    "text": "jak już mówiliśmy o zupełności"
+  },
+  {
+    "start": 3800.02,
+    "end": 3804.14,
+    "text": "zupełność można definiować w klasach dowolnych"
+  },
+  {
+    "start": 3804.14,
+    "end": 3806.58,
+    "text": "czyli mamy tutaj sigma 2 com"
+  },
+  {
+    "start": 3806.58,
+    "end": 3810.17,
+    "text": "mamy pi 2 com"
+  },
+  {
+    "start": 3810.17,
+    "end": 3814.6,
+    "text": "czyli zupełne i to wszystko oczywiście teraz"
+  },
+  {
+    "start": 3814.6,
+    "end": 3818.9,
+    "text": "jest zawarte w całości"
+  },
+  {
+    "start": 3818.9,
+    "end": 3826.29,
+    "text": "w Pi 3, czy w Sigma 3."
+  },
+  {
+    "start": 3828.33,
+    "end": 3830.79,
+    "text": "I oczywiście mamy też Sigma 3 zupełna."
+  },
+  {
+    "start": 3833.35,
+    "end": 3837.33,
+    "text": "A to wszystko jest także zawarte."
+  },
+  {
+    "start": 3839.33,
+    "end": 3841.49,
+    "text": "To się źle narysowało."
+  },
+  {
+    "start": 3846.17,
+    "end": 3847.03,
+    "text": "W Pi 3."
+  },
+  {
+    "start": 3848.61,
+    "end": 3851.75,
+    "text": "Które ma z kolei swoje Pi 3.com."
+  },
+  {
+    "start": 3853.11,
+    "end": 3855.31,
+    "text": "No i oczywiście, znaczy może nie oczywiście,"
+  },
+  {
+    "start": 3855.53,
+    "end": 3857.43,
+    "text": "ale to się wszystko ciągnie w nieskończoność."
+  },
+  {
+    "start": 3857.43,
+    "end": 3860.97,
+    "text": "Czyli coraz większe klasy powstają."
+  },
+  {
+    "start": 3867.15,
+    "end": 3876.53,
+    "text": "I teraz można sobie zadać pytanie jeszcze, co na przykład z takim obszarem,"
+  },
+  {
+    "start": 3877.69,
+    "end": 3889.46,
+    "text": "jak przecięcie P2 i sigma2."
+  },
+  {
+    "start": 3890.36,
+    "end": 3894.1,
+    "text": "Bo w przypadku sigma1 i P1 to było rozstrzygalne."
+  },
+  {
+    "start": 3894.88,
+    "end": 3895.46,
+    "text": "A co teraz?"
+  },
+  {
+    "start": 3896.08,
+    "end": 3898.32,
+    "text": "Okazuje się, że tutaj też jest taki odpowiednik rozstrzygalności"
+  },
+  {
+    "start": 3898.32,
+    "end": 3900.02,
+    "text": "na wyższym poziomie, tylko my go sobie"
+  },
+  {
+    "start": 3900.02,
+    "end": 3902.18,
+    "text": "nie definiowaliśmy, więc nie będziemy o tym mówić."
+  },
+  {
+    "start": 3902.18,
+    "end": 3905.52,
+    "text": "Natomiast te wszystkie rzeczy,"
+  },
+  {
+    "start": 3905.68,
+    "end": 3906.8,
+    "text": "które się działy na poziomie"
+  },
+  {
+    "start": 3906.8,
+    "end": 3908.32,
+    "text": "tym podstawowym,"
+  },
+  {
+    "start": 3908.36,
+    "end": 3909.5,
+    "text": "na którym byliśmy do niedawna,"
+  },
+  {
+    "start": 3909.88,
+    "end": 3911.64,
+    "text": "one się wszystkie intuicyjnie przenoszą"
+  },
+  {
+    "start": 3911.64,
+    "end": 3913.68,
+    "text": "na wyższe poziomy."
+  },
+  {
+    "start": 3915.79,
+    "end": 3917.31,
+    "text": "Okej. I czy to, Haroldzie,"
+  },
+  {
+    "start": 3917.35,
+    "end": 3919.55,
+    "text": "jest też dla Ciebie do przyjęcia"
+  },
+  {
+    "start": 3919.55,
+    "end": 3920.07,
+    "text": "i zrozumiałe?"
+  },
+  {
+    "start": 3921.59,
+    "end": 3922.97,
+    "text": "Tak, jest logiczne."
+  },
+  {
+    "start": 3923.97,
+    "end": 3925.79,
+    "text": "No to poproszę Cię o jakąś niewiele."
+  },
+  {
+    "start": 3925.79,
+    "end": 3925.95,
+    "text": "Poproszę o pytania."
+  },
+  {
+    "start": 3926.71,
+    "end": 3932.39,
+    "text": "Jak na wcześniejszych przedmiotach matematycznych były takie obszary"
+  },
+  {
+    "start": 3932.39,
+    "end": 3935.07,
+    "text": "jak cała nieskończoność, czy tam ta nieskończoność,"
+  },
+  {
+    "start": 3935.13,
+    "end": 3939.03,
+    "text": "czy tutaj się też definiuje sigma nieskończoność, pi nieskończoność?"
+  },
+  {
+    "start": 3941.25,
+    "end": 3948.66,
+    "text": "W przypadku teorii obliczeń od ręki nie umiem powiedzieć na pewno."
+  },
+  {
+    "start": 3949.32,
+    "end": 3951.26,
+    "text": "Ja przynajmniej nie znam takiego."
+  },
+  {
+    "start": 3952.86,
+    "end": 3958.24,
+    "text": "Być może ono jest, ale ja się nim nie zajmowałem nigdy i szczerze mówiąc"
+  },
+  {
+    "start": 3958.24,
+    "end": 3964.72,
+    "text": "i po prostu nie wiem. Natomiast za jakiś czas w ramach teorii złożoności obliczeniowej"
+  },
+  {
+    "start": 3964.72,
+    "end": 3971.68,
+    "text": "okaże się, że są odpowiedniki tych klas. Tam odpowiednikiem klasy R rozstrzygalności"
+  },
+  {
+    "start": 3971.68,
+    "end": 3976.32,
+    "text": "będzie klasa P, problemów rozstrzygalnych wielomianowo. Odpowiednikiem RE"
+  },
+  {
+    "start": 3976.32,
+    "end": 3981.0,
+    "text": "będzie klasa NP, problemów z wielomianową weryfikacją rozwiązań."
+  },
+  {
+    "start": 3981.56,
+    "end": 3986.72,
+    "text": "Odpowiednikiem KRE będzie KNP. I tam też są takie wielomianowe odpowiedniki"
+  },
+  {
+    "start": 3986.72,
+    "end": 3988.14,
+    "text": "sigma 2, sigma 3 i tak dalej,"
+  },
+  {
+    "start": 3989.2,
+    "end": 3990.9,
+    "text": "które idą sobie"
+  },
+  {
+    "start": 3990.9,
+    "end": 3992.96,
+    "text": "potencjalnie w nieskończoność, ale nie wiadomo."
+  },
+  {
+    "start": 3993.62,
+    "end": 3994.58,
+    "text": "Natomiast w ich przypadku"
+  },
+  {
+    "start": 3994.58,
+    "end": 3996.5,
+    "text": "rzeczywiście takie domknięcie w nieskończoności,"
+  },
+  {
+    "start": 3996.88,
+    "end": 3998.56,
+    "text": "to nie jest do końca domknięcie, ale coś,"
+  },
+  {
+    "start": 3998.66,
+    "end": 4000.64,
+    "text": "co można by rozumieć jako domknięcie w nieskończoności"
+  },
+  {
+    "start": 4000.64,
+    "end": 4002.56,
+    "text": "istnieje i tamtą są"
+  },
+  {
+    "start": 4002.56,
+    "end": 4004.76,
+    "text": "problemy rozstrzygalne w pamięci wielomianowej."
+  },
+  {
+    "start": 4006.02,
+    "end": 4006.26,
+    "text": "Stąd"
+  },
+  {
+    "start": 4006.26,
+    "end": 4008.8,
+    "text": "sądzę, że skoro to robiono w teorii złożności obliczeniowej,"
+  },
+  {
+    "start": 4008.88,
+    "end": 4010.2,
+    "text": "to prawie na pewno takie pojęcie"
+  },
+  {
+    "start": 4010.2,
+    "end": 4011.84,
+    "text": "pojawia się w teorii obliczeń,"
+  },
+  {
+    "start": 4012.4,
+    "end": 4014.16,
+    "text": "ale od ręki nie umiem go wskazać."
+  },
+  {
+    "start": 4017.82,
+    "end": 4018.26,
+    "text": "Okej, dziękuję."
+  },
+  {
+    "start": 4020.68,
+    "end": 4023.38,
+    "text": "Dobrze, i teraz Haroldzie poproszę Cię jeszcze o niewielką liczbę."
+  },
+  {
+    "start": 4026.82,
+    "end": 4027.06,
+    "text": "Cztery."
+  },
+  {
+    "start": 4029.72,
+    "end": 4031.06,
+    "text": "Czy usłyszałem dobrze cztery?"
+  },
+  {
+    "start": 4032.52,
+    "end": 4033.78,
+    "text": "Tak, tak, cztery powiedziałem."
+  },
+  {
+    "start": 4033.86,
+    "end": 4042.8,
+    "text": "Dobrze, to będzie rzut w dół, ale jest zawinięcie, więc raz, dwa, trzy, cztery i nowym Haroldem jest Bartłomiej Stromek."
+  },
+  {
+    "start": 4046.16,
+    "end": 4047.2,
+    "text": "Czy jesteś z nami, Haroldzie?"
+  },
+  {
+    "start": 4049.83,
+    "end": 4051.81,
+    "text": "Widzę włączony mikrofon, ale nie słyszę nic."
+  },
+  {
+    "start": 4058.8,
+    "end": 4059.0,
+    "text": "Halo?"
+  },
+  {
+    "start": 4060.66,
+    "end": 4063.02,
+    "text": "Dobrze, coś być może nie działa technicznie."
+  },
+  {
+    "start": 4063.02,
+    "end": 4065.5,
+    "text": "No to następna osoba na liście jest Pani Iga Szaflik."
+  },
+  {
+    "start": 4065.82,
+    "end": 4066.82,
+    "text": "Hermiono, czy jesteś z nami?"
+  },
+  {
+    "start": 4068.58,
+    "end": 4070.06,
+    "text": "Tak, jestem. Słychać mnie?"
+  },
+  {
+    "start": 4070.48,
+    "end": 4072.34,
+    "text": "Tak, tak. Czy dla Ciebie to było jasne?"
+  },
+  {
+    "start": 4073.28,
+    "end": 4074.08,
+    "text": "Tak, tak."
+  },
+  {
+    "start": 4074.62,
+    "end": 4081.02,
+    "text": "Świetnie. No to w takim razie na tym zamykamy temat teorii obliczeń."
+  },
+  {
+    "start": 4082.82,
+    "end": 4085.8,
+    "text": "I cokolwiek, co pojawi się na pierwszym kolokwium,"
+  },
+  {
+    "start": 4086.5,
+    "end": 4088.78,
+    "text": "to materiał obowiązuje do tego slajdu włącznie."
+  },
+  {
+    "start": 4089.74,
+    "end": 4093.44,
+    "text": "Natomiast nic z tego, co opowiemy od tej chwili,"
+  },
+  {
+    "start": 4093.9,
+    "end": 4096.62,
+    "text": "nie jest już częścią materiału na kolokwium numer jeden."
+  },
+  {
+    "start": 4098.44,
+    "end": 4103.26,
+    "text": "Natomiast my zajmiemy się czymś, co w ogóle nie będzie na żadnym kolokwium,"
+  },
+  {
+    "start": 4103.98,
+    "end": 4107.86,
+    "text": "ale jest bardzo fajną rzeczą,"
+  },
+  {
+    "start": 4108.68,
+    "end": 4116.06,
+    "text": "bo pokazuje wykorzystanie maszyn Turinga i tej teorii obliczeń"
+  },
+  {
+    "start": 4116.06,
+    "end": 4119.26,
+    "text": "w sposób, który jest bardzo zaskakujący"
+  },
+  {
+    "start": 4119.26,
+    "end": 4122.88,
+    "text": "do zrobienia czegoś, co wydawałoby nam się,"
+  },
+  {
+    "start": 4123.08,
+    "end": 4124.56,
+    "text": "że pochodzi z zupełnie innego świata."
+  },
+  {
+    "start": 4125.94,
+    "end": 4129.58,
+    "text": "Ale powoli zaczynamy temat, który się nazywa,"
+  },
+  {
+    "start": 4129.7,
+    "end": 4130.98,
+    "text": "znaczy to nam zajmie pewnie,"
+  },
+  {
+    "start": 4132.1,
+    "end": 4133.66,
+    "text": "dzisiaj to pewnie nie skończymy,"
+  },
+  {
+    "start": 4133.66,
+    "end": 4139.66,
+    "text": "ale być może do połowy albo nawet mniej przyszłego wykładu."
+  },
+  {
+    "start": 4141.54,
+    "end": 4144.46,
+    "text": "A mianowicie coś, co się nazywa złożonością kołomogorowa."
+  },
+  {
+    "start": 4144.46,
+    "end": 4169.95,
+    "text": "Złożoność kołomogorowa odpowiada na pewien, dość zabawne pytanie, a mianowicie ona próbuje zajmować się złożonością skończonych napisów, ale w szczególności próbuje odpowiedzieć, jaki ciąg napisów jest losowy."
+  },
+  {
+    "start": 4169.95,
+    "end": 4173.71,
+    "text": "Między innymi do tego można ją wykorzystać."
+  },
+  {
+    "start": 4174.51,
+    "end": 4178.95,
+    "text": "Więc kiedyś, dawno temu, wykonałem ileś tam rzutów monetą"
+  },
+  {
+    "start": 4178.95,
+    "end": 4187.17,
+    "text": "i zapisałem ich wyniki, po czym wymyśliłem jeszcze dwa dodatkowe ciągi."
+  },
+  {
+    "start": 4189.95,
+    "end": 4193.71,
+    "text": "I jeden ciąg jest losowy, dwa ciągi są wymyślone."
+  },
+  {
+    "start": 4194.67,
+    "end": 4197.73,
+    "text": "Twoim zadaniem Hermiono będzie stwierdzić, który ciąg jest wymyślony."
+  },
+  {
+    "start": 4197.73,
+    "end": 4199.93,
+    "text": "chociaż"
+  },
+  {
+    "start": 4199.93,
+    "end": 4203.95,
+    "text": "no niestety nie mamy chyba jak zrobić głosowania"
+  },
+  {
+    "start": 4203.95,
+    "end": 4206.13,
+    "text": "bo to na ogół najlepiej byłoby"
+  },
+  {
+    "start": 4206.13,
+    "end": 4208.05,
+    "text": "to zrobić przez podnoszenie rąk"
+  },
+  {
+    "start": 4208.05,
+    "end": 4209.37,
+    "text": "żeby wszyscy się musieli wypowiedzieć"
+  },
+  {
+    "start": 4209.37,
+    "end": 4210.95,
+    "text": "ale niestety nie"
+  },
+  {
+    "start": 4210.95,
+    "end": 4214.17,
+    "text": "to teraz zrobimy jeszcze jeden element losowości"
+  },
+  {
+    "start": 4214.17,
+    "end": 4216.05,
+    "text": "to będą ciągi ABC"
+  },
+  {
+    "start": 4216.05,
+    "end": 4218.85,
+    "text": "ja sobie teraz"
+  },
+  {
+    "start": 4218.85,
+    "end": 4222.25,
+    "text": "podczas gdy"
+  },
+  {
+    "start": 4222.25,
+    "end": 4224.89,
+    "text": "u mnie w notatkach mam ciągi"
+  },
+  {
+    "start": 4224.89,
+    "end": 4226.45,
+    "text": "pod numerami 1, 2 i 3"
+  },
+  {
+    "start": 4226.45,
+    "end": 4230.77,
+    "text": "Pod numerem A mam zapisać ciąg 1, 2 czy 3?"
+  },
+  {
+    "start": 4232.97,
+    "end": 4233.95,
+    "text": "To może 2."
+  },
+  {
+    "start": 4234.85,
+    "end": 4235.51,
+    "text": "Okej, ciąg 2."
+  },
+  {
+    "start": 4236.51,
+    "end": 4236.97,
+    "text": "I to jest tak."
+  },
+  {
+    "start": 4237.23,
+    "end": 4260.94,
+    "text": "Orzeł, reszka, reszka, orzeł, reszka, reszka, orzeł, reszka, orzeł."
+  },
+  {
+    "start": 4260.94,
+    "end": 4270.12,
+    "text": "I teraz to miałby ciąg dwa, czyli O-R-R-O-R-R, to się zgadza, i potem R-O-O-R, okej, zgadza się."
+  },
+  {
+    "start": 4270.74,
+    "end": 4273.26,
+    "text": "To teraz mamy do wyboru ciąg pierwszy czy trzeci?"
+  },
+  {
+    "start": 4273.98,
+    "end": 4274.3,
+    "text": "Wód B."
+  },
+  {
+    "start": 4275.9,
+    "end": 4277.1,
+    "text": "To będzie trzeci."
+  },
+  {
+    "start": 4277.72,
+    "end": 4278.68,
+    "text": "Trzeci, dobrze."
+  },
+  {
+    "start": 4279.8,
+    "end": 4280.98,
+    "text": "Orzeł, reszka."
+  },
+  {
+    "start": 4281.48,
+    "end": 4282.8,
+    "text": "Orzeł, reszka."
+  },
+  {
+    "start": 4289.56,
+    "end": 4290.32,
+    "text": "Orzeł."
+  },
+  {
+    "start": 4290.94,
+    "end": 4295.2,
+    "text": "No a teraz, siłą rzeczy, został nam już tylko jeden ciąg, więc mogę go przepisać od razu."
+  },
+  {
+    "start": 4295.96,
+    "end": 4310.69,
+    "text": "R, O, orzeł, orzeł, orzeł, reszka, reszka, reszka, reszka, orzeł, orzeł, reszka, orzeł."
+  },
+  {
+    "start": 4313.73,
+    "end": 4315.09,
+    "text": "Zaraz, chyba coś zepsułem."
+  },
+  {
+    "start": 4315.85,
+    "end": 4319.51,
+    "text": "Chyba zacząłem nagle przepisać nie ten ciąg, więc zaraz."
+  },
+  {
+    "start": 4319.51,
+    "end": 4325.32,
+    "text": "Od tego momentu muszę powtórzyć."
+  },
+  {
+    "start": 4332.75,
+    "end": 4338.69,
+    "text": "Tak, orzeł, reszka, orzeł, orzeł, reszka, reszka."
+  },
+  {
+    "start": 4339.45,
+    "end": 4345.49,
+    "text": "Okej, teraz zobaczmy, że w każdym z nich jest raz, dwa, trzy, cztery, pięć, sześć, siedem, osiem, dziewięć, dziesięć,"
+  },
+  {
+    "start": 4345.49,
+    "end": 4354.57,
+    "text": "jedna, dwa, trzynaście rzutów monetą, czyli prawdopodobieństwo każdego z tych rzutów to jest jeden nad dwa do trzynastej."
+  },
+  {
+    "start": 4354.57,
+    "end": 4372.32,
+    "text": "A równa się prawdopodobieństwo B równa się prawdopodobieństwo C równa się 1 na 2 do 13, czyli takie samo."
+  },
+  {
+    "start": 4373.68,
+    "end": 4379.82,
+    "text": "A jednak podejrzewam, że masz jakąś intuicję, który z tych ciągów na pewno był wymyślony."
+  },
+  {
+    "start": 4381.72,
+    "end": 4383.3,
+    "text": "No pewnie B był wymyślony."
+  },
+  {
+    "start": 4383.3,
+    "end": 4385.22,
+    "text": "Tak, więc wygląda, że B był wymyślony."
+  },
+  {
+    "start": 4385.82,
+    "end": 4388.6,
+    "text": "To teraz pytanie, A czy C, który z nich był wymyślony?"
+  },
+  {
+    "start": 4395.29,
+    "end": 4399.47,
+    "text": "Znaczy, to wiadomo, że jak się pomylisz, to się nic nie stanie."
+  },
+  {
+    "start": 4401.81,
+    "end": 4402.85,
+    "text": "To może A."
+  },
+  {
+    "start": 4403.75,
+    "end": 4404.97,
+    "text": "Czy A był wymyślony, tak?"
+  },
+  {
+    "start": 4405.75,
+    "end": 4406.13,
+    "text": "Tak."
+  },
+  {
+    "start": 4406.97,
+    "end": 4407.91,
+    "text": "I faktycznie tak było."
+  },
+  {
+    "start": 4408.99,
+    "end": 4413.07,
+    "text": "A teraz pytanie, dlaczego wydaje ci się, że B był wymyślony,"
+  },
+  {
+    "start": 4413.83,
+    "end": 4415.87,
+    "text": "a potem dlaczego A ci się wydaje wymyślony,"
+  },
+  {
+    "start": 4415.87,
+    "end": 4417.95,
+    "text": "mimo że przecież wszystkie mają takie samo prawdopodobieństwo,"
+  },
+  {
+    "start": 4418.03,
+    "end": 4420.65,
+    "text": "no to jak można podjąć decyzję?"
+  },
+  {
+    "start": 4420.65,
+    "end": 4438.65,
+    "text": "Bo B jest zbyt idealny i że stworzył reszkę na zmianę, a w A to stwierdziłam, że jest 8 reszek i 5 orłów, a w C jest 7 reszek i 6 orłów, więc stwierdziłam, że tak."
+  },
+  {
+    "start": 4438.65,
+    "end": 4450.65,
+    "text": "Okej. Jest to jakiś argument. No niewątpliwie B wydaje się zbyt ustrukturyzowany. On ma za mocną strukturę jak na coś, co jest losowe."
+  },
+  {
+    "start": 4450.65,
+    "end": 4462.49,
+    "text": "I w szczególności ciąg B można bardzo łatwo opisać, to jest na zmianę orzeł i reszka 13 razy, czyli można bardzo, bardzo łatwo opisać zawartość ciągu B."
+  },
+  {
+    "start": 4462.49,
+    "end": 4489.72,
+    "text": "Co ciekawe, zawartość ciągu A także można bardzo łatwo opisać, a mianowicie jest to, jeśli zrobimy to tak, że to jest 0, R to jest 1K, to jest odpowiednio 0, 1, 2, 3, 4, 5 w zapisie binarnym."
+  },
+  {
+    "start": 4489.72,
+    "end": 4496.9,
+    "text": "czy widzisz, co mam na myśli?"
+  },
+  {
+    "start": 4499.44,
+    "end": 4501.92,
+    "text": "Jeśli potraktujemy R jako jedynka, a O jako zera,"
+  },
+  {
+    "start": 4502.32,
+    "end": 4504.72,
+    "text": "to to są popularne zapisy kolejnych liczb naturalnych."
+  },
+  {
+    "start": 4506.12,
+    "end": 4507.32,
+    "text": "To widać."
+  },
+  {
+    "start": 4508.04,
+    "end": 4514.4,
+    "text": "Tak. Czyli zarówno ciąg A, jak i B mają bardzo prostą strukturę."
+  },
+  {
+    "start": 4514.4,
+    "end": 4518.36,
+    "text": "W szczególności oznacza to, że da się je bardzo łatwo skompresować."
+  },
+  {
+    "start": 4518.36,
+    "end": 4531.36,
+    "text": "Tymczasem ciągu C niespecjalnie widać, może jest jakiś sposób, ale ciąg C faktycznie powstał przez zrzuty monetą i trudno jest taką strukturę tutaj wskazać."
+  },
+  {
+    "start": 4531.36,
+    "end": 4553.52,
+    "text": "Czyli ta intuicja okazała się prawidłowa i teraz złożoność Kołmogorowa próbuje mniej więcej w formalne ramy ująć właśnie takie kwestie jak kompresowalność napisów i w jaki sposób taką kompresowalność można wykorzystać do analizy różnych rzeczy."
+  },
+  {
+    "start": 4554.86,
+    "end": 4560.4,
+    "text": "Dobrze, więc przejdźmy do części trochę technicznej. Nie mamy na to wiele czasu, ale co nieco zdołamy zrobić."
+  },
+  {
+    "start": 4561.36,
+    "end": 4572.52,
+    "text": "Przyjmujemy konwencję. Ponieważ interesują nas konkretne napisy, to tym razem mamy po prostu alfabet binarny i nie wolno nam nic w nim zmienić."
+  },
+  {
+    "start": 4572.52,
+    "end": 4575.26,
+    "text": "Po prostu jest to alfabet binarny i z tym musimy pracować."
+  },
+  {
+    "start": 4575.26,
+    "end": 4608.03,
+    "text": "Druga rzecz, zdefiniujemy sobie funkcję u, która mając opis maszyny Turinga oraz jakiś napis y, jest równy napis obliczany przez m na wejściu y."
+  },
+  {
+    "start": 4608.03,
+    "end": 4610.59,
+    "text": "Oczywiście zakładając, że ta maszyna kończy działanie."
+  },
+  {
+    "start": 4612.77,
+    "end": 4616.55,
+    "text": "OK. A mając takie u, to u to jest jak maszyna uniwersalna,"
+  },
+  {
+    "start": 4617.11,
+    "end": 4621.73,
+    "text": "możemy sobie stworzyć jeszcze funkcję g, która połączy nam ten opis maszyny m"
+  },
+  {
+    "start": 4621.73,
+    "end": 4627.07,
+    "text": "oraz słowo y w jedno, w ten sposób, że g z kolei jest określone na napisach"
+  },
+  {
+    "start": 4627.07,
+    "end": 4634.09,
+    "text": "składających się, jeśli to jest 0, powtórzona tyle co długość tego opisu m,"
+  },
+  {
+    "start": 4634.09,
+    "end": 4638.76,
+    "text": "po którym następuje jedynka"
+  },
+  {
+    "start": 4638.76,
+    "end": 4642.48,
+    "text": "po którym następuje opis m"
+  },
+  {
+    "start": 4642.48,
+    "end": 4644.62,
+    "text": "a po którym następuje y"
+  },
+  {
+    "start": 4644.62,
+    "end": 4645.84,
+    "text": "czyli innymi słowy"
+  },
+  {
+    "start": 4645.84,
+    "end": 4648.1,
+    "text": "na wejściu mamy najpierw jakiś ciąg zer"
+  },
+  {
+    "start": 4648.1,
+    "end": 4650.66,
+    "text": "po nim następuje jedynka"
+  },
+  {
+    "start": 4650.66,
+    "end": 4652.98,
+    "text": "i następnie tyle ile było zer na początku"
+  },
+  {
+    "start": 4652.98,
+    "end": 4655.22,
+    "text": "to tyle kolejnych bitów opisuje nam maszyna"
+  },
+  {
+    "start": 4655.22,
+    "end": 4656.4,
+    "text": "a potem mamy y"
+  },
+  {
+    "start": 4656.4,
+    "end": 4660.85,
+    "text": "i przyjmiemy sobie, że to jest równa"
+  },
+  {
+    "start": 4660.85,
+    "end": 4664.29,
+    "text": "po prostu ta maszyna uniwersalna"
+  },
+  {
+    "start": 4664.29,
+    "end": 4666.59,
+    "text": "na m y"
+  },
+  {
+    "start": 4666.59,
+    "end": 4674.97,
+    "text": "I to wszystko zrobiliśmy po to, że mamy teraz funkcję, która przyjmuje na wejściu tak naprawdę jeden napis"
+  },
+  {
+    "start": 4674.97,
+    "end": 4680.77,
+    "text": "i generuje nam to, co by ta maszyna zrobiła na tym odpowiednim wejściu."
+  },
+  {
+    "start": 4682.01,
+    "end": 4690.12,
+    "text": "I można potraktować, że funkcja G to jest taka funkcja dekompresji,"
+  },
+  {
+    "start": 4690.12,
+    "end": 4697.54,
+    "text": "która dostaje skompresowany napis, który zawiera w sobie algorytm dekompresji i jego wejście."
+  },
+  {
+    "start": 4697.94,
+    "end": 4699.28,
+    "text": "No i go wykonuję."
+  },
+  {
+    "start": 4700.3,
+    "end": 4701.66,
+    "text": "Czy jest to jakoś tam do przyjęcia?"
+  },
+  {
+    "start": 4703.81,
+    "end": 4704.31,
+    "text": "Tak, tak."
+  },
+  {
+    "start": 4705.11,
+    "end": 4709.41,
+    "text": "I teraz możemy zdefiniować sobie złożność komogorowa dla napisu."
+  },
+  {
+    "start": 4710.75,
+    "end": 4711.91,
+    "text": "Czyli teraz definiujemy."
+  },
+  {
+    "start": 4719.44,
+    "end": 4727.12,
+    "text": "Teraz c od x, gdzie x należy do sigma gwiazdka."
+  },
+  {
+    "start": 4727.12,
+    "end": 4747.06,
+    "text": "To jest minimum z długości napisów y takich, że g od y równa się x."
+  },
+  {
+    "start": 4751.02,
+    "end": 4756.22,
+    "text": "I to jest właśnie złożoność kołomogorowa napisu x."
+  },
+  {
+    "start": 4759.72,
+    "end": 4764.5,
+    "text": "Złożoność kołomogorowa."
+  },
+  {
+    "start": 4764.5,
+    "end": 4778.91,
+    "text": "Czyli jest to najkrótszy argument y, z którego funkcja g odtwarza x."
+  },
+  {
+    "start": 4780.63,
+    "end": 4782.77,
+    "text": "Znowu, do przyjęcia, czy jest to jasne?"
+  },
+  {
+    "start": 4784.65,
+    "end": 4785.43,
+    "text": "Raczej tak."
+  },
+  {
+    "start": 4786.09,
+    "end": 4786.89,
+    "text": "Dobra."
+  },
+  {
+    "start": 4787.51,
+    "end": 4794.23,
+    "text": "No to zapiszmy sobie kilka własności, które nasza złożność kołomogorowa"
+  },
+  {
+    "start": 4794.23,
+    "end": 4803.63,
+    "text": "może będzie miała, czy ma po prostu własności."
+  },
+  {
+    "start": 4803.63,
+    "end": 4823.79,
+    "text": "Po pierwsze, stała od x jest mniejsza lub równa długości x plus ewentualnie jakaś stała."
+  },
+  {
+    "start": 4828.84,
+    "end": 4831.08,
+    "text": "I to jest w zasadzie stała uniwersalna dla wszystkich x."
+  },
+  {
+    "start": 4833.78,
+    "end": 4836.12,
+    "text": "Czy widzisz, dlaczego tak musi być?"
+  },
+  {
+    "start": 4842.43,
+    "end": 4847.41,
+    "text": "Że można, no bo stałą też może być 0 i można jakoś przesunąć to x."
+  },
+  {
+    "start": 4847.41,
+    "end": 4855.41,
+    "text": "Tak, ale ta stała to akurat do zero nie musi być. Natomiast możemy zawsze wziąć taki opis,"
+  },
+  {
+    "start": 4855.41,
+    "end": 4863.41,
+    "text": "czy takiego tego Y, który generuje X, że on ma zapisaną maszynę, która po prostu przepisuje,"
+  },
+  {
+    "start": 4863.41,
+    "end": 4870.41,
+    "text": "czy tam zostawia swoje wejście niezmienione, a ta część Y to jest tak naprawdę X,"
+  },
+  {
+    "start": 4870.41,
+    "end": 4873.41,
+    "text": "znaczy tutaj mamy dwa Y, ale ta część stąd to jest X."
+  },
+  {
+    "start": 4873.41,
+    "end": 4878.41,
+    "text": "czyli mamy troszkę bitów na opisanie maszyny, która nic nie robi"
+  },
+  {
+    "start": 4878.41,
+    "end": 4881.41,
+    "text": "i potem danie wprost do tego napisu x."
+  },
+  {
+    "start": 4881.41,
+    "end": 4886.41,
+    "text": "Czyli w najgorszym razie nic nie skompresujemy,"
+  },
+  {
+    "start": 4886.41,
+    "end": 4889.41,
+    "text": "może nawet stracimy trochę na ten algorytm dekompresji,"
+  },
+  {
+    "start": 4889.41,
+    "end": 4892.41,
+    "text": "ale w najgorszym razie tak będzie."
+  },
+  {
+    "start": 4892.41,
+    "end": 4895.41,
+    "text": "Czy to jest jasne?"
+  },
+  {
+    "start": 4895.41,
+    "end": 4897.41,
+    "text": "Tak, tak."
+  },
+  {
+    "start": 4897.41,
+    "end": 4900.41,
+    "text": "Okej, to druga rzecz, którą możemy powiedzieć."
+  },
+  {
+    "start": 4900.41,
+    "end": 4914.35,
+    "text": "Jeśli z kolei chcemy zapisać napis XX, czyli dwie kopie X, to jest to mniejsze lub równe, CX plus, używam to samo C, ale to jest inna stała."
+  },
+  {
+    "start": 4915.93,
+    "end": 4921.87,
+    "text": "Nie chcę co chwila tutaj wymyślać kolejnych liter, więc to jest inna stała, ale po prostu stała."
+  },
+  {
+    "start": 4923.55,
+    "end": 4925.61,
+    "text": "I czy widzisz, czemu tak z kolei może być?"
+  },
+  {
+    "start": 4929.38,
+    "end": 4930.64,
+    "text": "No bo będziemy mieć"
+  },
+  {
+    "start": 4930.64,
+    "end": 4937.76,
+    "text": "ta długość x plus te dwie stałe wtedy."
+  },
+  {
+    "start": 4939.02,
+    "end": 4940.32,
+    "text": "Znaczy konkretnie to mamy tak."
+  },
+  {
+    "start": 4940.68,
+    "end": 4941.82,
+    "text": "Żeby zakodować xx,"
+  },
+  {
+    "start": 4942.84,
+    "end": 4943.98,
+    "text": "to możemy na przykład"
+  },
+  {
+    "start": 4943.98,
+    "end": 4946.68,
+    "text": "skompresować sobie x osobno,"
+  },
+  {
+    "start": 4947.26,
+    "end": 4948.66,
+    "text": "użyć najlepszą reprezentację x,"
+  },
+  {
+    "start": 4948.82,
+    "end": 4949.64,
+    "text": "jaka istnieje,"
+  },
+  {
+    "start": 4949.72,
+    "end": 4951.16,
+    "text": "no bo to nam daje złożność komu gorowa"
+  },
+  {
+    "start": 4951.16,
+    "end": 4953.76,
+    "text": "i uzupełnić tę jego maszynę"
+  },
+  {
+    "start": 4953.76,
+    "end": 4957.18,
+    "text": "o to, że po tym, jak wykonasz swoje obliczenia,"
+  },
+  {
+    "start": 4957.32,
+    "end": 4959.04,
+    "text": "to skopiuj jeszcze zawartość taśmy raz."
+  },
+  {
+    "start": 4959.04,
+    "end": 4964.84,
+    "text": "No i wtedy nam wyjdzie, zamiast x będzie xx,"
+  },
+  {
+    "start": 4965.32,
+    "end": 4967.44,
+    "text": "więc na pewno da się to zrobić w ten sposób."
+  },
+  {
+    "start": 4970.67,
+    "end": 4971.83,
+    "text": "Czy to jest też do przyjęcia?"
+  },
+  {
+    "start": 4973.09,
+    "end": 4973.61,
+    "text": "Tak."
+  },
+  {
+    "start": 4974.97,
+    "end": 4976.13,
+    "text": "Teraz kolejna rzecz."
+  },
+  {
+    "start": 4977.47,
+    "end": 4979.45,
+    "text": "I to okazuje się, że to, co napiszę, jest nieprawdą."
+  },
+  {
+    "start": 4981.13,
+    "end": 4984.71,
+    "text": "Ale tak intuicyjnie chciałoby się, że jeśli mamy cxy,"
+  },
+  {
+    "start": 4985.39,
+    "end": 4988.47,
+    "text": "czyli napis y, to chciałoby się,"
+  },
+  {
+    "start": 4988.47,
+    "end": 4993.51,
+    "text": "żeby to było tyle, co zakodować x, tyle, co zakodować y,"
+  },
+  {
+    "start": 4995.7,
+    "end": 4997.14,
+    "text": "no i plus ewentualnie jakaś stała."
+  },
+  {
+    "start": 4998.94,
+    "end": 5003.24,
+    "text": "Natomiast to niekoniecznie zachodzi."
+  },
+  {
+    "start": 5013.62,
+    "end": 5020.81,
+    "text": "Intuicyjne, ale nie musi zachodzić."
+  },
+  {
+    "start": 5027.08,
+    "end": 5031.14,
+    "text": "Problem polega na tym, że jak chcemy zakodować taką,"
+  },
+  {
+    "start": 5032.1,
+    "end": 5035.6,
+    "text": "żeby mieć najpierw zakodowany fragment do x,"
+  },
+  {
+    "start": 5035.6,
+    "end": 5040.06,
+    "text": "potem fragment opisujący y i potem dołożyć tę ewentualną stałą,"
+  },
+  {
+    "start": 5041.02,
+    "end": 5043.42,
+    "text": "która mówi najpierw uruchomi jedną maszynę, a potem drugą,"
+  },
+  {
+    "start": 5044.32,
+    "end": 5047.14,
+    "text": "to problem jest w tym, że ta maszyna, która najpierw uruchomi jedną,"
+  },
+  {
+    "start": 5047.24,
+    "end": 5050.56,
+    "text": "a potem drugą, musi wiedzieć, gdzie się kończy opis x,"
+  },
+  {
+    "start": 5051.36,
+    "end": 5053.52,
+    "text": "a gdzie zaczyna opis y."
+  },
+  {
+    "start": 5055.26,
+    "end": 5058.8,
+    "text": "Czy to, gdzie jest problem, jest jakoś tam mniej więcej jasna?"
+  },
+  {
+    "start": 5060.52,
+    "end": 5061.58,
+    "text": "Chyba raczej tak."
+  },
+  {
+    "start": 5061.58,
+    "end": 5065.56,
+    "text": "To teraz pojawia się pytanie"
+  },
+  {
+    "start": 5065.56,
+    "end": 5068.64,
+    "text": "i to będzie chyba ostatnia rzecz, którą dzisiaj powiemy."
+  },
+  {
+    "start": 5069.32,
+    "end": 5072.08,
+    "text": "Jak efektywnie zakodować parę napisów?"
+  },
+  {
+    "start": 5074.43,
+    "end": 5084.29,
+    "text": "Jak zakodować parę napisów?"
+  },
+  {
+    "start": 5087.0,
+    "end": 5088.54,
+    "text": "Powiedzmy, że mamy jakieś A,"
+  },
+  {
+    "start": 5089.48,
+    "end": 5095.36,
+    "text": "na przykład 0, 1, 0, 1, 1, 1, 0"
+  },
+  {
+    "start": 5095.36,
+    "end": 5105.32,
+    "text": "i B, jak to będzie, 1, 1, 1, 0, 0, 1, 0."
+  },
+  {
+    "start": 5106.2,
+    "end": 5111.54,
+    "text": "I teraz tak, możemy zrobić tak zwane kodowanie podwójnymi bitami."
+  },
+  {
+    "start": 5114.61,
+    "end": 5118.76,
+    "text": "Kodowanie podwójnymi bitami."
+  },
+  {
+    "start": 5124.28,
+    "end": 5125.84,
+    "text": "I teraz to będzie działać w ten sposób,"
+  },
+  {
+    "start": 5126.74,
+    "end": 5137.42,
+    "text": "że parę AB, parę AB, mogę zapisać i tak."
+  },
+  {
+    "start": 5137.42,
+    "end": 5164.32,
+    "text": "Wezmę a i teraz zamiast 0 napiszę 00, zamiast jedynki 11, potem 00, 11, 11, 11, 11 i teraz ostatnie 0 zapiszę jako 01, czyli innymi słowy, jak widać tutaj za każdym razem, póki trwał napis a, to używałem tego samego bitu jako drugi,"
+  },
+  {
+    "start": 5164.32,
+    "end": 5166.0,
+    "text": "a jak chcę teraz"
+  },
+  {
+    "start": 5166.0,
+    "end": 5168.56,
+    "text": "pokazać, że to jest końcówka"
+  },
+  {
+    "start": 5168.56,
+    "end": 5170.9,
+    "text": "że to 0 to jest ostatni bit"
+  },
+  {
+    "start": 5170.9,
+    "end": 5173.14,
+    "text": "mojego słowa, to użyłem bitu przeciwnego"
+  },
+  {
+    "start": 5173.14,
+    "end": 5176.82,
+    "text": "no a B już mogę zapisać normalnie"
+  },
+  {
+    "start": 5176.82,
+    "end": 5178.7,
+    "text": "no bo skoro koduję parę"
+  },
+  {
+    "start": 5178.7,
+    "end": 5180.62,
+    "text": "to już nie muszę tam robić więcej"
+  },
+  {
+    "start": 5180.62,
+    "end": 5182.84,
+    "text": "czyli mogę to zrobić 1, 1, 1"
+  },
+  {
+    "start": 5182.84,
+    "end": 5185.74,
+    "text": "0, 0, 1, 0"
+  },
+  {
+    "start": 5185.74,
+    "end": 5193.38,
+    "text": "mam nadzieję, że jest w miarę widoczne, że jest to prawidłowe kodowanie"
+  },
+  {
+    "start": 5193.38,
+    "end": 5195.26,
+    "text": "i widać, jak to działa."
+  },
+  {
+    "start": 5196.0,
+    "end": 5196.96,
+    "text": "Tak, Hermiono?"
+  },
+  {
+    "start": 5197.66,
+    "end": 5198.4,
+    "text": "Tak, tak."
+  },
+  {
+    "start": 5199.66,
+    "end": 5201.16,
+    "text": "Czyli jest to AB,"
+  },
+  {
+    "start": 5202.62,
+    "end": 5204.36,
+    "text": "czyli w sumie mamy 21 bitów."
+  },
+  {
+    "start": 5209.3,
+    "end": 5209.4,
+    "text": "OK."
+  },
+  {
+    "start": 5210.86,
+    "end": 5212.52,
+    "text": "I gdybyśmy chcieli skorzystać"
+  },
+  {
+    "start": 5212.52,
+    "end": 5213.94,
+    "text": "z tego kodowania par,"
+  },
+  {
+    "start": 5217.58,
+    "end": 5218.58,
+    "text": "to na jego podstawie"
+  },
+  {
+    "start": 5218.58,
+    "end": 5221.0,
+    "text": "można wywnioskować"
+  },
+  {
+    "start": 5221.0,
+    "end": 5221.88,
+    "text": "punkt 3'"
+  },
+  {
+    "start": 5222.12,
+    "end": 5224.44,
+    "text": "że CXY"
+  },
+  {
+    "start": 5224.44,
+    "end": 5227.86,
+    "text": "jest mniejsze lub równe"
+  },
+  {
+    "start": 5227.86,
+    "end": 5230.52,
+    "text": "2CX"
+  },
+  {
+    "start": 5230.52,
+    "end": 5233.14,
+    "text": "plus cy"
+  },
+  {
+    "start": 5233.14,
+    "end": 5235.92,
+    "text": "plus jakaś stała."
+  },
+  {
+    "start": 5238.66,
+    "end": 5241.06,
+    "text": "No bo jak chcę zapisać"
+  },
+  {
+    "start": 5241.06,
+    "end": 5243.76,
+    "text": "tę odpowiednią"
+  },
+  {
+    "start": 5243.76,
+    "end": 5245.5,
+    "text": "maszynę dla x, czy tam"
+  },
+  {
+    "start": 5245.5,
+    "end": 5246.34,
+    "text": "to co"
+  },
+  {
+    "start": 5246.34,
+    "end": 5249.36,
+    "text": "dekompresja x, dekompresja y,"
+  },
+  {
+    "start": 5250.18,
+    "end": 5251.58,
+    "text": "to jak wezmę sobie te wejścia,"
+  },
+  {
+    "start": 5251.7,
+    "end": 5253.56,
+    "text": "które mi tworzą, odpowiadają"
+  },
+  {
+    "start": 5253.56,
+    "end": 5255.16,
+    "text": "za tę dekompresję, no to"
+  },
+  {
+    "start": 5255.16,
+    "end": 5257.68,
+    "text": "pierwszy zapiszę podwójnymi"
+  },
+  {
+    "start": 5257.68,
+    "end": 5259.72,
+    "text": "bitami, drugi pojedynczym"
+  },
+  {
+    "start": 5259.72,
+    "end": 5261.44,
+    "text": "i to wszystko obuduje funkcję,"
+  },
+  {
+    "start": 5261.44,
+    "end": 5265.7,
+    "text": "która mówi, uruchom, rozpakuj te dwa napisy, uruchom najpierw pierwszy,"
+  },
+  {
+    "start": 5265.84,
+    "end": 5270.78,
+    "text": "potem drugi. Czyli czy ten punkt 3 prim jest dla Ciebie do przyjęcia?"
+  },
+  {
+    "start": 5271.36,
+    "end": 5272.24,
+    "text": "Tak, tak."
+  },
+  {
+    "start": 5274.44,
+    "end": 5280.58,
+    "text": "Ale można zrobić lepszy zapis takich napisów, a mianowicie zwróćmy uwagę,"
+  },
+  {
+    "start": 5280.76,
+    "end": 5287.36,
+    "text": "że możemy zapisać też to w ten sposób, że zapiszemy binarnie długość napisu A,"
+  },
+  {
+    "start": 5287.36,
+    "end": 5295.81,
+    "text": "potem A, a potem B, tylko że to zapiszemy podwójnymi bitami."
+  },
+  {
+    "start": 5302.72,
+    "end": 5307.14,
+    "text": "I teraz jak w ten sposób zakodujemy napis, to mamy AB."
+  },
+  {
+    "start": 5310.61,
+    "end": 5313.85,
+    "text": "I teraz tak, długość to jest 7, czyli trzy jedynki."
+  },
+  {
+    "start": 5315.19,
+    "end": 5318.87,
+    "text": "To jest 1, 1, 1, 1, 0."
+  },
+  {
+    "start": 5320.49,
+    "end": 5322.23,
+    "text": "Następnie mogę już zapisać A i B,"
+  },
+  {
+    "start": 5322.23,
+    "end": 5340.41,
+    "text": "Będę, czyli już będę pisał w kolejnym wierszu, czyli 0, 1, 0, 1, 1, 0 i 1, 1, 1, 0, 0, 1, 0."
+  },
+  {
+    "start": 5341.31,
+    "end": 5349.01,
+    "text": "I to koniec końców, akurat w tym wypadku, to będzie 20 bitów, czyli troszkę mniej niż poprzednio."
+  },
+  {
+    "start": 5349.01,
+    "end": 5357.75,
+    "text": "Natomiast w przypadku ogólnym, no to mi daje oczywiście zamiast kodowanie 2 razy długość A plus długość B,"
+  },
+  {
+    "start": 5358.37,
+    "end": 5364.53,
+    "text": "to mi daje 2 razy logarytm długości A plus długość A plus długość B."
+  },
+  {
+    "start": 5365.47,
+    "end": 5368.49,
+    "text": "Więc na tej podstawie mogę sformułować punkt 3',"
+  },
+  {
+    "start": 5368.49,
+    "end": 5371.81,
+    "text": "że używając z kolei takiego kodowania"
+  },
+  {
+    "start": 5371.81,
+    "end": 5374.83,
+    "text": "mogę pokazać, że to jest mniejsze od"
+  },
+  {
+    "start": 5374.83,
+    "end": 5378.43,
+    "text": "CX plus CY"
+  },
+  {
+    "start": 5378.43,
+    "end": 5385.83,
+    "text": "plus 2 log CX plus stała."
+  },
+  {
+    "start": 5387.65,
+    "end": 5389.01,
+    "text": "Czy to jest jasne?"
+  },
+  {
+    "start": 5391.97,
+    "end": 5392.47,
+    "text": "Tak."
+  },
+  {
+    "start": 5393.11,
+    "end": 5395.59,
+    "text": "Czyli w sumie te podwójne bity,"
+  },
+  {
+    "start": 5395.69,
+    "end": 5397.61,
+    "text": "to po prostu, żeby rozróżniać."
+  },
+  {
+    "start": 5397.61,
+    "end": 5399.89,
+    "text": "Tak, żeby odróżnić,"
+  },
+  {
+    "start": 5399.89,
+    "end": 5404.37,
+    "text": "gdzie się kończy opis długości A, a jak już znam długość A,"
+  },
+  {
+    "start": 5404.43,
+    "end": 5407.73,
+    "text": "no to nie muszę odróżnić A od B, no bo wiem, ile bitów A mam wziąć."
+  },
+  {
+    "start": 5408.83,
+    "end": 5409.19,
+    "text": "Tak."
+  },
+  {
+    "start": 5410.75,
+    "end": 5414.83,
+    "text": "Okej, czyli w ten sposób pokazaliśmy sobie takie sposoby kodowania par."
+  },
+  {
+    "start": 5415.75,
+    "end": 5418.77,
+    "text": "Jak widać, moglibyśmy to zrobić jeszcze, jeszcze zrobić kolejny krok."
+  },
+  {
+    "start": 5419.37,
+    "end": 5423.89,
+    "text": "Moglibyśmy na przykład podwójnymi bitami zakodować długość bin A,"
+  },
+  {
+    "start": 5424.35,
+    "end": 5427.65,
+    "text": "a potem bin A już bezpośrednio i A i B też bezpośrednio"
+  },
+  {
+    "start": 5427.65,
+    "end": 5432.85,
+    "text": "i mielibyśmy wtedy cx plus cy plus log cx plus dwa razy log log cx"
+  },
+  {
+    "start": 5432.85,
+    "end": 5436.17,
+    "text": "i tak dalej, i tak dalej, ale to już nam nie będzie potrzebne."
+  },
+  {
+    "start": 5437.73,
+    "end": 5440.79,
+    "text": "W każdym razie te sposoby kodowania par i ta podstawowa własność,"
+  },
+  {
+    "start": 5441.53,
+    "end": 5443.89,
+    "text": "od tego zaczniemy na kolejnym wykładzie."
+  },
+  {
+    "start": 5445.25,
+    "end": 5447.87,
+    "text": "I to, co zrobimy na kolejnym wykładzie na początku,"
+  },
+  {
+    "start": 5448.87,
+    "end": 5452.51,
+    "text": "to udowodnimy, że zbiór liczb pierwszych jest gęsty,"
+  },
+  {
+    "start": 5452.51,
+    "end": 5455.05,
+    "text": "korzystając właśnie z własności"
+  },
+  {
+    "start": 5455.05,
+    "end": 5457.35,
+    "text": "maszyn Turinga oraz złożności"
+  },
+  {
+    "start": 5457.35,
+    "end": 5457.97,
+    "text": "Komogorowa."
+  },
+  {
+    "start": 5459.31,
+    "end": 5461.21,
+    "text": "A to jest całkiem ciekawa rzecz,"
+  },
+  {
+    "start": 5461.65,
+    "end": 5462.99,
+    "text": "no bo wydaje się, że tutaj nigdzie,"
+  },
+  {
+    "start": 5463.33,
+    "end": 5465.39,
+    "text": "no skąd się mają wziąć liczby pierwsze?"
+  },
+  {
+    "start": 5465.87,
+    "end": 5467.61,
+    "text": "A jednak okazuje się, że można to pokazać."
+  },
+  {
+    "start": 5468.75,
+    "end": 5469.91,
+    "text": "Dobrze, dziękuję na dzisiaj."
+  },
+  {
+    "start": 5469.91,
+    "end": 5471.57,
+    "text": "Jeśli są jakieś pytania, to odpowiem."
+  },
+  {
+    "start": 5472.77,
+    "end": 5473.93,
+    "text": "A jak nie, to będziemy kończyć."
+  },
+  {
+    "start": 5475.84,
+    "end": 5477.28,
+    "text": "Mam pytanie odnośnie tej"
+  },
+  {
+    "start": 5477.28,
+    "end": 5478.5,
+    "text": "złożonej się Komogorowa."
+  },
+  {
+    "start": 5479.3,
+    "end": 5481.62,
+    "text": "Jeżeli to dobrze rozumiem, to im większa"
+  },
+  {
+    "start": 5481.62,
+    "end": 5482.96,
+    "text": "ona jest, tym"
+  },
+  {
+    "start": 5482.96,
+    "end": 5489.18,
+    "text": "tym bardziej rzetelna, tym mniej fałszywa, że tak powiem, jest to losowanie?"
+  },
+  {
+    "start": 5489.96,
+    "end": 5492.32,
+    "text": "Znaczy trudno powiedzieć, bo to niekoniecznie musi być losowanie."
+  },
+  {
+    "start": 5493.38,
+    "end": 5496.1,
+    "text": "Znaczy ja bym powiedział, że im większa jest złożoność komogorowa,"
+  },
+  {
+    "start": 5496.88,
+    "end": 5500.2,
+    "text": "tym trudniej skompresować jest dany napis."
+  },
+  {
+    "start": 5500.2,
+    "end": 5502.54,
+    "text": "I to jest, można powiedzieć, że tyle mówi wprost."
+  },
+  {
+    "start": 5503.32,
+    "end": 5506.64,
+    "text": "A to już jest nasza interpretacja, że ciągi losowe są trudne w kompresji."
+  },
+  {
+    "start": 5511.34,
+    "end": 5511.7,
+    "text": "Okej."
+  },
+  {
+    "start": 5512.08,
+    "end": 5515.32,
+    "text": "Czyli tym bardziej losowo to dla nas wygląda, jak jest trudne w kompresji."
+  },
+  {
+    "start": 5515.32,
+    "end": 5528.5,
+    "text": "No, jest to w jakiś sposób naturalne, no bo chcielibyśmy, żeby ciągi losowe nie miały struktury, a skoro nie ma struktury, którą można wykorzystać, no to i kompresować się nie da."
+  },
+  {
+    "start": 5528.5,
+    "end": 5546.5,
+    "text": "Jeszcze jedno, jak na ASD się pisało te złożoności logarytmiczne, to tam nie miało znaczenia, czy tam logarytm e tego stopu wykładnika, czyli tego, czy któregokolwiek, a czy ten 3 bis to też ma znaczenie, czy to powinien być logarytm, że tak powiem, drugiej posłady?"
+  },
+  {
+    "start": 5546.5,
+    "end": 5561.9,
+    "text": "Tutaj jest to zdecydowanie logaryt dwójkowy i to wynika z faktu, że wzięliśmy sobie alfabet zero-jedynkowy, więc to jest po prostu liczba bitów do zapisania liczby o danej wartości."
+  },
+  {
+    "start": 5563.36,
+    "end": 5565.92,
+    "text": "I stała jest liczbą naturalną, większą od zera?"
+  },
+  {
+    "start": 5567.56,
+    "end": 5568.08,
+    "text": "Tak."
+  },
+  {
+    "start": 5569.4,
+    "end": 5574.64,
+    "text": "Znaczy, no pewnie większą od zera to nie jest może akurat konieczne, ale no akurat jest liczbą naturalną."
+  },
+  {
+    "start": 5574.64,
+    "end": 5577.34,
+    "text": "To nie ma jakoś specjalnie znaczenia dla nas, ale tak jest."
+  },
+  {
+    "start": 5579.62,
+    "end": 5584.16,
+    "text": "Stałe są też ważne, że zwróćmy uwagę, że podstawa logarytmu,"
+  },
+  {
+    "start": 5584.36,
+    "end": 5586.92,
+    "text": "gdyby ona nie była ważna, to i ta dwójka by tutaj nie była ważna."
+  },
+  {
+    "start": 5588.7,
+    "end": 5591.84,
+    "text": "Ale jesteśmy akurat w zakresie teorii, gdzie stałe mają znaczenie."
+  },
+  {
+    "start": 5594.71,
+    "end": 5597.47,
+    "text": "Znaczy też jakoś tam są pomijalne, no bo jak widać tutaj nie przywiązuje"
+  },
+  {
+    "start": 5597.47,
+    "end": 5602.43,
+    "text": "wielkiej do niej wagi, ale jednak są bardziej niż powiedzmy do tej pory."
+  },
+  {
+    "start": 5609.77,
+    "end": 5613.39,
+    "text": "Wygląda, że więcej pytań nie ma, to kończę nagrywanie i kończę wykład."
+  }
+]

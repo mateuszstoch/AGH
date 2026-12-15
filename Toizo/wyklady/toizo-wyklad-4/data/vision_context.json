@@ -1,0 +1,607 @@
+[
+  {
+    "file": "frame_000054_t00108.jpg",
+    "timestamp": 108.0,
+    "text": "Na slajdzie znajduje się napis:\n\n```\nTO;ZO\nUkład 4\n```\n\nPoniżej napisów znajduje się lista plików:\n\n1. Pokaz slajdów programu P...\n2. Prezentacja1 - PowerPoint\n3. wyklad-03.pptx\n4. wyklad-01.pptx - automatycz...\n5. Pobrane — Eksplorator plików\n6. piotr-faliszewski.pptx"
+  },
+  {
+    "file": "frame_000154_t00308.jpg",
+    "timestamp": 308.0,
+    "text": "TO; ZO\nUkład 4\n\n\\begin{itemize}\n    \\item $L_1 = \\{ \\langle M, q \\rangle \\mid \\text{istnieje napis } x \\text{ taki, że } M(x) \\text{ osiąga stan } q \\}$\n    \\item $L_2 = \\{ \\langle M \\rangle \\mid L(M) = \\Sigma^* \\}$\n    \\item $L_3 = \\{ \\langle n_1, n_2 \\rangle \\mid L(n_1) = L(n_2) \\}$\n\\end{itemize}"
+  },
+  {
+    "file": "frame_000155_t00310.jpg",
+    "timestamp": 310.0,
+    "text": "T0;20\nUkład 4\n\n\\begin{itemize}\n    \\item $L_1 = \\{ \\langle M, q \\rangle \\mid \\text{istnieje napis } x \\text{ taki, że } M(x) \\}$\n    \\item $L_2 = \\{ \\langle M \\rangle \\mid L(M) = \\Sigma^* \\}$\n    \\item $L_3 = \\{ \\langle n_1, n_2 \\rangle \\mid L(n_1) = L(n_2) \\}$\n\\end{itemize}"
+  },
+  {
+    "file": "frame_000157_t00314.jpg",
+    "timestamp": 314.0,
+    "text": "Na slajdzie znajduje się napisany ręcznie tekst i formuły matematyczne. Tekst i formuły są następujące:\n\n\\[\n\\begin{aligned}\n& \\text{napis x taki że } M(x) \\} \\\\\n& \\text{stan } q \\\\\n& \\sum^{*} \\} \\\\\n& \\{ n_{1} \\} = L(n_{2})\n\\end{aligned}\n\\]\n\nSlajd nie zawiera żadnych wykresów lub diagramów."
+  },
+  {
+    "file": "frame_000189_t00378.jpg",
+    "timestamp": 378.0,
+    "text": "TO;20\nUkład 4\n\n\\begin{itemize}\n    \\item $L_1 = \\{ \\langle M, q \\rangle \\mid \\text{istnieje napis } x \\text{ taki, że } M(x) \\} \\quad \\text{obliczne} \\quad \\sqrt{M(x)} \\quad \\leftarrow \\text{usuwanie mawującego kodu}$\n    \\item $L_2 = \\{ \\langle M \\rangle \\mid L(M) = \\Sigma^* \\}$\n    \\item $L_3 = \\{ \\langle n_1, n_2 \\rangle \\mid L(n_1) = L(n_2) \\}$\n\\end{itemize}"
+  },
+  {
+    "file": "frame_000214_t00428.jpg",
+    "timestamp": 428.0,
+    "text": "TO;20\nUkład 4\n\n\\begin{itemize}\n    \\item $L_1 = \\{ \\langle M, q \\rangle \\mid \\text{istnieje napis } x \\text{ taki, że } M(x) \\} \\quad \\leftarrow \\text{usuwanie mautnego kodu}$\n    \\item $L_2 = \\{ \\langle M \\rangle \\mid L(M) = \\Sigma^* \\} \\quad \\leftarrow \\text{czy program zakończy się koniecznie}$\n    \\item $L_3 = \\{ \\langle n_1, n_2 \\rangle \\mid L(n_1) = L(n_2) \\}$\n\\end{itemize}"
+  },
+  {
+    "file": "frame_000222_t00444.jpg",
+    "timestamp": 444.0,
+    "text": "T0;20\nUkład 4\n\n\\begin{itemize}\n    \\item $L_1 = \\{ \\langle M, q \\rangle \\mid \\text{istnieje napis } x \\text{ taki, że } M(x) \\} \\leftarrow \\text{usuwanie małego kodu}$\n    \\item $L_2 = \\{ \\langle M \\rangle \\mid L(M) = \\Sigma^* \\} \\leftarrow \\text{czy program zakończy się korektywnie?}$\n    \\item $L_3 = \\{ \\langle n_1, n_2 \\rangle \\mid L(n_1) = L(n_2) \\} \\leftarrow \\text{automatyczna cenzylkacja poprawności}$\n\\end{itemize}"
+  },
+  {
+    "file": "frame_000255_t00510.jpg",
+    "timestamp": 510.0,
+    "text": "TO;20\nUkład 4\n\n\\begin{itemize}\n    \\item $L_1 = \\{ \\langle M, q \\rangle \\mid \\text{istnieje napis } x \\text{ taki, że } M(x) \\} \\quad \\leftarrow \\text{usuwanie mautnego kodu}$\n    \\item $L_2 = \\{ \\langle M \\rangle \\mid L(M) = \\Sigma^* \\} \\quad \\leftarrow \\text{czy program zakończył koreny}$\n    \\item $L_3 = \\{ \\langle n_1, n_2 \\rangle \\mid L(n_1) = L(n_2) \\} \\quad \\leftarrow \\text{automatyczna cenzylkaya poprawność}$\n\\end{itemize}"
+  },
+  {
+    "file": "frame_000281_t00562.jpg",
+    "timestamp": 562.0,
+    "text": "Tryb precyzyjny\n\n\\[\nL_{2} = \\left\\{ \\langle M \\rangle \\mid L(M) = \\Sigma^{*} \\right\\}\n\\]\n\n\\[\nL_{3} = \\left\\{ \\langle n_{1}, n_{2} \\rangle \\mid L(n_{1}) = L(n_{2}) \\right\\}\n\\]\n\nIntuicyjnie: Sprawdzamy każdą nietrywialną własność języka akceptowanego przez maszynę Turinga jest nieoznaczalne!"
+  },
+  {
+    "file": "frame_000292_t00584.jpg",
+    "timestamp": 584.0,
+    "text": "TO;20\nUkład 4\n\n$L_1 = \\{ \\langle M, q \\rangle \\mid \\text{istnieje napis } x \\text{ taki, że } M(x) \\text{ osiąga stan } q \\}$\n\n$L_2 = \\{ \\langle M \\rangle \\mid L(M) = \\Sigma^* \\}$\n\n$L_3 = \\{ \\langle n_1, n_2 \\rangle \\mid L(n_1) = L(M_2) \\}$\n\nIntuicja: Sprawdzenie każdej nietrywialnej własności języka akceptowanego przez maszynę Turinga jest nieprzeciętnie trudne.\n\nWskaznik laserowy\nPióro\nWyróżnienie\nGumka\nWymaz całe pismo odręczne na slajdzie\n\n\\begin{itemize}\n    \\item Wskaznik laserowy\n    \\item Pióro\n    \\item Wyróżnienie\n    \\item Gumka\n    \\item Wymaz całe pismo odręczne na slajdzie\n\\end{itemize}\n\n\\begin{tabular}{|c|c|}\n    \\hline\n    \\textcolor{black}{\\textbf{Czarny}} & \\textcolor{red}{\\textbf{Czerwony}} \\\\\n    \\textcolor{red}{\\textbf{Czerwony}} & \\textcolor{yellow}{\\textbf{Żółty}} \\\\\n    \\textcolor{yellow}{\\textbf{Żółty}} & \\textcolor{green}{\\textbf{Zielony}} \\\\\n    \\textcolor{green}{\\textbf{Zielony}} & \\textcolor{blue}{\\textbf{Niebieski}} \\\\\n    \\textcolor{blue}{\\textbf{Niebieski}} & \\textcolor{navy}{\\textbf{Granatowy}} \\\\\n    \\textcolor{navy}{\\textbf{Granatowy}} & \\textcolor{purple}{\\textbf{Fioletowy}} \\\\\n    \\hline\n\\end{tabular}"
+  },
+  {
+    "file": "frame_000298_t00596.jpg",
+    "timestamp": 596.0,
+    "text": "T0;20\nUkład 4\n\n\\begin{itemize}\n    \\item $L_1 = \\{ \\langle M, q \\rangle \\mid \\text{istnieje napis } x \\text{ taki, że } M(x) \\text{ osiąga stan } q \\} \\quad \\text{-- usuwanie małego kodu}$\n    \\item $L_2 = \\{ \\langle M \\rangle \\mid L(M) = \\Sigma^* \\} \\quad \\text{-- czy program zakończy się}$\n    \\item $L_3 = \\{ \\langle n_1, n_2 \\rangle \\mid L(n_1) = L(M_2) \\}$\n\\end{itemize}\n\nIntuicja: Sprawdzenie każdej nietrywialnej własności języka akceptowanego przez maszynę Turinga jest niewzruszalne.\n\n[nieczytelne]"
+  },
+  {
+    "file": "frame_000302_t00604.jpg",
+    "timestamp": 604.0,
+    "text": "TO;ZO\nUkład 4\n\n$L_1 = \\{ \\langle M, q \\rangle \\mid \\text{istnieje napis } x \\text{ taki, że } M(x) \\text{ osiąga stan } q \\}$\n\n$L_2 = \\{ \\langle M \\rangle \\mid L(M) = \\Sigma^* \\}$\n\n$L_3 = \\{ \\langle n_1, n_2 \\rangle \\mid L(n_1) = L(n_2) \\}$\n\nIntuicja: Sprawdzenie każdej nietrywialnej ułaskowości języka akceptowanego przez maszynę Turinga jest nieoznaczalne.\n\n[usuwane mątwego kodu]\n\n[czy program zawsze się kończy]\n\n[automatyczna certyfikacja poprawności]"
+  },
+  {
+    "file": "frame_000307_t00614.jpg",
+    "timestamp": 614.0,
+    "text": "T0;20\nUkład 4\n\n\\begin{itemize}\n    \\item $L_1 = \\{ \\langle M, q \\rangle \\mid \\text{istnieje napis } x \\text{ taki, że } M(x) \\text{ osiąga stan } q \\} \\quad \\leftarrow \\text{usuwanie małego kodu}$\n    \\item $L_2 = \\{ \\langle M \\rangle \\mid L(M) = \\Sigma^* \\} \\quad \\leftarrow \\text{czy program zakończy kowiny}$\n    \\item $L_3 = \\{ \\langle n_1, n_2 \\rangle \\mid L(n_1) = L(M_2) \\} \\quad \\leftarrow \\text{automatyczna cenzylkaya poprawność}$\n\\end{itemize}\n\nIntuicja: Sprawdzenie każdej nietrywialnej własności języka akceptowanego przez maszynę Turinga jest nieoznaczalne."
+  },
+  {
+    "file": "frame_000321_t00642.jpg",
+    "timestamp": 642.0,
+    "text": "To: 20\nUkład 4\n\n\\begin{equation}\nL_1 = \\left\\{ \\langle M, q \\rangle \\mid \\text{istnieje napis } x \\text{ taki, że } M(x) \\text{ osiąga stan } q \\right\\}\n\\end{equation}\n\\begin{equation}\n\\text{obliczne} \\sqrt{M(x)}\n\\end{equation}\n\\begin{equation}\n\\left\\langle \\text{usuwanie marnego kodu} \\right\\rangle\n\\end{equation}\n\nL_2 = \\left\\{ \\langle M \\rangle \\mid L(M) = \\Sigma^* \\right\\}\n\\left\\langle \\text{czy program zakończy się} \\right\\rangle\n\\left\\langle \\text{konieczność} \\right\\rangle\n\nL_3 = \\left\\{ \\langle n_1, n_2 \\rangle \\mid L(n_1) = L(n_2) \\right\\}\n\\left\\langle \\text{automatyczna cenzurowanie poprawności} \\right\\rangle\n\nIntuicja: Sprawdzenie każdej nietrywialnej własności języka akceptowanego przez maszynę Turinga jest nieoznaczalne.\n\n\\text{Notacja}\n\\mathcal{L} - \\text{pierwszy zbiór języków}"
+  },
+  {
+    "file": "frame_000334_t00668.jpg",
+    "timestamp": 668.0,
+    "text": "TO;20\nUkład 4\n\n$L_1 = \\{ \\langle M, q \\rangle \\mid \\text{istnieje napis } x \\text{ taki, że } M(x) \\text{ osiąga stan } q \\}$\n\n$L_2 = \\{ \\langle M \\rangle \\mid L(M) = \\Sigma^* \\}$\n\n$L_3 = \\{ \\langle n_1, n_2 \\rangle \\mid L(n_1) = L(M_2) \\}$\n\nIntuicja: Sprawdzenie każdej nietrywialnej własności języka akceptowanego przez maszynę Turinga jest niewzrotnygalne.\n\nNotacja:\n$L \\text{ - język zbiór języków } \\Leftrightarrow \\text{język } L \\text{ ma własności } \\mathcal{L} \\text{ jeśli } L \\in \\mathcal{L}$"
+  },
+  {
+    "file": "frame_000361_t00722.jpg",
+    "timestamp": 722.0,
+    "text": "T0;20\nUkład 4\n\n\\begin{equation}\nL_1 = \\{ \\langle M, q \\rangle \\mid \\text{istnieje napis } x \\text{ taki, że } M(x) \\text{ osiąga stan } q \\}\n\\end{equation}\n\n\\begin{equation}\nL_2 = \\{ \\langle M \\rangle \\mid L(M) = \\Sigma^* \\}\n\\end{equation}\n\nTryb precyzyjny\n\\begin{equation}\nL_3 = \\{ \\langle n_1, n_2 \\rangle \\mid L(n_1) = L(n_2) \\}\n\\end{equation}\n\nIntuicja: Sprawdzenie każdej nietrywialnej własności języka akceptowanego przez maszyn Turinga jest niewzrotnygalne.\n\n\\mathcal{L} - \\text{pierwszy zbiór języków} \\Leftrightarrow \\text{język } L \\text{ ma własność } \\mathcal{L} \\text{ jeśli } L \\in \\mathcal{L}\n\n\\mathcal{L}_{\\text{fin}} = \\{ L \\mid L \\text{ jest skończony} \\}\n\n\\mathcal{L}_{\\Sigma^*} = \\{ \\Sigma^* \\}\n\n\\mathcal{L}_{\\text{RE}} = \\text{RE}\n\n\\text{usuwanie małutkiego kodu}\n\n\\text{czy program zakończy się}\n\n\\text{automatyczna cenzylkacja poprawności}"
+  },
+  {
+    "file": "frame_000381_t00762.jpg",
+    "timestamp": 762.0,
+    "text": "### Slide Content:\n\n#### Użytek 4\n\n1. **L₁ = {⟨M, q⟩ | istnieje mapis x tak, że M(x) osiąga stan q}**\n   - **Oznaczenie:** usuwanie mautego kodu\n\n2. **L₂ = {⟨M⟩ | L(M) = Σ*}**\n   - **Oznaczenie:** czy program zakończy się korekty\n\n3. **L₃ = {⟨n₁, n₂⟩ | L(n₁) = L(n₂)}**\n   - **Oznaczenie:** automatyczna cenzylkacja poprawności\n\n#### Intuicja:\nSprawdzenie każdej nietrywialnej własności języka akceptowanego przez maszynę Turinga jest nierożystynagalne.\n\n#### Tu. Rice'a:\nNiech L ⊆ RE. L jest nietrywialną własnością.\n\n#### Notacja:\n- **L** - język zbiór języków // język L ma własności L jeśli L ⊆ L\n- **Lfin = {L | L jest skończony}**\n- **LΣ* = {Σ*}**\n- **LRE = RE**"
+  },
+  {
+    "file": "frame_000400_t00800.jpg",
+    "timestamp": 800.0,
+    "text": "### Slide Content:\n\n#### Wykład 4\n\n1. **Definicje:**\n   - \\( L_1 = \\{ \\langle M, q \\rangle \\mid \\text{istnieje napis } x \\text{ tak, że } M(x) \\text{ osiąga stan } q \\} \\)\n   - \\( L_2 = \\{ \\langle M \\rangle \\mid L(M) = \\Sigma^* \\} \\)\n   - \\( L_3 = \\{ \\langle N_1, N_2 \\rangle \\mid L(N_1) = L(N_2) \\} \\)\n\n2. **Intuicja:**\n   - Sprawdzenie kryteriów nietrywialnej ułamności języka akceptowanego przez maszynę Turinga jest niewyrozumiałe.\n\n3. **Tw. Rice'a:**\n   - Niech \\( \\mathcal{L} \\subseteq \\text{RE} \\) będzie nietrywialną ułamnością języka z RE (\\( \\mathcal{L} \\neq \\emptyset \\) i \\( \\mathcal{L} \\neq \\text{RE} \\)). Wówczas \\( B_\\mathcal{L} = \\{ \\).\n\n#### Notacja:\n- \\( \\mathcal{L} \\) - język zbiór języków // język \\( L \\) ma ułamność \\( \\mathcal{L} \\) jeśli \\( L \\in \\mathcal{L} \\)\n- \\( \\mathcal{L}_{\\text{fin}} = \\{ L \\mid L \\text{ jest skończony} \\} \\)\n- \\( \\mathcal{L}_{\\Sigma^*} = \\{ \\Sigma^* \\} \\)\n- \\( \\mathcal{L}_{\\text{RE}} = \\text{RE} \\)\n\n#### Dodatkowe notatki:\n- Usuwanie małutkiego kodu\n- Czy program zakończy się\n- Automatyczna cenzurowana poprawność"
+  },
+  {
+    "file": "frame_000451_t00902.jpg",
+    "timestamp": 902.0,
+    "text": "### Slide Content\n\n#### Sekcja 1: Definicje i Przykłady\n\n- **Układ 4**\n  - **L₁ = {⟨M, q⟩ | istnieje napis x taki, że M(x) osiąga stan q}**\n    - **Oznaczenie:** usuwanie marnego kodu\n  - **L₂ = {⟨M⟩ | L(M) = Σ*}**\n    - **Oznaczenie:** czy program zakończy się korektywnie\n  - **L₃ = {⟨M₁, M₂⟩ | L(M₁) = L(M₂)}**\n    - **Oznaczenie:** automatyczna cenzurowana poprawność\n\n#### Sekcja 2: Intuicja i Notacja\n\n- **Intuicja:** Sprawdzenie każdej nietrywialnej własności języka akceptowanego przez maszynę Turinga jest nierożytagalne.\n- **Notacja:**\n  - **L** - język zbiór języków // język L ma własności L jeśli L ∈ L\n  - **Lfin = {L | L jest skończony}**\n  - **LΣ* = {Σ*}**\n  - **LRE = RE**\n\n#### Sekcja 3: Twierdzenie Rice'a\n\n- **Tw. Rice'a:** Niech L ⊆ RE i każde nietrywialne własności języków z RE (L ≠ ∅ i L ≠ RE). Wówczas B_L = {⟨M⟩ | L(M) ∈ L} jest nierożytagalny."
+  },
+  {
+    "file": "frame_000511_t01022.jpg",
+    "timestamp": 1022.0,
+    "text": "Redukcje\n\ndef\nNiech \\( f: \\Sigma^* \\rightarrow \\Sigma^* \\) będzie funkcją.\nNawinięcie \\( f \\) jest obliczalne jeśli istnieje\nmaszyna Turinga \\( M \\), która dla każdego\n\\( x \\in \\Sigma^* \\)\nkorzyści obliczenia w konfiguracji\n\\( q_y f(x) \\)"
+  },
+  {
+    "file": "frame_000533_t01066.jpg",
+    "timestamp": 1066.0,
+    "text": "\\section*{Redukcje}\n\n\\textbf{def} Niech \\( f: \\Sigma^* \\rightarrow \\Sigma^* \\) będzie funkcją.\n\nNawinięcie \\( f \\) jest obliczalne jeśli istnieje maszyna Turinga \\( M \\), która dla każdego \\( x \\in \\Sigma^* \\) kończy obliczenia w konfiguracji \\( q_y f(x) \\).\n\n\\textbf{Uwaga} Dla funkcji napiętych należy dodać definicję uzupełnienia."
+  },
+  {
+    "file": "frame_000545_t01090.jpg",
+    "timestamp": 1090.0,
+    "text": "Tryb precyzyjny\n\nfunkcja.\njeśli istnieje\ndla każdego\n\n\\[\n\\text{def } \\mathbb{0}\n\\]\n\nMówimy, że język ."
+  },
+  {
+    "file": "frame_000558_t01116.jpg",
+    "timestamp": 1116.0,
+    "text": "Redukcje\n\n\\textbf{def} Niedł. f: \\(\\Sigma^* \\rightarrow \\Sigma^*\\) liniowe funkcją.\n\nNawini, że f jest obliczalna jeśli istnieje maszyna Turinga M, która dla każdego \\(x \\in \\Sigma^*\\) kończy obliczenia w konfiguracji \\(q_y f(x)\\)\n\n\\textbf{def} \\(\\emptyset\\)\n\nNawini, że język A redukuje się do języka B\n\n\\textbf{Uwaga}\nDla funkcji napisanych należałoby też definiować uzupełnienie."
+  },
+  {
+    "file": "frame_000562_t01124.jpg",
+    "timestamp": 1124.0,
+    "text": "Nie ma żadnych formuł matematycznych ani kodu na tej slide. Tekst jest napisany w języku polskim i brzmi następująco:\n\n```\nDefiniujemy, że język A redukuje się do języka B (A ≤m B).\n```"
+  },
+  {
+    "file": "frame_000573_t01146.jpg",
+    "timestamp": 1146.0,
+    "text": "Redukcje\n\n\\begin{description}\n    \\item[def] Niech \\( f: \\Sigma^* \\rightarrow \\Sigma^* \\) będzie funkcją.\n    \\item[def] Mówimy, że funkcja \\( f \\) jest obliczalna jeśli istnieje maszyna Turinga \\( M \\), która dla każdego \\( x \\in \\Sigma^* \\) kończy obliczenia w konfiguracji \\( q_y f(x) \\).\n\\end{description}\n\n\\begin{description}\n    \\item[def] Mówimy, że język \\( A \\) redukuje się do języka \\( B \\) (A \\(\\leq_m\\) B).\n\\end{description}\n\nUwaga:\nDla funkcji napisanych należy dodać definicję uzupełnica."
+  },
+  {
+    "file": "frame_000579_t01158.jpg",
+    "timestamp": 1158.0,
+    "text": "Tryb precyzyjny\n\nfunkcja.\njeśli istnieje\ndla każdego\n\ndef\nMówimy, że język A redukuje\njeśli istnieje obliczalna funkcja."
+  },
+  {
+    "file": "frame_000707_t01414.jpg",
+    "timestamp": 1414.0,
+    "text": "Slide content:\n\n### Redukcje\n\n#### Definicja\nNiech \\( f: \\Sigma^* \\rightarrow \\Sigma^* \\) będzie funkcją.\nNawiniemy, że \\( f \\) jest obliczalna jeśli istnieje maszyna Turinga \\( M \\), która dla każdego \\( x \\in \\Sigma^* \\) kończy obliczeniem w konfiguracji \\( q_f f(x) \\).\n\n#### Definicja redukcji\nMówimy, że język \\( A \\) redukuje się do języka \\( B \\) (\\( A \\leq_m B \\)) jeśli istnieje obliczalna funkcja \\( f \\), tak że:\n\\[ \\left( \\forall x \\in \\Sigma^* \\right) \\left[ x \\in A \\Longleftrightarrow f(x) \\in B \\right] \\]\n\n#### Uwaga\nDla funkcji napisanych należy dodać definicję uzupełnioną.\n\n### Diagram\nOto diagram ilustrujący redukcję języków:\n\\[\n\\begin{array}{c}\n\\Sigma^* \\\\\n\\begin{array}{c}\n\\text{A} \\\\\n\\text{f} \\\\\n\\text{f} \\\\\n\\text{f} \\\\\n\\text{B}\n\\end{array}\n\\end{array}\n\\]"
+  },
+  {
+    "file": "frame_000717_t01434.jpg",
+    "timestamp": 1434.0,
+    "text": "Tryb precyzyjny\n\n\\[\n\\bigvee_{x \\in \\Sigma^*} (A_x \\in A) \\Longleftrightarrow\n\\]\n\n\\[\n\\text{Interpretacja: } A \\text{ nie jest twierdzącym ni}\n\\]\n\nDiagram:\n- A\n- \\(\\Sigma^*\\)\n- f"
+  },
+  {
+    "file": "frame_000823_t01646.jpg",
+    "timestamp": 1646.0,
+    "text": "Redukcja\n\ndef\nNiech f: Σ* → Σ* będzie funkcją.\nNawini, że f jest obliczalna jeśli istnieje maszyna Turinga M, która dla każdego x ∈ Σ*\nkorzy otrzyma w konfiguracji qy f(x)\n\ndef\nNiech A redukuje się do języka B (A ≤m B)\njesli istnieje obliczalna funkcja f, taką że:\n(∀x ∈ Σ*) [x ∈ A ⇔ f(x) ∈ B]\n\nUwaga\nDla funkcji napisanych należałyby definicję uzupełnić\n\nInterpretacja: A nie jest trudniejszy niż B\n\n\\begin{tikzpicture}\n    \\node (A) at (0,0) {$A$};\n    \\node (B) at (4,0) {$B$};\n    \\draw[->] (A) to node[above] {$f$} (B);\n    \\draw[->] (B) to node[above] {$f$} (A);\n\\end{tikzpicture}"
+  },
+  {
+    "file": "frame_000826_t01652.jpg",
+    "timestamp": 1652.0,
+    "text": "Slajd jest pusty."
+  },
+  {
+    "file": "frame_000842_t01684.jpg",
+    "timestamp": 1684.0,
+    "text": "### Redukcja\n\n#### Definicja\nNiech \\( f: \\Sigma^* \\rightarrow \\Sigma^* \\) będzie funkcją.\nNawiniemy, że \\( f \\) jest obliczalna jeśli istnieje maszyna Turinga \\( M \\), która dla każdego \\( x \\in \\Sigma^* \\) kończy obliczeniem w konfiguracji \\( q_y f(x) \\).\n\n#### Definicja Redukcji\nMówimy, że język \\( A \\) redukuje się do języka \\( B \\) (A ≤<sub>m</sub> B) jeśli istnieje obliczalna funkcja \\( f \\), tak że:\n\\[ \\left( \\forall x \\in \\Sigma^* \\right) \\left[ x \\in A \\Longleftrightarrow f(x) \\in B \\right] \\]\n\n#### Uwaga\nDla funkcji napisanych należy dodać definicję uzupełnioną.\n\n### Interpretacja\nA nie jest trudniejszy niż B."
+  },
+  {
+    "file": "frame_000849_t01698.jpg",
+    "timestamp": 1698.0,
+    "text": "Slajd jest pusty."
+  },
+  {
+    "file": "frame_000880_t01760.jpg",
+    "timestamp": 1760.0,
+    "text": "Tryb precyzyjny\n\n\\begin{tikzpicture}\n    \\node (A) at (0,0) {$A$};\n    \\node (B) at (2,0) {$B$};\n    \\draw (A) to [bend left=45] node [pos=0.5, above] {$f$} (B);\n    \\draw (B) to [bend left=45] node [pos=0.5, above] {$f$} (A);\n\\end{tikzpicture}"
+  },
+  {
+    "file": "frame_000931_t01862.jpg",
+    "timestamp": 1862.0,
+    "text": "Powyżej\n\nA = {⟨M⟩ | M uroczamiona ≠ pustym}\n\nB = {⟨N⟩ | L(N) = Σ*}\n\nPolaiemy, że A ≤m B. W tym celu tronmy funkcję f:\n\nf(⟨M⟩) = ⟨N⟩\n\ngdzie:"
+  },
+  {
+    "file": "frame_000957_t01914.jpg",
+    "timestamp": 1914.0,
+    "text": "Powyżej\n\nA = {⟨M⟩ | M uruchomiona z pustym wejściem akceptuje}\n\nB = {⟨M⟩ | L(M) = Σ*}\n\nPolujemy, że A ≤m B. W tym celu trwamymy funkcję f:\n\nf(⟨M⟩) = ⟨N⟩\n\ngdzie:\n\nN(x):\n- zmaz tąsię wejściową\n- wykonaj obliczenia tak jak M\n- jeśli M akceptuje, to akceptuj"
+  },
+  {
+    "file": "frame_000992_t01984.jpg",
+    "timestamp": 1984.0,
+    "text": "Powyżej\n\nA = {⟨M⟩ | M uruchamiona z pustym wejściem akceptuje}\n\nB = {⟨N⟩ | L(N) = Σ*}\n\nPolujemy, że A ≤m B. W tym celu trwamymy funkcję f:\n\nf(⟨M⟩) = ⟨N⟩\n\ngdzie:\n\nN(x):\n- zmazuje tajne wejście\n- wykonuje obliczenia tak jak M\n- jeśli M akceptuje, to akceptuje, jeśli odmawia to odmawia"
+  },
+  {
+    "file": "frame_000999_t01998.jpg",
+    "timestamp": 1998.0,
+    "text": "Punktad\n\nA = {⟨M⟩ | M uruchomiona węsium akceptuje}\n\nB = {⟨M⟩ | L(M) = Σ*}\n\nPolaiemy, że A ≤m B. W tym celu tronmy funkcję f:\n\nf(⟨M⟩) = ⟨N⟩\n\ngdzie:\n\nN(x):\n\n- zmaz taimę rejsiowę\n- vylony obliczenia tuk juk M\n- jeśli M akceptuje, to akceptuj, jeśli odmica to odmica\n\nJśli ⟨M⟩ ∈ A to L"
+  },
+  {
+    "file": "frame_001024_t02048.jpg",
+    "timestamp": 2048.0,
+    "text": "Powyżej\n\nA = {<M> | M uruchomiona z pustym wejściem akceptuje}\n\nB = {<M> | L(M) = Σ*}\n\nPolujemy, że A ≤m B. W tym celu trwamymy funkcję f:\n\nf(<M>) = <N>\n\ngdzie:\n\nN(x):\n- zmazuje tajne wejście\n- wykonuje obliczenia tak jak M\n- jeśli M akceptuje, to akceptuje, jeśli odmawia to odmawia\n\nM(x) akceptuje:\n\nJeśli <M> ∈ A to L(f(<M>)) = L(N) = Σ*"
+  },
+  {
+    "file": "frame_001054_t02108.jpg",
+    "timestamp": 2108.0,
+    "text": "Powyżej\n\nA = {⟨M⟩ | M uruchomiona z pustym wejściem akceptuje}\n\nB = {⟨N⟩ | L(N) = Σ*}\n\nPolujemy, że A ≤m B. W tym celu trwamymy funkcję f:\n\nf(⟨M⟩) = ⟨N⟩\n\ngdzie:\n\nN(x):\n\n- zmazuje tajne wejście\n- uruchamia takie jak M\n- jeśli M akceptuje, to akceptuje, jeśli odmawia to odmawia\n\nJeśli ⟨M⟩ ∈ A to L(f(⟨M⟩)) = L(N) = Σ*\n\nf(⟨M⟩) ∈ B"
+  },
+  {
+    "file": "frame_001066_t02132.jpg",
+    "timestamp": 2132.0,
+    "text": "Powyżej\n\nA = {<M> | M uruchomiona z pustym wejściem akceptuje}\n\nB = {<M> | L(M) = Σ*}\n\nPolaiemy, że A ≤m B. W tym celu trwamymy funkcję f: f(<M>) = <N>\n\ngdzie:\n\nN(x):\n- zmazuje tajne wejście\n- wykonuje obliczenia tak jak M\n- jeśli M akceptuje, to akceptuje, jeśli odmawia to odmawia\n\nJeśli <M> ∈ A to L(f(<M>)) = L(N) = Σ*\n\nf(<M>) ∈ B\n\nJeśli <M> ∉ A to\nM(ε) nie akceptuje"
+  },
+  {
+    "file": "frame_001074_t02148.jpg",
+    "timestamp": 2148.0,
+    "text": "Powyżej\n\nA = {<M> | M uruchomiona z pustym wejściem akceptuje}\n\nB = {<M> | L(M) = Σ*}\n\nPolaiemy, że A ≤m B. W tym celu trwamymy funkcję f: f(<M>) = <N>\n\ngdzie:\n\nN(x):\n- zmaz taisimy wejściową\n- wykonyj obliczenia tak jak M\n- jeśli M akceptuje, to akceptuj, jeśli odmawia to odmawia\n\nJeśli <M> ∈ A to L(f(<M>)) = L(N) = Σ*\n\nf(<M>) ∈ B\n\nJeśli <M> ∉ A to L(f(<M>)) = nie akceptuje"
+  },
+  {
+    "file": "frame_001142_t02284.jpg",
+    "timestamp": 2284.0,
+    "text": "Powyżej\n\nA = {<M> | M uruchomiona z pustym wejściem akceptuje}\n\nB = {<M> | L(M) = Σ*}\n\nPolujemy, że A ≤m B. W tym celu trwamymy funkcję f:\n\nf(<M>) = <N>\n\ngdzie:\n\nN(x):\n\n- zmazuje tajne wejście\n- wykonywany obliczenia tak jak M\n- jeśli M akceptuje, to akceptuje, jeśli odmawia to odmawia\n\nJeśli <M> ∈ A to L(f(<M>)) = L(N) = Σ*\n\nf(<M>) ∈ B\n\nJeśli <M> ∉ A to L(f(<M>)) = L(N) = ∅\n\nf(<M>) ∉ B"
+  },
+  {
+    "file": "frame_001222_t02444.jpg",
+    "timestamp": 2444.0,
+    "text": "Tu\nA, B, C - [nieczytelne]\nA ≤ₘ B\nB ≤ₘ C\n⇒ A ≤ₘ C\n\nDowód\nf_AB - funkcja odwracająca redukcję z A do B\nf_BC - [nieczytelne]\n[nieczytelne] z B do C\nSzukamy: f_AC"
+  },
+  {
+    "file": "frame_001302_t02604.jpg",
+    "timestamp": 2604.0,
+    "text": "\\textbf{tu}\n\\begin{itemize}\n    \\item A, B, C - języka\n    \\item \\begin{equation}\n    \\begin{cases}\n        A \\leqslant_m B \\\\\n        B \\leqslant_m C\n    \\end{cases} \\Rightarrow A \\leqslant_m C\n    \\end{equation}\n\\end{itemize}\n\n\\textbf{David}\n\\begin{itemize}\n    \\item $f_{AB}$ - funkcja odwzorowująca redukcję z A do B\n    \\item $f_{BC}$ - redukcja z B do C\n    \\item Składany: $f_{AC}$\n\\end{itemize}\n\n\\textbf{Definiujemy:}\n\\begin{equation}\nf_{AC}(x) = f_{BC}\\left(f_{AB}(x)\\right)\n\\end{equation}\n\n\\begin{equation}\nx \\in A \\Leftrightarrow f_{AB}(x) \\in B \\Leftrightarrow f_{BC}(f_{AB}(x)) \\in C\n\\end{equation}\n\n\\textbf{[nieczytelne]}"
+  },
+  {
+    "file": "frame_001310_t02620.jpg",
+    "timestamp": 2620.0,
+    "text": "Tu\nA, B, C - zbiory\nA ≤ₘ B\nB ≤ₘ C\n⇒ A ≤ₘ C\n\nDowód\nf_AB - funkcja oddająca redukcję A do B\nf_BC - funkcja oddająca redukcję B do C\nSzukamy f_AC\n\nDefiniujemy:\nf_AC(x) = f_BC(f_AB(x))\n\nx ∈ A ⇔ f(x) ∈ B ⇔ f_BC(f_AB(x)) ∈ C\n\nNieczytelne"
+  },
+  {
+    "file": "frame_001339_t02678.jpg",
+    "timestamp": 2678.0,
+    "text": "Tu\nJeśli A ≤ₘ B oraz B ∈ R to A ∈ R\n\nDowód\nf - funkcja redukująca A do B\nMₐ - macierz wzrostująca o B\n\nTrzymamy Mₐ(x):\ny = f(x)\nif Mₐ(y) akceptuje:\nacc."
+  },
+  {
+    "file": "frame_001344_t02688.jpg",
+    "timestamp": 2688.0,
+    "text": "Slide:\n\n\\textbf{tu}\n\\begin{itemize}\n    \\item A, B, C - języka\n    \\item \\begin{equation}\n    \\begin{cases}\n        A \\leqslant_m B \\\\\n        B \\leqslant_m C\n    \\end{cases} \\Rightarrow A \\leqslant_m C\n    \\end{equation}\n\\end{itemize}\n\n\\textbf{Dowód}\n\\begin{itemize}\n    \\item \\begin{equation}\n    f_{AB} - funkcja odnajdująca redukcję z A do B\n    \\end{equation}\n    \\item \\begin{equation}\n    f_{BC} - funkcja odnajdująca redukcję z B do C\n    \\end{equation}\n    f_{AC} - funkcja odnajdująca redukcję z A do C\n\\end{itemize}\n\n\\textbf{Definiujemy:}\n\\begin{equation}\nf_{AC}(x) = f_{BC}\\left(f_{AB}(x)\\right)\n\\begin{equation}\nx \\in A \\Leftrightarrow f_{AB}(x) \\in B \\Leftrightarrow f_{BC}\\left(f_{AB}(x)\\right) \\in C\n\n\\textbf{Tu}\n\\begin{itemize}\n    \\item Jeśli A \\leqslant_m B oraz B \\in R to A \\in R\n\\end{itemize}\n\n\\textbf{Dowód}\n    f - funkcja redukująca A do B\n    M_B - maszyna rozstrzegająca o B\n\n\\textbf{Twierdzenie}\n\\begin{equation}\nM_A(x):\ny = f(x)\n\\text{if } M_B(y) \\text{ akceptuje:} \\quad \\text{accept}\n\\text{reject}\n\n\\textbf{Nieczytelne}\n\\text{<=>}"
+  },
+  {
+    "file": "frame_001352_t02704.jpg",
+    "timestamp": 2704.0,
+    "text": "Tu\nA, B, C - języka\nA ≤ₘ B\nB ≤ₘ C\n⇒ A ≤ₘ C\n\nDowód\nf_AB - funkcja odwzorowująca redukcję A do B\nf_BC - redukcja B do C\nSzukamy: f_AC\n\nDefiniujemy:\nf_AC(x) = f_BC(f_AB(x))\n\nx ∈ A ⇔ f_AB(x) ∈ B ⇔ f_BC(f_AB(x)) ∈ C\n\nJesli A ≤ₘ B oraz B ∈ R to A ∈ R\n\nDowód\nf - funkcja redukująca A do B\nM_B - maszyna rozstrzygająca o B\n\nTwierdzenie M_A(x):\ny = f(x)\nif M_B(y) akceptuje:\n    accept\nif M_B(y) odrzuca:\n    reject\n\nM_A rozstrzyga o A."
+  },
+  {
+    "file": "frame_001354_t02708.jpg",
+    "timestamp": 2708.0,
+    "text": "Tu\nA, B, C - języka\nA ≤ₘ B\nB ≤ₘ C\n⇒ A ≤ₘ C\n\nDowód\nf_AB - funkcja oddająca redukcję A do B\nf_BC - redukcja B do C\nSzukamy: f_AC\n\nDefiniujemy:\nf_AC(x) = f_BC(f_AB(x))\n\nx ∈ A ⇔ f_AB(x) ∈ B ⇔ f_BC(f_AB(x)) ∈ C\n\nJesli A ≤ₘ B oraz B ∈ R to A ∈ R\n\nDowód\nf - funkcja redukująca A do B\nM_B - maszyna rozsztugająca o B\n\nTryb precyzyjny\nM_A(x):\ny = f(x)\nif M_B(y) akceptuje:\n    accept\n    reject\n\nM_A rozsztugująca o A.\n\nTu"
+  },
+  {
+    "file": "frame_001361_t02722.jpg",
+    "timestamp": 2722.0,
+    "text": "Tu\nA, B, C - języki\nA ≤ₘ B\nB ≤ₘ C\n⇒ A ≤ₘ C\n\nDowód\nf_AB - funkcja odwracająca redukcję z A do B\nf_BC - redukcja z B do C\nSzukamy: f_AC\n\nDefiniujemy:\nf_AC(x) = f_BC(f_AB(x))\n\nx ∈ A ⇔ f(x) ∈ B ⇔ f_BC(f_AB(x)) ∈ C\n\nJednym M_A(x):\ny = f(x)\nif M_B(y) akceptuje:\naccept\nreject\n\nM_A wyrzucaj o A.\n\nTu\nJeśli A ≤ₘ B oraz B ∈ RE to"
+  },
+  {
+    "file": "frame_001372_t02744.jpg",
+    "timestamp": 2744.0,
+    "text": "Tu\nA, B, C - języka\nA ≤ₘ B\nB ≤ₘ C\n⇒ A ≤ₘ C\n\nDowód\nf_AB - funkcja odwzorowująca redukcję A do B\nf_BC - redukcja B do C\nSkładniki: f_AC\n\nDefiniujemy:\nf_AC(x) = f_BC(f_AB(x))\n\nx ∈ A ⇔ f_AB(x) ∈ B ⇔ f_BC(f_AB(x)) ∈ C\n\nNieczytelne\n\nTu\nJeśli A ≤ₘ B oraz B ∈ RE to A ∈ RE"
+  },
+  {
+    "file": "frame_001392_t02784.jpg",
+    "timestamp": 2784.0,
+    "text": "\\[\n\\text{tu}\n\\]\n\\[\n\\text{Jeli } A \\leq_m B \\text{ oraz } A \\notin R \\text{ to } B \\notin R\n\\]"
+  },
+  {
+    "file": "frame_001401_t02802.jpg",
+    "timestamp": 2802.0,
+    "text": "Slide content:\n\n\\textbf{tu}\n\\begin{itemize}\n    \\item A, B, C - języki\n    \\item \\begin{equation}\n    \\begin{cases}\n        A \\leq_m B \\\\\n        B \\leq_m C\n    \\end{cases} \\Rightarrow A \\leq_m C\n    \\end{equation}\n\\end{itemize}\n\n\\textbf{Dowód}\n\\begin{itemize}\n    \\item \\begin{equation}\n    f_{AB} - funkcja odwzorowująca redukcję z A do B\n    \\end{equation}\n    \\item \\begin{equation}\n    f_{BC} - funkcja odwzorowująca redukcję z B do C\n    \\end{equation}\n    f_{AC} - funkcja odwzorowująca redukcję z A do C\n\\end{itemize}\n\n\\textbf{Definicje:}\n\\begin{equation}\nf_{AC}(x) = f_{BC}\\left(f_{AB}(x)\\right)\n\\begin{equation}\nx \\in A \\Leftrightarrow f_{AB}(x) \\in B \\Leftrightarrow f_{BC}\\left(f_{AB}(x)\\right) \\in C\n\n\\textbf{tu}\n\\begin{itemize}\n    \\item Jeśli A \\leq_m B oraz B \\in RE to A \\in RE\n\\end{itemize}\n\n\\textbf{Dowód}\n    f - funkcja redukująca A do B\n    M_B - maszyna rozpoznająca o B\n\n\\textbf{Twierdzenie}\n\\begin{equation}\nM_A(x):\n\\begin{cases}\n    y = f(x) \\\\\n    \\text{if } M_B(y) \\text{ akceptuje:} \\\\\n    \\quad \\text{accept} \\\\\n    \\text{reject}\n\\end{cases}\n\n\\textbf{tu}\n    \\item Jeśli A \\leq_m B oraz B \\in RE to A \\in RE"
+  },
+  {
+    "file": "frame_001411_t02822.jpg",
+    "timestamp": 2822.0,
+    "text": "\\[\n\\text{tu}\n\\]\n\\[\n\\text{Jśli } A \\leq_m B \\text{ oraz } A \\notin R \\text{ to } B \\notin R\n\\]"
+  },
+  {
+    "file": "frame_001412_t02824.jpg",
+    "timestamp": 2824.0,
+    "text": "Jeśli A ≤ₘ B oraz A ∉ R to B ∉ R"
+  },
+  {
+    "file": "frame_001466_t02932.jpg",
+    "timestamp": 2932.0,
+    "text": "\\[\n\\text{tu}\n\\]\n\\[\n\\text{Jeli } A \\leq_m B \\text{ owa} A \\notin R \\text{ to } B \\notin R\n\\]\n\\[\n\\text{Mechanizm dowodzenia nieoznaczalno} \\text{u}\n\\]\n\\text{żeby pokazać, że } B \\notin R \\text{ nale} \\text{y znaleźć}\n- A \\notin R\n- \\text{według } A \\leq_m B"
+  },
+  {
+    "file": "frame_001471_t02942.jpg",
+    "timestamp": 2942.0,
+    "text": "Tu\nA, B, C - języka\nA ≤ₘ B\nB ≤ₘ C\n⇒ A ≤ₘ C\n\nDowód\nf_AB - funkcja odwzorowująca redukcję A do B\nf_BC - redukcja B do C\nSkładniki: f_AC\n\nDefiniujemy:\nf_AC(x) = f_BC(f_AB(x))\n\nx ∈ A ⇔ f_AB(x) ∈ B ⇔ f_BC(f_AB(x)) ∈ C\n\ntu\nJeśli A ≤ₘ B oraz B ∈ RE to A ∈ RE\n\nDowód\nf - funkcja redukująca A do B\nM_B - maszyna rozpoznająca o B\n\nTwierdzenie M_A(x):\ny = f(x)\nif M_B(y) akceptuje:\n    accept\nif M_B(y) odrzuca:\n    reject\n\nM_A rozpoznająca o A.\n\ntu\nJeśli A ≤ₘ B oraz B ∈ RE to A ∈ RE"
+  },
+  {
+    "file": "frame_001502_t03004.jpg",
+    "timestamp": 3004.0,
+    "text": "\\[\n\\text{tu}\n\\]\n\\[\n\\text{Jeli } A \\leq_m B \\text{ owa2 } A \\notin R \\text{ to } B \\notin R\n\\]\n\\[\n\\text{Mechanizm dowodzenia nieoznaczalno\\(\\dot{u}\\)}\n\\]\n\\text{Zely pokonai, i\\(\\dot{e}\\) } B \\notin R \\text{ nale\\(\\dot{y}\\) znale\\(\\dot{c}\\)}\n\\begin{itemize}\n    \\item A \\notin R\n    \\item \\text{vedolys} A \\leq_m B\n\\end{itemize}"
+  },
+  {
+    "file": "frame_001503_t03006.jpg",
+    "timestamp": 3006.0,
+    "text": "Slide content:\n\n\\textbf{tu}\n\\begin{itemize}\n    \\item A, B, C - języka\n    \\item A \\(\\leq_m\\) B \\(\\Rightarrow\\) A \\(\\leq_m\\) C\n\\end{itemize}\n\n\\textbf{Dowód}\n\\begin{itemize}\n    \\item \\(f_{AB}\\) - funkcja odwzorowująca redukcję A do B\n    \\item \\(f_{BC}\\) - redukcja B do C\n    \\item Składnia: \\(f_{AC}\\)\n\\end{itemize}\n\n\\textbf{Definiujemy:}\n\\begin{equation}\nf_{AC}(x) = f_{BC}\\left(f_{AB}(x)\\right)\n\\end{equation}\n\\begin{equation}\nx \\in A \\Leftrightarrow f_{AB}(x) \\in B \\Leftrightarrow f_{BC}(f_{AB}(x)) \\in C\n\\end{equation}\n\n\\textbf{tu}\n\\begin{itemize}\n    \\item Jeśli A \\(\\leq_m\\) B oraz B \\(\\in\\) RE to A \\(\\in\\) RE\n\\end{itemize}\n\n\\textbf{Dowód}\n    \\item \\(f\\) - funkcja redukująca A do B\n    \\item \\(M_B\\) - maszyna rozpoznająca o B\n\n\\textbf{Tworzymy \\(M_A(x)\\):}\n\\begin{equation}\ny = f(x)\n\\end{equation}\n    \\item if \\(M_B(y)\\) akceptuje: accept\n    \\item if \\(M_B(y)\\) odrzuca: reject\n\n\\textbf{M_A rozwiązać o A.}\n\n\\textbf{tu}\n    \\item Jeśli A \\(\\leq_m\\) B oraz B \\(\\in\\) RE to A \\(\\in\\) RE"
+  },
+  {
+    "file": "frame_001564_t03128.jpg",
+    "timestamp": 3128.0,
+    "text": "Powyżej\n\nA = {<M> | M uruchomiona z pustym wejściem akceptuje}\n\nB = {<M> | L(M) = Σ*}\n\nPolujemy, że A ≤m B. W tym celu trwamymy funkcję f:\n\nf(<M>) = <N>\n\ngdzie:\n\nN(x):\n\n- zmazuje tajne wejście\n- wykonywany obliczenia tak jak M\n- jeśli M akceptuje, to akceptuje, jeśli odmawia to odmawia\n\nJeśli <M> ∈ A to L(f(<M>)) = L(N) = Σ*\n\nf(<M>) ∈ B\n\nJeśli <M> ∉ A to L(f(<M>)) = L(N) = ∅\n\nf(<M>) ∉ B"
+  },
+  {
+    "file": "frame_001622_t03244.jpg",
+    "timestamp": 3244.0,
+    "text": "Powyżej\n\nA = {<M> | M uruchomiona z pustym wejściem akceptuje}\n\nB = {<M> | L(M) = Σ*}\n\nPolujemy, że A ≤m B. W tym celu trwamymy funkcję f:\n\nf(<M>) = <N>\n\ngdzie:\n\nN(x):\n\n- zmazuje tajne wejście\n- wykonywany obliczenia tak jak M\n- jeśli M akceptuje, to akceptuje, jeśli odmawia to odmawia\n\nJeśli <M> ∈ A to L(f(<M>)) = L(N) = Σ*\n\nf(<M>) ∈ B\n\nJeśli <M> ∉ A to L(f(<M>)) = L(N) = ∅\n\nf(<M>) ∉ B"
+  },
+  {
+    "file": "frame_001724_t03448.jpg",
+    "timestamp": 3448.0,
+    "text": "Tu. Rice'a\n\n- Ułamki jedyńki, \\( \\mathcal{L} \\subseteq \\text{RE} \\)\n- Jeśli \\( \\mathcal{L} \\neq \\emptyset \\) i \\( \\mathcal{L} \\neq \\text{RE} \\) to\n  \\[ B_{\\mathcal{L}} = \\{ \\langle M \\rangle \\mid L(M) \\in \\mathcal{L} \\} \\notin \\text{R} \\]\n\nDavid\n\n- \\( \\mathcal{L} \\neq \\emptyset \\), \\( \\mathcal{L} \\neq \\text{RE} \\)\n- Zakładamy, że \\( \\emptyset \\notin \\mathcal{L} \\) [nieczytelny nie ma ułamki \\( \\mathcal{L} \\)]"
+  },
+  {
+    "file": "frame_001735_t03470.jpg",
+    "timestamp": 3470.0,
+    "text": "Tu. Rice'a\n\n$\\mathcal{L}$ - własność języka, $\\mathcal{L} \\subseteq \\text{RE}$\n\nJeśli $\\mathcal{L} \\neq \\emptyset$ i $\\mathcal{L} \\neq \\text{RE}$ to\n\n$B_{\\mathcal{L}} = \\{ \\langle M \\rangle \\mid L(M) \\in \\mathcal{L} \\} \\notin \\text{R}$\n\nDowód\n\n$\\mathcal{L} \\neq \\emptyset$, $\\mathcal{L} \\neq \\text{RE}$\n\nZakładamy, że $\\emptyset \\notin \\mathcal{L}$ [język pusty nie ma własności $\\mathcal{L}$]"
+  },
+  {
+    "file": "frame_001749_t03498.jpg",
+    "timestamp": 3498.0,
+    "text": "Tu, Rice'a\n\n$\\mathcal{L}$ - własność języka, $\\mathcal{L} \\subseteq \\text{RE}$\n\nJeli $\\mathcal{L} \\neq \\emptyset$ i $\\mathcal{L} \\neq \\text{RE}$ to\n\n$B_{\\mathcal{L}} = \\{ \\langle M \\rangle \\mid L(M) \\in \\mathcal{L} \\} \\notin \\text{R}$\n\nDowód\n\n$\\mathcal{L} \\neq \\emptyset$, $\\mathcal{L} \\neq \\text{RE}$\n\nZakładamy, że $\\emptyset \\notin \\mathcal{L}$ [język pusty nie ma własności $\\mathcal{L}$]"
+  },
+  {
+    "file": "frame_001771_t03542.jpg",
+    "timestamp": 3542.0,
+    "text": "Tu. Rice'a\n\n$\\mathcal{L}$ - własność języka, $\\mathcal{L} \\subseteq \\text{RE}$\n\nJeli $\\mathcal{L} \\neq \\emptyset$ i $\\mathcal{L} \\neq \\text{RE}$ to\n\n$B_{\\mathcal{L}} = \\{ \\langle M \\rangle \\mid L(M) \\in \\mathcal{L} \\} \\notin \\text{R}$\n\nDowód\n\n$\\mathcal{L} \\neq \\emptyset$, $\\mathcal{L} \\neq \\text{RE}$\n\nZakładamy, że $\\emptyset \\notin \\mathcal{L}$ [język pusty nie ma własności $\\mathcal{L}$]"
+  },
+  {
+    "file": "frame_001788_t03576.jpg",
+    "timestamp": 3576.0,
+    "text": "Tu. Rice'a\n\n$\\alpha$ - własność języka, $\\alpha \\subseteq$ RE\n\nJeśli $\\alpha \\neq \\emptyset$ i $\\alpha \\neq$ RE to\n\n$B_{\\alpha} = \\{ \\langle M \\rangle \\mid L(M) \\in \\alpha \\} \\notin R$\n\nDowód\n\n$\\alpha \\neq \\emptyset$, $\\alpha \\neq$ RE\n\nZakładamy, że $\\emptyset \\notin \\alpha$ [język pusty nie ma własności $\\alpha$]\n\nPamiętamy, że\n\n$H = \\{ \\langle n, x \\rangle \\mid M(x) \\text{ akceptuje} \\} \\notin R$"
+  },
+  {
+    "file": "frame_001797_t03594.jpg",
+    "timestamp": 3594.0,
+    "text": "Tu. Rice'a\n\n$\\mathcal{L}$ - własność języka, $\\mathcal{L} \\subseteq \\text{RE}$\n\nJeli $\\mathcal{L} \\neq \\emptyset$ i $\\mathcal{L} \\neq \\text{RE}$ to\n\n$B_{\\mathcal{L}} = \\{ \\langle M \\rangle \\mid L(M) \\in \\mathcal{L} \\} \\notin \\text{R}$\n\nDowód\n\n$\\mathcal{L} \\neq \\emptyset$, $\\mathcal{L} \\neq \\text{RE}$\n\nZakładamy, że $\\emptyset \\notin \\mathcal{L}$ [język pusty nie ma własności $\\mathcal{L}$]\n\nPamiętamy, że\n\n$H = \\{ \\langle n, x \\rangle \\mid M(x) \\text{ akceptuje} \\} \\notin \\text{R}$\n\nPokazujemy, że\n\n$H \\leq_m B_{\\mathcal{L}}$"
+  },
+  {
+    "file": "frame_001799_t03598.jpg",
+    "timestamp": 3598.0,
+    "text": "\\[\n\\text{tu}\n\\]\n\\[\n\\text{Jeli } A \\leq_m B \\text{ owa2 } A \\notin R \\text{ to } B \\notin R\n\\]\n\\[\n\\text{Mechanizm dowodzenia nieoznaczalno\\(\\dot{u}\\)}\n\\]\n\\text{Zely pokonai, i\\(\\dot{e}\\) } B \\notin R \\text{ nale\\(\\dot{y}\\) znale\\(\\dot{c}\\)}\n\\begin{itemize}\n    \\item A \\notin R\n    \\item \\text{vedoly\\(\\dot{e}\\) } A \\leq_m B\n\\end{itemize}"
+  },
+  {
+    "file": "frame_001808_t03616.jpg",
+    "timestamp": 3616.0,
+    "text": "Tu. Rice'a\n\n$\\mathcal{L}$ - ułamkość języków, $\\mathcal{L} \\subseteq \\text{RE}$\n\nJeśli $\\mathcal{L} \\neq \\emptyset$ i $\\mathcal{L} \\neq \\text{RE}$ to\n\n$B_{\\mathcal{L}} = \\{ \\langle M \\rangle \\mid L(M) \\in \\mathcal{L} \\} \\notin \\text{R}$\n\nDowód\n\n$\\mathcal{L} \\neq \\emptyset$, $\\mathcal{L} \\neq \\text{RE}$\n\nZakładamy, że $\\emptyset \\notin \\mathcal{L}$ [język pusty nie ma ułamki $\\mathcal{L}$]\n\nPamiętamy, że\n\n$H = \\{ \\langle n, x \\rangle \\mid M(x) \\text{ akceptuje} \\} \\notin \\text{R}$\n\nPokazujemy, że\n\n$H \\leq_m B_{\\mathcal{L}}$"
+  },
+  {
+    "file": "frame_001812_t03624.jpg",
+    "timestamp": 3624.0,
+    "text": "Tryb precyzyjny\n\nR\nL\n[nieczytelne]\nJezeli z RE ma ułamek L\n[nieczytelne]\nJezeli z RE ma uł"
+  },
+  {
+    "file": "frame_001814_t03628.jpg",
+    "timestamp": 3628.0,
+    "text": "Na slajdzie znajduje się napis:\n\n```\nTryb precyzyjny\nTryb precyzyjny\nTryb precyzyjny\n```\n\nPoniżej napis:\n\n```\nTworzymy redukcję z N:\n\nObok napisu znajduje się rysunek strzałki w dół."
+  },
+  {
+    "file": "frame_001842_t03684.jpg",
+    "timestamp": 3684.0,
+    "text": "Tu. Rice'a\n\n$\\mathcal{L}$ - ułamko język, $\\mathcal{L} \\subseteq \\text{RE}$\n\nJeli $\\mathcal{L} \\neq \\emptyset$ i $\\mathcal{L} \\neq \\text{RE}$ to\n\n$B_{\\mathcal{L}} = \\{ \\langle M \\rangle \\mid L(M) \\in \\mathcal{L} \\} \\notin \\text{R}$\n\nDowód\n\n$\\mathcal{L} \\neq \\emptyset$, $\\mathcal{L} \\neq \\text{RE}$\n\nZakładamy, że $\\emptyset \\notin \\mathcal{L}$ [język pusty nie ma ułamka $\\mathcal{L}$]\n\nPamiętamy, że\n\n$H = \\{ \\langle n, x \\rangle \\mid M(x) \\text{ akceptuje} \\} \\notin \\text{R}$\n\nPokazujemy, że\n\n$H \\leq_m B_{\\mathcal{L}}$\n\nTrwamy redukcja z H do $B_{\\mathcal{L}}$:\n\n$f(\\langle M, x \\rangle) = \\langle N \\rangle$\n\ngdzie:\n\n$N(y):$\n\n[nieczytelne]"
+  },
+  {
+    "file": "frame_001867_t03734.jpg",
+    "timestamp": 3734.0,
+    "text": "Tu. Rice'a\n\n- Ułamki języków, \\( \\mathcal{L} \\subseteq \\text{RE} \\)\n- Jeśli \\( \\mathcal{L} \\neq \\emptyset \\) i \\( \\mathcal{L} \\neq \\text{RE} \\) to\n  \\[ B_{\\mathcal{L}} = \\{ \\langle M \\rangle \\mid L(M) \\in \\mathcal{L} \\} \\notin \\text{R} \\]\n\nDowód:\n- Jeśli język ma ułamki \\( \\mathcal{L} \\)\n- Jeśli język z RE ma ułamki \\( \\mathcal{L} \\)\n- Zakładamy, że \\( \\emptyset \\notin \\mathcal{L} \\) [Język pusty nie ma ułamków \\( \\mathcal{L} \\)]\n\nPamiętamy, że\n\\[ H = \\{ \\langle n, x \\rangle \\mid M(x) \\text{ akceptuje} \\} \\notin \\text{R} \\]\n\nPokazujemy, że\n\\[ H \\leq_m B_{\\mathcal{L}} \\]\n\nTrwamy redukcję z H do \\( B_{\\mathcal{L}} \\):\n\\[ f(\\langle M, x \\rangle) = \\langle N \\rangle \\]\ngdzie:\n\\[ N(y): \\]\n- Jeśli \\( M(x) \\) akceptuje:\n\n\\[\n\\begin{aligned}\n&\\text{f(\\langle M, x \\rangle) = \\langle N \\rangle} \\\\\n&\\text{gdzie:} \\\\\n&\\text{N(y):} \\\\\n&\\text{if M(x) akceptuje:}\n\\end{aligned}\n\\]"
+  },
+  {
+    "file": "frame_001896_t03792.jpg",
+    "timestamp": 3792.0,
+    "text": "Tu. Rice'a\n\n- Ułamko język, \\( \\mathcal{L} \\subseteq \\text{RE} \\)\n- Jeśli \\( \\mathcal{L} \\neq \\emptyset \\) i \\( \\mathcal{L} \\neq \\text{RE} \\) to\n  \\[ B_{\\mathcal{L}} = \\{ \\langle M \\rangle \\mid L(M) \\in \\mathcal{L} \\} \\notin \\text{R} \\]\n\nDowód:\n- Jeśli język ma ułamko \\( \\mathcal{L} \\)\n- Jeśli język z RE ma ułamko \\( \\mathcal{L} \\) w szczególności\n- Zakładamy że \\( \\emptyset \\notin \\mathcal{L} \\) [język pusty nie ma ułamku \\( \\mathcal{L} \\)]\n- L' \\(\\in\\) RE: \\( L' \\in \\mathcal{L} \\) i \\( M_{L'} \\) akceptuje \\( L' \\)\n\nPamiętamy, że\n\\[ H = \\{ \\langle n, x \\rangle \\mid M(x) \\text{ akceptuje} \\} \\notin \\text{R} \\]\n\nPokazujemy, że\n\\[ H \\leq_m B_{\\mathcal{L}} \\]\n\nTrwamy redukcję z H do \\( B_{\\mathcal{L}} \\):\n\\[ f(\\langle M, x \\rangle) = \\langle N \\rangle \\]\ngdzie:\n\\[ N(y): \\]\n- if \\( M(x) \\) akceptuje:"
+  },
+  {
+    "file": "frame_001908_t03816.jpg",
+    "timestamp": 3816.0,
+    "text": "Tu. Rice'a\n\n$\\mathcal{L}$ - ułamko język, $\\mathcal{L} \\subseteq \\text{RE}$\n\nJeli $\\mathcal{L} \\neq \\emptyset$ i $\\mathcal{L} \\neq \\text{RE}$ to\n\n$B_{\\mathcal{L}} = \\{ \\langle M \\rangle \\mid L(M) \\in \\mathcal{L} \\} \\notin \\text{R}$\n\nDowód\n\n$\\mathcal{L} \\neq \\emptyset$, $\\mathcal{L} \\neq \\text{RE}$\n\nZakładamy że $\\emptyset \\notin \\mathcal{L}$ [język pusty nie ma ułamka $\\mathcal{L}$]\n\nPamiętamy, że\n\n$H = \\{ \\langle n, x \\rangle \\mid M(x) \\text{ akceptuje} \\} \\notin \\text{R}$\n\nPokazujemy, że\n\n$H \\leq_m B_{\\mathcal{L}}$\n\nTrwamy redukcję z H do $B_{\\mathcal{L}}$:\n\n$f(\\langle M, x \\rangle) = \\langle N \\rangle$\n\ngdzie:\n\n$N(y)$:\n\nif $M(x)$ akceptuje:\nif $M'(y)$ akceptuje\naccept"
+  },
+  {
+    "file": "frame_001915_t03830.jpg",
+    "timestamp": 3830.0,
+    "text": "Tu. Rice'a\n\n$\\mathcal{L}$ - utwierdzenie języka, $\\mathcal{L} \\subseteq \\text{RE}$\n\nJeśli $\\mathcal{L} \\neq \\emptyset$ i $\\mathcal{L} \\neq \\text{RE}$ to\n\n$B_{\\mathcal{L}} = \\{ \\langle M \\rangle \\mid L(M) \\in \\mathcal{L} \\} \\notin \\text{R}$\n\nDowód\n\n$\\mathcal{L} \\neq \\emptyset$, $\\mathcal{L} \\neq \\text{RE}$\n\nNie każdy język z RE ma utwierdzenie $\\mathcal{L}$\n\nZakładamy że $\\emptyset \\notin \\mathcal{L}$ [Język pusty nie ma utwierdzenia $\\mathcal{L}$]\n\nPamiętamy, że\n\n$H = \\{ \\langle n, x \\rangle \\mid M(x) \\text{ akceptuje} \\} \\notin \\text{R}$\n\nPokazujemy, że\n\n$H \\leq_m B_{\\mathcal{L}}$\n\nTrwamy redukcję z H do $B_{\\mathcal{L}}$:\n\n$f(\\langle M, x \\rangle) = \\langle N \\rangle$\n\ngdzie:\n\n$N(y):$\n\nif $M(x)$ akceptuje:\n\nif $M'(y)$ akceptuje\n\naccept\n\nJeśli $M(x)$ akceptuje"
+  },
+  {
+    "file": "frame_001919_t03838.jpg",
+    "timestamp": 3838.0,
+    "text": "### Slide Content:\n\n#### Teorema Rice'a\n\n- **L - utwierdzenie języka**, \\( L \\subseteq RE \\)\n- Jeśli \\( L \\neq \\emptyset \\) i \\( L \\neq RE \\) to\n  \\[ B_L = \\{ \\langle M \\rangle \\mid L(M) \\in L \\} \\notin R \\]\n\n#### Dowód\n\n- Jeśli język ma utwierdzenie \\( L \\)\n  \\[ \\text{Dowód} \\]\n  \\[ L \\neq \\emptyset \\]\n  \\[ L \\neq RE \\]\n  \\[ \\text{Nie każdy język z RE ma utwierdzenie} \\]\n  \\[ \\text{w szczególności} \\]\n  \\[ \\text{Język pusty nie ma utwierdzenia} \\]\n\n#### Zakładamy że\n\n- \\( L \\in RE \\): \\( L \\in L \\) i \\( M_L \\) akceptuje \\( L \\)\n- Pamiętamy, że\n  \\[ H = \\{ \\langle n, x \\rangle \\mid M(x) \\text{ akceptuje} \\} \\notin R \\]\n\n#### Pokazujemy, że\n\n- \\( H \\leq_m B_L \\)\n\n#### Tworzymy redukcję z \\( H \\) do \\( B_L \\):\n\n- \\[ f(\\langle M, x \\rangle) = \\langle N \\rangle \\]\n- gdzie:\n  \\[ N(y): \\]\n  \\[ \\text{if } M(x) \\text{ akceptuje:} \\]\n  \\[ \\text{if } M'(y) \\text{ akceptuje} \\]\n  \\[ \\text{accept} \\]\n- Jeśli \\( M(x) \\text{ akceptuje} \\)\n  \\[ \\langle M, x \\rangle \\]\n\n### Summary:\n\nThe slide discusses Rice's Theorem, focusing on the undecidability of the set of languages that have a certain property. It outlines a proof that if a language \\( L \\) has a property \\( P \\), then the set of Turing machines that accept languages with property \\( P \\) is not recursively enumerable. The slide also introduces a reduction from the set \\( H \\) to the set \\( B_L \\), which is used to show that \\( H \\) is many-one reducible to \\( B_L \\)."
+  },
+  {
+    "file": "frame_001983_t03966.jpg",
+    "timestamp": 3966.0,
+    "text": "### Slide Content:\n\n#### Teorema Rice'a\n\n- **Ułamki języków**, \\( \\mathcal{L} \\subseteq \\text{RE} \\)\n- Jeśli \\( \\mathcal{L} \\neq \\emptyset \\) i \\( \\mathcal{L} \\neq \\text{RE} \\) to\n  \\[ B_{\\mathcal{L}} = \\{ \\langle M \\rangle \\mid L(M) \\in \\mathcal{L} \\} \\notin \\text{R} \\]\n\n#### Dowód\n\n- Jeśli język ma ułamki \\( \\mathcal{L} \\)\n  \\[ \\mathcal{L} \\neq \\emptyset \\]\n  \\[ \\mathcal{L} \\neq \\text{RE} \\]\n  \\[ \\text{Nie każdy język z RE ma ułamki } \\mathcal{L} \\]\n  \\[ \\text{Język pusty nie ma ułamków } \\mathcal{L} \\]\n\n#### Zakładamy że\n\n- \\( L \\in \\text{RE} \\): \\( L \\in \\mathcal{L} \\) i \\( M_L \\) akceptuje \\( L \\)\n- \\( H = \\{ \\langle n, x \\rangle \\mid M(x) \\text{ akceptuje} \\} \\notin \\text{R} \\)\n\n#### Pokazujemy, że\n\n- \\( H \\leq_m B_{\\mathcal{L}} \\)\n\n#### Tworzymy redukcję z \\( H \\) do \\( B_{\\mathcal{L}} \\):\n\n- \\( f(\\langle M, x \\rangle) = \\langle N \\rangle \\)\n- gdzie:\n  \\[ N(y): \\]\n  \\[ \\text{if } M(x) \\text{ akceptuje:} \\]\n  \\[ \\text{if } M'(y) \\text{ akceptuje} \\]\n  \\[ \\text{accept} \\]\n- Jeśli \\( M(x) \\text{ akceptuje} \\)\n  \\[ \\langle M, x \\rangle \\in H \\]\n\n### Summary:\n\nThe slide discusses Rice's Theorem, focusing on the decidability of properties of recursively enumerable (RE) languages. It outlines a proof showing that certain properties of languages are undecidable. The proof involves reducing the problem of deciding whether a language is in a specific RE language family to the problem of deciding whether a language is in the family of languages with a certain property. The reduction function \\( f \\) maps pairs \\( \\langle M, x \\rangle \\) to \\( \\langle N \\rangle \\), where \\( N \\) is a machine that simulates \\( M \\) on \\( x \\) and accepts if \\( M \\) accepts."
+  },
+  {
+    "file": "frame_002033_t04066.jpg",
+    "timestamp": 4066.0,
+    "text": "### Slide Content:\n\n#### Teorema Rice'a\n- **Ułamki języków**, \\( \\mathcal{L} \\subseteq \\text{RE} \\)\n- Jeśli \\( \\mathcal{L} \\neq \\emptyset \\) i \\( \\mathcal{L} \\neq \\text{RE} \\) to\n  \\[ B_{\\mathcal{L}} = \\{ \\langle M \\rangle \\mid L(M) \\in \\mathcal{L} \\} \\notin \\text{R} \\]\n\n#### Dowód\n- Jeśli język ma ułamki \\( \\mathcal{L} \\)\n  \\[ \\mathcal{L} \\neq \\emptyset \\]\n  \\[ \\mathcal{L} \\neq \\text{RE} \\]\n  \\[ \\text{Nie każdy język z RE ma ułamki } \\mathcal{L} \\]\n  \\[ \\text{Język pusty nie ma ułamków } \\mathcal{L} \\]\n\n#### Zadanie\n- Jeśli \\( \\mathcal{L} \\subseteq \\text{RE} \\) i \\( M_L \\) akceptuje \\( L' \\)\n  \\[ H = \\{ \\langle n, x \\rangle \\mid M(x) \\text{ akceptuje} \\} \\notin \\text{R} \\]\n\n#### Pamiętamy, że\n- \\( H \\leq_m B_{\\mathcal{L}} \\)\n\n#### Tworzymy redukcję z \\( H \\) do \\( B_{\\mathcal{L}} \\):\n- \\( f(\\langle M, x \\rangle) = \\langle N \\rangle \\)\n  gdzie:\n  \\[ N(y): \\]\n  \\[ \\text{if } M(x) \\text{ akceptuje:} \\]\n  \\[ \\text{if } M_L(y) \\text{ akceptuje} \\]\n  \\[ \\text{accept} \\]\n\n#### Jeśli \\( M(x) \\text{ akceptuje} \\), to\n  \\[ \\langle M_L, x \\rangle \\in H \\]\n\n### Diagram:\n- **Flowchart**:\n  - Start\n  - Jeśli \\( \\mathcal{L} \\neq \\emptyset \\)\n  - Jeśli \\( \\mathcal{L} \\neq \\text{RE} \\)\n  - Jeśli język ma ułamki \\( \\mathcal{L} \\)\n  - Jeśli język pusty nie ma ułamków \\( \\mathcal{L} \\)\n  - Jeśli \\( \\mathcal{L} \\subseteq \\text{RE} \\) i \\( M_L \\) akceptuje \\( L' \\)\n  - Jeśli \\( H = \\{ \\langle n, x \\rangle \\mid M(x) \\text{ akceptuje} \\} \\notin \\text{R} \\)\n  - Jeśli \\( H \\leq_m B_{\\mathcal{L}} \\)\n  - Jeśli \\( M(x) \\text{ akceptuje} \\)\n  - Jeśli \\( M_L(y) \\text{ akceptuje} \\)\n  - Akceptacja\n  - Koniec"
+  },
+  {
+    "file": "frame_002038_t04076.jpg",
+    "timestamp": 4076.0,
+    "text": "### Slide Content:\n\n#### Tw. Rice'a\n- Jeśli język ma własność \\( \\mathcal{L} \\), a \\( \\mathcal{L} \\subseteq \\text{RE} \\)\n- Jeśli \\( \\mathcal{L} \\neq \\emptyset \\) i \\( \\mathcal{L} \\neq \\text{RE} \\) to\n  \\[ B_{\\mathcal{L}} = \\{ \\langle M \\rangle \\mid L(M) \\in \\mathcal{L} \\} \\notin \\text{R} \\]\n\n#### Dowód\n- Jeśli język ma własność \\( \\mathcal{L} \\)\n- Jeśli \\( \\mathcal{L} \\neq \\emptyset \\), \\( \\mathcal{L} \\neq \\text{RE} \\) to język z RE nie ma własności \\( \\mathcal{L} \\)\n- Zakładamy że \\( \\emptyset \\notin \\mathcal{L} \\) [jeśli język pusty nie ma własności \\( \\mathcal{L} \\)]\n- Jeśli język \\( L' \\) jest RE: \\( L' \\in \\mathcal{L} \\) i \\( M_{L'} \\) akceptuje \\( L' \\)\n- Pamiętamy, że\n  \\[ H = \\{ \\langle M, x \\rangle \\mid M(x) \\text{ akceptuje} \\} \\notin \\text{R} \\]\n- Pokazujemy, że\n  \\[ H \\leq_m B_{\\mathcal{L}} \\]\n\n#### Twierdzenie redukcji z \\( H \\) do \\( B_{\\mathcal{L}} \\):\n- \\( f(\\langle M, x \\rangle) = \\langle N \\rangle \\)\n- gdzie:\n  \\[ N(y): \\]\n  - Jeśli \\( M(x) \\) akceptuje:\n    - Jeśli \\( M_{L'}(y) \\) akceptuje\n    - Akceptuj\n  - Jeśli \\( M(x) \\) akceptuje, to \\( N \\) zadaje \\( x \\).\n  \\[ \\langle M, x \\rangle \\in H \\]\n\n### Summary:\nThe slide discusses Rice's theorem and its proof, focusing on the reducibility of the problem \\( H \\) to \\( B_{\\mathcal{L}} \\). It outlines the conditions under which a language \\( \\mathcal{L} \\) has a certain property and how to reduce the problem of determining if a language has this property to the problem of determining if a language is in \\( \\text{RE} \\). The proof involves constructing a Turing machine \\( N \\) that simulates \\( M \\) and \\( M_{L'} \\) to determine the reducibility."
+  },
+  {
+    "file": "frame_002043_t04086.jpg",
+    "timestamp": 4086.0,
+    "text": "Tu. Rice'a\n\n- Ułamki języków, \\( \\mathcal{L} \\subseteq \\text{RE} \\)\n- Jeśli \\( \\mathcal{L} \\neq \\emptyset \\) i \\( \\mathcal{L} \\neq \\text{RE} \\) to\n  \\[ B_{\\mathcal{L}} = \\{ \\langle M \\rangle \\mid L(M) \\in \\mathcal{L} \\} \\notin \\text{R} \\]\n\nDowód:\n- Jeśli język ma ułamki \\( \\mathcal{L} \\)\n- Zakładamy że \\( \\mathcal{L} \\neq \\emptyset \\), \\( \\mathcal{L} \\neq \\text{RE} \\)\n- Jeśli język z RE ma ułamki \\( \\mathcal{L} \\) w szczególności\n  \\[ \\text{L'ER} \\text{E}: L' \\in \\mathcal{L} \\text{ i } M_{L'} \\text{ akceptuje } L' \\]\n- Pamiętamy, że\n  \\[ H = \\{ \\langle n, x \\rangle \\mid M(x) \\text{ akceptuje } \\} \\notin \\text{R} \\]\n- Pokazujemy, że\n  \\[ H \\leq_m B_{\\mathcal{L}} \\]\n\nTworzymy redukcję z H do \\( B_{\\mathcal{L}} \\):\n\\[ f(\\langle M, x \\rangle) = \\langle N \\rangle \\]\ngdzie:\n- \\( N(y) \\):\n  - Jeśli \\( M(x) \\text{ akceptuje } \\)\n    - Jeśli \\( M_{L'}(y) \\text{ akceptuje } \\)\n      - Akceptuj\n- Jeśli \\( M(x) \\text{ akceptuje } \\), to \\( N \\text{ zadaje się jak } M_{L'} \\)\n  \\[ \\langle M, x \\rangle \\in H \\]"
+  },
+  {
+    "file": "frame_002049_t04098.jpg",
+    "timestamp": 4098.0,
+    "text": "### Slide Content:\n\n#### Tw. Rice'a\n- **L** - utworność języków, **L ⊆ RE**\n- Jeśli **L ≠ ∅** i **L ≠ RE** to\n  - **B_L = {⟨M⟩ | L(M) ∈ L} ⊈ R**\n\n#### Dowód\n- Jeśli język ma utworność **L**\n                                                                                                                       - Jeśli język ma utworność"
+  },
+  {
+    "file": "frame_002051_t04102.jpg",
+    "timestamp": 4102.0,
+    "text": "### Twierdzenie Rice'a\n\n- **L - utwierdzenie języka**, \\( L \\subseteq RE \\)\n- Jeśli \\( L \\neq \\emptyset \\) i \\( L \\neq RE \\) to\n  \\[ B_L = \\{ \\langle M \\rangle \\mid L(M) \\in L \\} \\notin R \\]\n\n### Dowód\n\n- Jeśli język ma utwierdzenie \\( L \\)\n  \\[ L \\neq \\emptyset \\]\n  \\[ L \\neq RE \\]\n  \\[ \\text{Nie każdy język z RE ma utwierdzenie } L \\]\n  \\[ \\text{Język pusty nie ma utwierdzenia } L \\]\n\n### Zakładamy że\n\n- \\( L \\in RE \\) i \\( M_L \\) akceptuje \\( L' \\)\n- Pamiętamy, że\n  \\[ H = \\{ \\langle n, x \\rangle \\mid M(x) \\text{ akceptuje} \\} \\notin R \\]\n\n### Pokazujemy, że\n\n- \\( H \\leq_m B_L \\)\n\n### Twierdzenie redukcji z \\( H \\) do \\( B_L \\):\n\n- \\( f(\\langle M, x \\rangle) = \\langle N \\rangle \\)\n- gdzie:\n  \\[ N(y): \\]\n  \\[ \\text{if } M(x) \\text{ akceptuje:} \\]\n  \\[ \\text{if } M_L(y) \\text{ akceptuje} \\]\n  \\[ \\text{accept} \\]\n\n- Jeśli \\( M(x) \\text{ akceptuje, to } \\langle M_L, x \\rangle \\in H \\)\n  \\[ L(N) = L(M_L) = L' \\]"
+  },
+  {
+    "file": "frame_002059_t04118.jpg",
+    "timestamp": 4118.0,
+    "text": "### Twierdzenie Rice'a\n\n- **L** - utwierdzenie języka, **L ⊆ RE**\n- Jeśli **L ≠ ∅** i **L ≠ RE** to\n  - **B_L = {⟨M⟩ | L(M) ∈ L} ⊈ R**\n\n#### Dowód\n\n- Jeśli język ma utwierdzenie **L**\n  - Jeśli język z **RE** ma utwierdzenie **L**\n    - w szczególności\n  - Zakładamy że **∅ ≠ L**\n  - Jeśli język pusty nie ma utwierdzenia **L**\n  - Pamiętamy, że\n    - **H = {⟨M, x⟩ | M(x) akceptuje} ⊈ R**\n\n#### Pokazujemy, że **H ≤_m B_L**\n\n- Tworzymy redukcję z **H** do **B_L**:\n  - **f(⟨M, x⟩) = ⟨N⟩**\n  - gdzie:\n    - **N(y):**\n      - Jeśli **M(x) akceptuje:**\n        - Jeśli **M_L(y) akceptuje:**\n          - Akceptuj\n  - Jeśli **M(x) akceptuje**, to **N zadziała tak jak M_L**\n    - **L(N) = L(M_L) = L'**\n    - **⟨N⟩ ∈ B_L**"
+  },
+  {
+    "file": "frame_002068_t04136.jpg",
+    "timestamp": 4136.0,
+    "text": "### Slide Content:\n\n#### Tw. Rice'a\n- **L - własność języka, L ⊆ RE**\n- Jeśli L ≠ ∅ i L ≠ RE to\n  - B_L = {⟨M⟩ | L(M) ∈ L} ∉ R\n\n#### Dowód\n- Jeśli język ma własność L\n  - Jeśli"
+  },
+  {
+    "file": "frame_002074_t04148.jpg",
+    "timestamp": 4148.0,
+    "text": "Oto transkrypcja tekstu z obrazka:\n\n```\nTryb precyzyjny\n\nN(y):\nif M(x) akceptuje:\n    if M_L(y) akceptuje\n        accept\n\nJeśli M(x) akceptuje, to N zaznacza:\n< M, x > ∈ H\n\nJeśli M(x) nie akceptuje to L.\n```"
+  },
+  {
+    "file": "frame_002087_t04174.jpg",
+    "timestamp": 4174.0,
+    "text": "### Slide Content:\n\n#### Tw. Rice'a\n- **A - utworność języków, A ⊆ RE**\n- Jeśli A ≠ ∅ i A ≠ RE to\n  - B_A = {⟨M⟩ | L(M) ∈ A} ∉ R\n\n#### Dowód\n- Jeśli język ma utworność A\n  - A ≠ ∅\n  - A ≠ RE\n  - Nie każdy język z RE ma utworność A\n  - Zakładamy że\n    - ∅ ≠ A\n    - Jeśli język jest pusty nie ma utworności A\n  - Pamiętamy, że\n    - H = {⟨M, x⟩ | M(x) akceptuje} ∉ R\n\n#### Twierdzenie redukcji z H do B_A:\n- f(⟨M, x⟩) = ⟨N⟩\n- gdzie:\n  - N(y):\n    - Jeśli M(x) akceptuje:\n      - Jeśli M_L(y) akceptuje\n        - Akceptuj\n      - Odrzuć\n  - Jeśli M(x) akceptuje, to ⟨M, x⟩ ∈ H\n    - L(N) = L(M_L) = L'\n    - ⟨N⟩ ∈ B_A\n  - Jeśli M(x) nie akceptuje to L(N) = ∅\n\n#### Dodatkowe informacje:\n- Wskaźnik laserowy\n- Pióro\n- Wyróżnienie\n- Gumka\n- Wymaz całe pismo odręczne na slajdzie"
+  },
+  {
+    "file": "frame_002094_t04188.jpg",
+    "timestamp": 4188.0,
+    "text": "### Slide Content:\n\n#### Twierdzenie Rice'a\n- **L** - własność języka, **L ⊆ RE**\n- Jeśli **L ≠ ∅** i **L ≠ RE** to\n  - **B_L = {⟨M⟩ | L(M) ∈ L} ∉ R**\n\n#### Dowód\n- Jeśli język ma własność **L**\n  - Jeśli język z **RE** ma własność **L**\n    - W szczególności:\n      - Jeśli język ma własność **L**\n        - Jeśli język z **RE** ma własność **L"
+  },
+  {
+    "file": "frame_002098_t04196.jpg",
+    "timestamp": 4196.0,
+    "text": "Slajd zawiera opis algorytmu rozpoznawania języka przez maszynę Turinga. Algorytm opisany jest w języku polskim i zawiera następujące elementy:\n\n\\[\n\\text{N(y):}\n\\]\n\\[\n\\text{if M(x) akceptuje:}\n\\]\n\\[\n\\text{if M_L(y) akceptuje}\n\\]\n\\text{accept}\n\\text{reject}\n\nJeśli M(x) akceptuje, to N zachowuje się jak:\n\\langle M, x \\rangle \\in H\nL(N) = L(M_L) = L'\n\\langle N \\rangle \\in B_L\n\nJeśli M(x) nie akceptuje, to L(N) = ∅:\n\\langle N, x \\rangle \\notin H\n\\langle N \\rangle \\notin B_L\n\nSlajd zawiera również napisy w języku polskim, które opisują warunki akceptacji i odrzucenia przez maszynę Turinga N."
+  },
+  {
+    "file": "frame_002129_t04258.jpg",
+    "timestamp": 4258.0,
+    "text": "### Slide Content in Polish\n\n#### Teorema Rice'a\n\n- **Ułamki języków**, \\( \\mathcal{L} \\subseteq \\text{RE} \\)\n- Jeśli \\( \\mathcal{L} \\neq \\emptyset \\) i \\( \\mathcal{L} \\neq \\text{RE} \\) to\n  \\[\n  B_{\\mathcal{L}} = \\{ \\langle M \\rangle \\mid L(M) \\in \\mathcal{L} \\} \\notin \\text{R}\n  \\]\n\n#### Dowód\n\n- Jeśli język ma ułamki \\( \\mathcal{L} \\)\n  \\[\n  \\mathcal{L} \\neq \\emptyset, \\quad \\mathcal{L} \\neq \\text{RE}\n  \\]\n- Jeśli język z RE ma ułamki \\( \\mathcal{L} \\) w sprzeczności\n- Zakładamy że \\( \\emptyset \\notin \\mathcal{L} \\) [Język pusty nie ma ułamków \\( \\mathcal{L} \\)]\n- Pamiętamy, że\n  \\[\n  H = \\{ \\langle n, x \\rangle \\mid M(x) \\text{ akceptuje} \\} \\notin \\text{R}\n  \\]\n- Pokazujemy, że\n  H \\leq_m B_{\\mathcal{L}}\n\n#### Twierdzenie redukcji z H do \\( B_{\\mathcal{L}} \\):\n\nf(\\langle M, x \\rangle) = \\langle N \\rangle\ngdzie:\n- \\( N(y) \\):\n  \\text{if } M(x) \\text{ akceptuje:} \\\\\n  \\quad \\text{if } M_{\\mathcal{L}}(y) \\text{ akceptuje} \\\\\n  \\quad \\text{accept} \\\\\n  \\quad \\text{reject}\n- Jeśli \\( M(x) \\text{ akceptuje} \\), to \\( N \\) zadaje się jak \\( M_{\\mathcal{L}} \\)\n  \\langle M, x \\rangle \\in H \\quad \\text{L(N) = L(M) = L'} \\quad \\langle N \\rangle \\in B_{\\mathcal{L}}\n- Jeśli \\( M(x) \\text{ nie akceptuje} \\), to \\( L(N) = \\emptyset \\)\n  \\langle N \\rangle \\notin B_{\\mathcal{L}}"
+  },
+  {
+    "file": "frame_002184_t04368.jpg",
+    "timestamp": 4368.0,
+    "text": "A co jeśli $\\emptyset \\in \\mathcal{L}$?\n\nUdowodnij twierdzenie $\\mathcal{L}' = \\text{RE} / \\mathcal{L}$\n\nNa podstawie poprzedniego rozumowania:\n$\\emptyset \\notin \\mathcal{L}'$\n\nwięc:\n$B_{\\mathcal{L}'} \\notin \\text{R}$"
+  },
+  {
+    "file": "frame_002213_t04426.jpg",
+    "timestamp": 4426.0,
+    "text": "A co jeśli $\\emptyset \\in \\mathcal{L}$?\n\nUdowodnij twierdzenie $\\mathcal{L}' = \\text{RE} / \\mathcal{L}$\n\nNa podstawie poprzedniego rozumowania:\n$\\emptyset \\notin \\mathcal{L}'$\n\nwięc:\n$B_{\\mathcal{L}'} \\notin \\text{R}$\n\nAle:\n$B_{\\mathcal{L}'} = \\left\\{ \\langle M \\rangle \\mid L(M) \\notin \\mathcal{L} \\right\\}$\n\n$= \\overline{B_{\\mathcal{L}}}$"
+  },
+  {
+    "file": "frame_002256_t04512.jpg",
+    "timestamp": 4512.0,
+    "text": "A co jeśli $\\emptyset \\in \\mathcal{L}$?\n\nUdowodnij twierdzenie $\\mathcal{L}' = \\text{RE} / \\mathcal{L}$\n\nNa podstawie poprzedniego rozumowania:\n$\\emptyset \\notin \\mathcal{L}'$\n\nwięc:\n$B_{\\mathcal{L}'} \\notin \\text{R}$\n\nAle:\n$B_{\\mathcal{L}'} = \\{ \\langle M \\rangle \\mid L(M) \\notin \\mathcal{L} \\}$\n\n$= \\overline{B_{\\mathcal{L}}}$\n\nAle jeśli $X \\in \\text{R}$ to $\\overline{X} \\in \\text{R}$, czyli $X \\notin \\text{R}$ to $\\overline{X} \\notin \\text{R}$"
+  },
+  {
+    "file": "frame_002291_t04582.jpg",
+    "timestamp": 4582.0,
+    "text": "A co jeśli $\\emptyset \\in \\mathcal{L}$?\n\nUdowodnij twierdzenie $\\mathcal{L}' = \\text{RE} / \\mathcal{L}$\n\nNa podstawie poprzedniego rozumowania:\n$\\emptyset \\notin \\mathcal{L}'$\n\nwięc:\n$B_{\\mathcal{L}'} \\notin \\text{R}$\n\nAle:\n$B_{\\mathcal{L}'} = \\{ \\langle M \\rangle \\mid L(M) \\notin \\mathcal{L} \\}$\n\n$\\overline{B_{\\mathcal{L}'} =}$\n\nAle jeśli $X \\in \\text{R}$ to $\\overline{X} \\in \\text{R}$, czyli $X \\notin \\text{R}$ to $\\overline{X} \\notin \\text{R}$"
+  },
+  {
+    "file": "frame_002300_t04600.jpg",
+    "timestamp": 4600.0,
+    "text": "Nie ma żadnych tekstów, formuł matematycznych ani kodu na tej stronie."
+  },
+  {
+    "file": "frame_002304_t04608.jpg",
+    "timestamp": 4608.0,
+    "text": "Tryb precyzyjny\n\n\\[\n\\text{E}\n\\]\n\n\\[\n\\text{A}\n\\]"
+  },
+  {
+    "file": "frame_002329_t04658.jpg",
+    "timestamp": 4658.0,
+    "text": "Tryb precyzyjny\n\n\\[\n\\begin{aligned}\n& \\Sigma^* \\\\\n& A\n\\end{aligned}\n\\]\n\n\\[\n\\begin{aligned}\n& \\Sigma^* \\\\\n& A \\\\\n& \\bar{A}\n\\end{aligned}\n\\]\n\n\\[\n\\begin{aligned}\n& RE \\\\\n& \\text{coRE} = \\{ \\bar{L} \\mid L \\in RE \\}\n\\end{aligned}\n\\]"
+  },
+  {
+    "file": "frame_002372_t04744.jpg",
+    "timestamp": 4744.0,
+    "text": "A co jeśli $\\emptyset \\in \\mathcal{L}$?\n\nWówczas trzymamy $\\mathcal{L}' = \\text{RE} / \\mathcal{L}$\n\nNa podstawie poprzedniego rozumowania:\n$\\emptyset \\notin \\mathcal{L}'$\n\nwięc:\n$B_{\\mathcal{L}'} \\notin \\text{R}$\n\nAle:\n$B_{\\mathcal{L}'} = \\{ \\langle M \\rangle \\mid L(M) \\notin \\mathcal{L} \\}$\n\n$\\overline{B_{\\mathcal{L}'} =}$\n\nAle jeśli $X \\in \\text{R}$ to $\\overline{X} \\in \\text{R}$, czyli $X \\notin \\text{R}$ to $\\overline{X} \\notin \\text{R}$"
+  },
+  {
+    "file": "frame_002373_t04746.jpg",
+    "timestamp": 4746.0,
+    "text": "A co jeśli $\\emptyset \\in \\mathcal{L}$?\n\nWówczas trzymamy $\\mathcal{L}' = \\text{RE} / \\mathcal{L}$\n\nNa podstawie poprzedniego rozumowania:\n$\\emptyset \\notin \\mathcal{L}'$\n\nwięc:\n$B_{\\mathcal{L}'} \\notin \\text{R}$\n\nAle:\n$B_{\\mathcal{L}'} = \\{ \\langle M \\rangle \\mid L(M) \\notin \\mathcal{L} \\}$\n\n$\\overline{B_{\\mathcal{L}'} =}$\n\nAle jeśli $X \\in \\text{R}$ to $\\overline{X} \\in \\text{R}$, czyli $X \\notin \\text{R}$ to $\\overline{X} \\notin \\text{R}$"
+  },
+  {
+    "file": "frame_002374_t04748.jpg",
+    "timestamp": 4748.0,
+    "text": "Tu. Rice'a\n\n- Ułamki języków, \\( \\mathcal{L} \\subseteq \\text{RE} \\)\n- Jeśli \\( \\mathcal{L} \\neq \\emptyset \\) i \\( \\mathcal{L} \\neq \\text{RE} \\) to\n  \\[ B_{\\mathcal{L}} = \\{ \\langle M \\rangle \\mid L(M) \\in \\mathcal{L} \\} \\notin \\text{R} \\]\n\nDowód:\n- Jeśli język ma ułamki \\( \\mathcal{L} \\)\n  \\[ \\mathcal{L} \\neq \\emptyset \\]\n  \\[ \\mathcal{L} \\neq \\text{RE} \\]\n  \\[ \\text{Nie każdy język z RE ma ułamki } \\mathcal{L} \\]\n  \\[ \\text{Język pusty nie ma ułamki } \\mathcal{L} \\]\n\nZakładamy, że\n- \\( \\text{L'ER} \\): \\( L' \\in \\mathcal{L} \\) i \\( M_{L'} \\) akceptuje \\( L' \\)\n\nPamiętamy, że\n- \\( H = \\{ \\langle n, x \\rangle \\mid M(x) \\) akceptuje \\(\\} \\notin \\text{R} \\)\n\nPokazujemy, że\n- \\( H \\leq_m B_{\\mathcal{L}} \\)\n\nTworzymy redukcję z \\( H \\) do \\( B_{\\mathcal{L}} \\):\n\\[ f(\\langle M, x \\rangle) = \\langle N \\rangle \\]\ngdzie:\n- \\( N(y) \\):\n  - Jeśli \\( M(x) \\) akceptuje:\n    - Jeśli \\( M_{L'}(y) \\) akceptuje:\n      - Akceptuj\n    - Odrzuć\n\nJeśli \\( M(x) \\) akceptuje, to \\( N \\) zadaje się jak \\( M_{L'} \\):\n- Jeśli \\( \\langle M, x \\rangle \\in H \\):\n  - \\( L(N) = L(M_{L'}) = L' \\)\n  - \\( \\langle N \\rangle \\in B_{\\mathcal{L}} \\)\n\nJeśli \\( M(x) \\) nie akceptuje, to \\( L(N) = \\emptyset \\):\n- \\( \\langle N \\rangle \\notin B_{\\mathcal{L}} \\)"
+  },
+  {
+    "file": "frame_002375_t04750.jpg",
+    "timestamp": 4750.0,
+    "text": "Powyżej\n\nA = {<M> | M uruchomiona z pustym wejściem akceptuje}\n\nB = {<M> | L(M) = Σ*}\n\nPolaiemy, że A ≤m B. W tym celu trwamymy funkcję f: f(<M>) = <N>\n\ngdzie:\n\nN(x):\n- zmazuje tąsię wejściową\n- wykonyuje obliczenia takie jak M\n- jeśli M akceptuje, to akceptuje, jeśli odmawia to odmawia\n\nJeśli <M> ∈ A to L(f(<M>)) = L(N) = Σ*\n\nf(<M>) ∈ B\n\nJeśli <M> ∉ A to L(f(<M>)) = L(N) = ∅\n\nf(<M>) ∉ B"
+  },
+  {
+    "file": "frame_002391_t04782.jpg",
+    "timestamp": 4782.0,
+    "text": "Powyżej\n\nA = {<M> | M uruchomiona z pustym wejściem akceptuje}\n\nB = {<M> | L(M) = Σ*}\n\nPolujemy, że A ≤m B. W tym celu trwamymy funkcję f:\nf(<M>) = <N>\n\ngdzie:\nN(x):\n- zmaz tajnego wejścia\n- wykonyj obliczenia tak jak M\n- jeśli M akceptuje, to akceptuj, jeśli odmawia to odmawia\n\nJeśli <M> ∈ A to L(f(<M>)) = L(N) = Σ*\nf(<M>) ∈ B\n\nJeśli <M> ∉ A to L(f(<M>)) = L(N) = ∅\nf(<M>) ∉ B"
+  },
+  {
+    "file": "frame_002392_t04784.jpg",
+    "timestamp": 4784.0,
+    "text": "Powyżej\n\nA = {<M> | M uruchomiona z pustym wejściem akceptuje}\n\nB = {<M> | L(M) = Σ*}\n\nPolujemy, że A ≤m B. W tym celu trwamymy funkcję f:\nf(<M>) = <N>\n\ngdzie:\nN(x):\n- zmaz tajnego wejścia\n- wykonyj obliczenia tak jak M\n- jeśli M akceptuje, to akceptuj, jeśli odmawia to odmawia\n\nJeśli <M> ∈ A to L(f(<M>)) = L(N) = Σ*\nf(<M>) ∈ B\n\nJeśli <M> ∉ A to L(f(<M>)) = L(N) = ∅\nf(<M>) ∉ B"
+  },
+  {
+    "file": "frame_002393_t04786.jpg",
+    "timestamp": 4786.0,
+    "text": "Tu\nA, B, C - języka\nA ≤ₘ B\nB ≤ₘ C\n⇒ A ≤ₘ C\n\nDowód\nf_AB - funkcja odwzorowująca redukcję A do B\nf_BC - redukcja B do C\nSzukamy: f_AC\n\nDefiniujemy:\nf_AC(x) = f_BC(f_AB(x))\n\nx ∈ A ⇔ f_AB(x) ∈ B ⇔ f_BC(f_AB(x)) ∈ C\n\ntu\nJeśli A ≤ₘ B oraz B ∈ RE to A ∈ RE\n\nDowód\nf - funkcja redukująca A do B\nM_B - maszyna rozstrzygająca o B\n\nTwierdzenie M_A(x):\ny = f(x)\nif M_B(y) akceptuje:\n    accept\nif M_B(y) odrzuca:\n    reject\n\nM_A rozstrzyga o A.\n\ntu\nJeśli A ≤ₘ B oraz B ∈ RE to A ∈ RE"
+  },
+  {
+    "file": "frame_002403_t04806.jpg",
+    "timestamp": 4806.0,
+    "text": "### Slide Content in Polish\n\n#### Tw. Rice'a\n\n- **L - utworność języków, L ⊆ RE**\n- Jeśli L ≠ ∅ i L ≠ RE to\n  - B_L = {⟨M⟩ | L(M) ∈ L} ∉ R\n\n#### Dowód\n\n- Jeśli język ma utworność L\n  - Jeśli język z RE ma utworność L\n    - w szczególności\n  - Zakładamy że\n    - L' ∈ RE: L' ∈ L i M_L' akceptuje L'\n  - Pamiętamy, że\n    - H = {⟨M, x⟩ | M(x) akceptuje} ∉ R\n  - Pokazujemy, że\n    - H ≤_m B_L\n\n#### Twierdzenie redukcji z H do B_L:\n\n- f(⟨M, x⟩) = ⟨N⟩\n  - gdzie:\n    - N(y):\n      - if M(x) akceptuje:\n        - if M_L(y) akceptuje:\n          - accept\n        - reject\n  - Jeśli M(x) akceptuje, to N zadaje się jak M_L'\n    - ⟨M, x⟩ ∈ H\n      - L(N) = L(M_L) = L'\n      - ⟨N⟩ ∈ B_L\n  - Jeśli M(x) nie akceptuje to L(N) = ∅\n    - ⟨N⟩ ∉ B_L"
+  },
+  {
+    "file": "frame_002408_t04816.jpg",
+    "timestamp": 4816.0,
+    "text": "Slajd jest pusty."
+  },
+  {
+    "file": "frame_002419_t04838.jpg",
+    "timestamp": 4838.0,
+    "text": "Tryb precyzyjny\n\n\\[\n\\text{RE}\n\\]\n\n\\[\n\\text{cORE} = \\{ \\overline{L} \\mid L \\in \\text{RE} \\}\n\\]\n\nJęzyk A jest trudniejszy od B jeśli \\( A \\leq_m B \\)."
+  },
+  {
+    "file": "frame_002478_t04956.jpg",
+    "timestamp": 4956.0,
+    "text": "### Slide Content:\n\n#### Diagrams:\n1. \n   - **Diagram 1:** \n     - A rectangle labeled as \\( \\Sigma^* \\) with a smaller circle inside labeled as \\( A \\).\n     - A rectangle labeled as \\( \\Sigma^* \\) with a smaller circle inside labeled as \\( \\overline{A} \\).\n\n2. \n   - **Diagram 2:** \n     - Two overlapping circles labeled as \"RE\" and \"CORE\". The intersection is labeled as \"RE-CORE\". The circles are divided into sections labeled as \"RE-TOP\" and \"CORE-CORE\".\n\n#### Text:\n- **Formulas:**\n  \\[\n  \\text{RE} \\quad \\text{core} = \\{ \\overline{L} \\mid L \\in \\text{RE} \\}\n  \\]\n\n- **Polish Text:**\n  - \"Język A jest trudniejszy od B jeśli A \\(\\leq_m\\) B i nie prawda, że B \\(\\leq_m\\) A.\"\n\n#### Transcription:\n- **Diagram 1:**\n  - A rectangle labeled as \\( \\Sigma^* \\) with a smaller circle inside labeled as \\( A \\).\n  - A rectangle labeled as \\( \\Sigma^* \\) with a smaller circle inside labeled as \\( \\overline{A} \\).\n\n- **Diagram 2:**\n  - Two overlapping circles labeled as \"RE\" and \"CORE\". The intersection is labeled as \"RE-CORE\". The circles are divided into sections labeled as \"RE-TOP\" and \"CORE-CORE\".\n\n- **Formulas:**\n  \\[\n  \\text{RE} \\quad \\text{core} = \\{ \\overline{L} \\mid L \\in \\text{RE} \\}\n  \\]\n\n- **Polish Text:**\n  - \"Język A jest trudniejszy od B jeśli A \\(\\leq_m\\) B i nie prawda, że B \\(\\leq_m\\) A.\""
+  },
+  {
+    "file": "frame_002495_t04990.jpg",
+    "timestamp": 4990.0,
+    "text": "Tu, Rica'a\n\n- Ułamki języków, \\( \\mathcal{L} \\subseteq \\text{RE} \\)\n- Jeśli \\( \\mathcal{L} \\neq \\emptyset \\) i \\( \\mathcal{L} \\neq \\text{RE} \\) to\n  \\[ B_{\\mathcal{L}} = \\{ \\langle M \\rangle \\mid L(M) \\in \\mathcal{L} \\} \\notin \\text{R} \\]\n\nDowód:\n- Jeśli język ma ułamki \\( \\mathcal{L} \\)\n- Zakładamy że \\( \\mathcal{L} \\neq \\emptyset \\), \\( \\mathcal{L} \\neq \\text{RE} \\)\n- Jeśli język z RE ma ułamki \\( \\mathcal{L} \\) w sprzeczności\n- L'ER: \\( L' \\in \\mathcal{L} \\) i \\( M_{L'} \\) akceptuje \\( L' \\)\n\nPamiętamy, że\n\\[ H = \\{ \\langle n, x \\rangle \\mid M(x) \\text{ akceptuje} \\} \\notin \\text{R} \\]\n\nPokazujemy, że\n\\[ H \\leq_m B_{\\mathcal{L}} \\]\n\nTrwamy redukcji z H do \\( B_{\\mathcal{L}} \\):\n\\[ f(\\langle M, x \\rangle) = \\langle N \\rangle \\]\ngdzie:\n- \\( N(y) \\):\n  - Jeśli \\( M(x) \\) akceptuje:\n    - Jeśli \\( M_{L'}(y) \\) akceptuje\n      - Akceptuj\n    - Odrzuć\n\nJeśli \\( M(x) \\) akceptuje, to \\( N \\) zadaje się jak \\( M_{L'} \\):\n- Jeśli \\( \\langle M, x \\rangle \\in H \\)\n  - \\( L(N) = L(M_{L'}) = L' \\)\n  - \\( \\langle N \\rangle \\in B_{\\mathcal{L}} \\)\n\nJeśli \\( M(x) \\) nie akceptuje to \\( L(N) = \\emptyset \\)\n- \\( \\langle N \\rangle \\notin B_{\\mathcal{L}} \\)"
+  },
+  {
+    "file": "frame_002496_t04992.jpg",
+    "timestamp": 4992.0,
+    "text": "Tu, Rica'a\n\n$\\alpha$ - utworność języków, $\\alpha \\subseteq$ RE\n\nJeli $\\alpha \\neq \\emptyset$ i $\\alpha \\neq$ RE to\n\n$B_{\\alpha} = \\{ \\langle M \\rangle | L(M) \\in \\alpha \\} \\notin R$\n\nDowód\n\n$\\alpha \\neq \\emptyset$, $\\alpha \\neq$ RE\n\nZakładamy że $\\emptyset \\notin \\alpha$ [jazyk pusty nie ma utworności $\\alpha$]\n\nPamiętamy, że\n\n$H = \\{ \\langle n, x \\rangle | M(x) \\text{ akceptuje} \\} \\notin R$\n\nPokazujemy, że\n\n$H \\leqslant_m B_{\\alpha}$\n\nTrwamy redukcję z H do $B_{\\alpha}$:\n\n$f(\\langle M, x \\rangle) = \\langle N \\rangle$\n\ngdzie:\n\n$N(y)$:\n\nif $M(x)$ akceptuje:\n    if $M_{\\alpha}(y)$ akceptuje\n        accept\n    reject\n\nJeli $M(x)$ akceptuje, to $N$ zadaje się jak $M_{\\alpha}$\n\n$\\langle M, x \\rangle \\in H$\n\n$L(N) = L(M_{\\alpha}) = L'$\n\n$\\langle N \\rangle \\in B_{\\alpha}$\n\nJeli $M(x)$ nie akceptuje to $L(N) = \\emptyset$\n\n$\\langle N \\rangle \\notin B_{\\alpha}$"
+  },
+  {
+    "file": "frame_002498_t04996.jpg",
+    "timestamp": 4996.0,
+    "text": "### Slide Content:\n\n#### Diagrams:\n1. \n   - A rectangle labeled with `Σ*` and a circle labeled `A` inside it.\n   - Another rectangle labeled with `Σ*` and a circle labeled `A` inside it, with a line through the circle indicating the complement of `A`.\n\n2. \n   - Two overlapping circles labeled `RE` and `CORE`. The intersection is labeled `RE-CORE`. The circles are divided into sections labeled `RE-TOUN` and `RE-CORE`.\n\n#### Text:\n- `RE`\n- `CORE = {L | L ∈ RE}`\n- Języki A jest trudniejszy od B jeśli A ≤m B i nie prawda, że B ≤m A.\n\n### Transcription:\n\n#### Diagrams:\n1. \n   - A rectangle labeled with `Σ*` and a circle labeled `A` inside it.\n   - Another rectangle labeled with `Σ*` and a circle labeled `A` inside it, with a line through the circle indicating the complement of `A`.\n\n2. \n   - Two overlapping circles labeled `RE` and `CORE`. The intersection is labeled `RE-CORE`. The circles are divided into sections labeled `RE-TOUN` and `RE-CORE`.\n\n#### Text:\n- `RE`\n- `CORE = {L | L ∈ RE}`\n- Języki A jest trudniejszy od B jeśli A ≤m B i nie prawda, że B ≤m A."
+  },
+  {
+    "file": "frame_002535_t05070.jpg",
+    "timestamp": 5070.0,
+    "text": "### Slide Content\n\n#### Diagrams:\n1. **Left Diagram:**\n   - A rectangle labeled \\( \\Sigma^* \\) with a smaller circle inside it labeled \\( A \\).\n   - Another rectangle labeled \\( \\Sigma^* \\) with a smaller circle inside it labeled \\( \\overline{A} \\).\n\n2. **Right Diagram:**\n   - Two overlapping circles labeled \"RE\" and \"CORE\". The intersection is labeled \"RE-CORE\". The circles are divided into sections labeled \"RE-TOUNS\" and \"CORE-TOUNS\".\n\n#### Text:\n- **RE:**\n  \\[\n  \\text{core} = \\{ \\overline{L} \\mid L \\in \\text{RE} \\}\n  \\]\n\n- **Język A jest trudniejszy od B jeśli A \\(\\leq_m\\) B i nie prawda, że B \\(\\leq_m\\) A.**\n\n- **A = \\{ \\langle M \\rangle \\mid \\varepsilon \\in L(M) \\}**\n- **B = \\{ \\langle M \\rangle \\mid L(M) = \\Sigma^* \\}**\n- **A \\(\\leq_m\\) B**"
+  },
+  {
+    "file": "frame_002536_t05072.jpg",
+    "timestamp": 5072.0,
+    "text": "### Slide Content\n\n#### Diagrams:\n1. \n   ```\n   \\begin{tikzpicture}\n   \\draw (0,0) rectangle (2,1.5) node[midway] {$\\Sigma^*$};\n   \\draw[fill=gray!20] (1.5,0.75) circle (0.5) node {$A$};\n   \\end{tikzpicture}\n   ```\n\n2. \n   ```\n   \\begin{tikzpicture}\n   \\draw (0,0) rectangle (2,1.5) node[midway] {$\\Sigma^*$};\n   \\draw[fill=gray!20] (1.5,0.75) circle (0.5) node {$\\overline{A}$};\n   \\end{tikzpicture}\n\n#### Text:\n- RE\n- $\\text{core} = \\{ \\overline{L} \\mid L \\in \\text{RE} \\}$\n- Jeżeli $A$ jest trudniejszy od $B$ jeśli $A \\leq_m B$ i nie prawda, że $B \\leq_m A$.\n- $A = \\{ \\langle M \\rangle \\mid \\varepsilon \\in L(M) \\}$\n- $B = \\{ \\langle M \\rangle \\mid L(M) = \\Sigma^* \\}$\n- $A \\leq_m B$"
+  },
+  {
+    "file": "frame_002557_t05114.jpg",
+    "timestamp": 5114.0,
+    "text": "Tu. Rica'a\n\n- Ułamki języków, \\( \\mathcal{L} \\subseteq \\text{RE} \\)\n- Jeśli \\( \\mathcal{L} \\neq \\emptyset \\) i \\( \\mathcal{L} \\neq \\text{RE} \\) to\n  \\[ B_{\\mathcal{L}} = \\{ \\langle M \\rangle \\mid L(M) \\in \\mathcal{L} \\} \\notin \\text{R} \\]\n\nDowód:\n- Jeśli język ma ułamki \\( \\mathcal{L} \\)\n- Zakładamy że \\( \\mathcal{L} \\neq \\emptyset \\), \\( \\mathcal{L} \\neq \\text{RE} \\)\n- Jeśli język z RE ma ułamki \\( \\mathcal{L} \\) w szczególności\n  \\[ \\emptyset \\notin \\mathcal{L} \\]\n  [Język pusty nie ma ułamków \\( \\mathcal{L} \\)]\n\nPamiętamy, że\n\\[ H = \\{ \\langle n, x \\rangle \\mid M(x) \\text{ akceptuje} \\} \\notin \\text{R} \\]\n\nPokazujemy, że\n\\[ H \\leq_m B_{\\mathcal{L}} \\]\n\nTworzymy redukcję z H do \\( B_{\\mathcal{L}} \\):\n\\[ f(\\langle M, x \\rangle) = \\langle N \\rangle \\]\ngdzie:\n- \\( N(y) \\):\n  - Jeśli \\( M(x) \\) akceptuje:\n    - Jeśli \\( M_{\\mathcal{L}}(y) \\) akceptuje\n      - Akceptuj\n    - Odrzuć\n  - Jeśli \\( M(x) \\) nie akceptuje\n    - Jeśli \\( M_{\\mathcal{L}}(y) \\) akceptuje\n      - Jeśli \\( L(N) = L(M_{\\mathcal{L}}) = L' \\)\n        - Akceptuj\n        - Jeśli \\( \\langle N \\rangle \\in B_{\\mathcal{L}} \\)\n          - Jeśli \\( L(N) = \\emptyset \\)\n            - Odrzuć\n            - Jeśli \\( \\langle N \\rangle \\notin B_{\\mathcal{L}} \\)\n\nNieczytelne"
+  },
+  {
+    "file": "frame_002561_t05122.jpg",
+    "timestamp": 5122.0,
+    "text": "### Slide Content:\n\n#### Diagrams:\n1. \n   - A rectangle labeled with `Σ*` and a circle inside it labeled `A`.\n   - Another rectangle labeled with `Σ*` and a circle inside it labeled `A` with a line through it, indicating the complement of `A`.\n\n2. \n   - Two overlapping circles labeled `RE` and `core`.\n   - The intersection of the two circles is labeled `RE∩core`.\n   - The union of the two circles is labeled `RE∪core`.\n\n#### Text:\n- `RE`\n- `core = {L | L ∈ RE}`\n- `Język A jest trudniejszy od B jeśli A ≤m B i nie prawda, że B ≤m A.`\n- `A = {<M> | ε ∈ L(M)}`\n- `B = {<M> | L(M) = Σ*}`\n\n#### Formulas:\n- `RE`\n- `core = {L | L ∈ RE}`\n- `Język A jest trudniejszy od B jeśli A ≤m B i nie prawda, że B ≤m A.`\n- `A = {<M> | ε ∈ L(M)}`\n- `B = {<M> | L(M) = Σ*}`"
+  },
+  {
+    "file": "frame_002570_t05140.jpg",
+    "timestamp": 5140.0,
+    "text": "Slajd jest pusty."
+  },
+  {
+    "file": "frame_002576_t05152.jpg",
+    "timestamp": 5152.0,
+    "text": "### Slide Content\n\n#### Diagrams:\n1. **Left Diagram:**\n   - A rectangle labeled \\( \\Sigma^* \\) with a circle labeled \\( A \\) inside it.\n   - Another rectangle labeled \\( \\Sigma^* \\) with a circle labeled \\( \\overline{A} \\) inside it.\n\n2. **Right Diagram:**\n   - Two overlapping circles labeled \\( RE \\) and \\( CORE \\). The intersection is labeled \\( RE \\cap CORE \\).\n\n#### Text and Formulas:\n1. **Text:**\n   - RE\n   - \\( \\text{core} = \\{ \\overline{L} \\mid L \\in \\text{RE} \\} \\)\n   - Język \\( A \\) jest trudniejszy od \\( B \\) jeśli \\( A \\leq_m B \\) i nie prawda, że \\( B \\leq_m A \\).\n\n2. **Formulas:**\n   - \\( A = \\{ \\langle M \\rangle \\mid \\varepsilon \\in L(M) \\} \\)\n   - \\( B = \\{ \\langle M \\rangle \\mid L(M) = \\Sigma^* \\} \\)\n   - \\( A \\leq_m B \\)\n   - \\( A = \\{ \\langle M \\rangle \\mid \\exists k \\in \\mathbb{N} \\left[ M(\\varepsilon) \\text{ akceptuje } k \\text{ kroków} \\right] \\} \\)\n\n#### Notes:\n- The text and formulas are in Polish.\n- The diagrams are simple and represent sets and languages in the context of computational theory."
+  },
+  {
+    "file": "frame_002585_t05170.jpg",
+    "timestamp": 5170.0,
+    "text": "Slajd zawiera następujące notatki:\n\nTryb precyzyjny\n\nWymiary od B jeśli A ≤m B i nie prawda, i.e. B ≤m A.\n\nL(M) = Σ*\n\nA = {<M> | (∃k ∈ N) [M(ε) akc]\n\nB = {<M> | (∀x ∈ Σ*) (∃k ∈ N)}"
+  },
+  {
+    "file": "frame_002589_t05178.jpg",
+    "timestamp": 5178.0,
+    "text": "### Slide Content:\n\n#### Diagrams:\n1. \n   ```\n   ε*\n   A\n   ```\n\n2. \n   ```\n   ε*\n   A\n\n#### Text:\n- RE\n- cORE = {L | L ∈ RE}\n- Jeżeli A jest trudniejszy od B jeśli A ≤m B i nie prawda, że B ≤m A.\n- A = {⟨M⟩ | ε ∈ L(M)}\n- B = {⟨M⟩ | L(M) = ε*}\n- A ≤m B\n  - A = {⟨M⟩ | (∃k ∈ N) [M(ε) akc. w k krokach]}\n  - B = {⟨M⟩ | (∀x ∈ ε*) (∃k ∈ N) [N(x) akc. w]\n\n#### Mathematical Formulas:\n- RE\n- cORE = {L | L ∈ RE}\n- Jeżeli A jest trudniejszy od B jeśli A ≤m B i nie prawda, że B ≤m A.\n- A = {⟨M⟩ | ε ∈ L(M)}\n- B = {⟨M⟩ | L(M) = ε*}\n- A ≤m B\n  - A = {⟨M⟩ | (∃k ∈ N) [M(ε) akc. w k krokach]}\n  - B = {⟨M⟩ | (∀x ∈ ε*) (∃k ∈ N) [N(x) akc. w]"
+  },
+  {
+    "file": "frame_002598_t05196.jpg",
+    "timestamp": 5196.0,
+    "text": "### Slide Content:\n\n#### Diagrams:\n1. **Left Diagram:**\n   - A rectangle labeled \\( \\Sigma^* \\) with a circle labeled \\( A \\) inside it.\n   - Another rectangle labeled \\( \\Sigma^* \\) with a circle labeled \\( \\overline{A} \\) inside it.\n\n2. **Right Diagram:**\n   - Two overlapping circles labeled \"RE\" and \"CORE\". The intersection is labeled \"RE-CORE\".\n\n#### Text:\n- **RE:**\n  \\[\n  \\text{RE} = \\{ \\overline{L} \\mid L \\in \\text{RE} \\}\n  \\]\n- **CORE:**\n  \\[\n  \\text{CORE} = \\{ \\overline{L} \\mid L \\in \\text{RE} \\}\n  \\]\n- **Język A jest trudniejszy od B jeśli A ≤_m B i nie prawda, że B ≤_m A.**\n  - A = \\{ \\langle M \\rangle \\mid \\varepsilon \\in L(M) \\}\n  - B = \\{ \\langle M \\rangle \\mid L(M) = \\Sigma^* \\}\n  - A ≤_m B\n  - A = \\{ \\langle M \\rangle \\mid (\\exists k \\in \\mathbb{N}) \\left[ M(\\varepsilon) \\text{ akc. w } k \\text{ krokach} \\right] \\}\n  - B = \\{ \\langle M \\rangle \\mid (\\forall x \\in \\Sigma^*) (\\exists k \\in \\mathbb{N}) \\left[ M(x) \\text{ akc. w } k \\text{ krokach} \\right] \\}"
+  },
+  {
+    "file": "frame_002663_t05326.jpg",
+    "timestamp": 5326.0,
+    "text": "### Slide Content\n\n#### Diagrams:\n1. \n   ```\n   \\begin{tikzpicture}\n   \\node[draw, rectangle] (A) at (0,0) {A};\n   \\node[draw, rectangle] (B) at (2,0) {A};\n   \\end{tikzpicture}\n   ```\n\n2. \n   ```\n   \\begin{tikzpicture}\n   \\node[draw, rectangle] (A) at (0,0) {A};\n   \\node[draw, rectangle] (B) at (2,0) {A};\n   \\end{tikzpicture}\n\n#### Text:\n- RE\n- core = {L | L ∈ RE}\n- Jeżeli A jest [nieczytelne] od B jeśli A ≤m B i nie prawda, że B ≤m A.\n- A = {⟨M⟩ | ε ∈ L(M)}\n- B = {⟨M⟩ | L(M) = Σ*}\n- A ≤m B\n- A = {⟨M⟩ | (∃k ∈ N) [M(ε) akc. w k krokach]}\n- B = {⟨M⟩ | (∀x ∈ Σ*) (∃k ∈ N) [N(x) akc. w k krokach]}\n- A ≤m B, B ∉m A"
+  }
+]

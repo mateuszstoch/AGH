@@ -1,0 +1,46 @@
+{
+  "terms": [
+    {
+      "term": "Maszyna Turinga z drukarką",
+      "definition": "Maszyna dwutaśmowa, która ma taśmę roboczą i taśmę drukarki. Taśma drukarki może zawierać słowa z alfabetu wejściowego, ale nie może zawierać blanka. Stan wyliczenia $q_E$ pozwala na zapisanie słowa na taśmie drukarki."
+    },
+    {
+      "term": "Enumerator",
+      "definition": "Maszyna Turinga z dwukartą, która wylicza języki z klasy RE. Stan wyliczenia $q_E$ pozwala na zapisanie słowa na taśmie drukarki."
+    },
+    {
+      "term": "RE (rekurencyjnie wyliczalne języki)",
+      "definition": "Klasa języków, które są rozpoznawalne przez maszynę Turinga, która zawsze zatrzymuje się i daje odpowiedź (akceptuje lub odmawia)."
+    },
+    {
+      "term": "coRE (ko-rekurencyjnie wyliczalne języki)",
+      "definition": "Klasa języków, które są dopełnieniami języków z klasy RE. Język $L$ należy do klasy coRE, jeśli jego dopełnienie $L^c$ należy do klasy RE."
+    },
+    {
+      "term": "Twierdzenie o równości R i RE ∩ coRE",
+      "definition": "Twierdzenie stwierdzające, że klasy języków rozstrzygalnych (R) i przecięcia języków z klasy RE i coRE są równe."
+    },
+    {
+      "term": "Uniwersalna maszyna Turinga",
+      "definition": "Maszyna Turinga, która symuluje inną maszynę Turinga na podstawie jej opisu na wejściu. Umożliwia symulację dowolnej maszyny Turinga."
+    },
+    {
+      "term": "Problem stopu",
+      "definition": "Język $H = \\{ \\langle M, x \\rangle \\mid M(x) \\text{ akceptuje} \\}$, który jest nierozstrzygalny, ponieważ nie istnieje maszyna Turinga, która zawsze zatrzymuje się i daje odpowiedź na pytanie, czy maszyna $M$ akceptuje słowo $x$."
+    },
+    {
+      "term": "Metoda diagonalizacji",
+      "definition": "Metoda używana do dowodzenia nierozstrzygalności języków, która polega na konstrukcji języka przekątnej, który nie może należeć do klasy rozstrzygalnych."
+    },
+    {
+      "term": "Twierdzenie o rekursji",
+      "definition": "Twierdzenie stwierdzające, że istnieje maszyna Turinga, która może wypisać swój własny kod źródłowy."
+    },
+    {
+      "term": "Dowód nierozstrzygalności języka H",
+      "definition": "Dowód, który pokazuje, że język $H = \\{ \\langle M, x \\rangle \\mid M(x) \\text{ akceptuje} \\}$ jest nierozstrzygalny, co prowadzi do sprzeczności, jeśli założymy, że język ten należy do klasy rozstrzygalnych."
+    }
+  ],
+  "model": "qwen2.5:7b-instruct",
+  "ts": 1793715757.3137817
+}

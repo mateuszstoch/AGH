@@ -1,0 +1,27 @@
+{
+  "keywords": [
+    "własność językowa",
+    "nierozstrzygalny",
+    "maszyna Turinga",
+    "problem stopu",
+    "redukcja języków",
+    "ułamek języka",
+    "Twierdzenie Rice'a",
+    "RE",
+    "coRE",
+    "trudniejszy język",
+    "redukcja many-one",
+    "ułamki języków"
+  ],
+  "questions": [
+    "Czy język A jest trudniejszy od B jeśli A ≤ₘ B?",
+    "Jakie są kryteria dla ułamków języka w kontekście Twierdzenia Rice'a?",
+    "Czy maszyna Turinga może akceptować wszystkie możliwe wypowiedzi? Jeśli tak, to jak to się nazywa?",
+    "Jakie są przykłady języków nierozstrzygalnych podane w notatkach?",
+    "Czy język pusty może mieć ułamki? Jeśli tak, to jak to się nazywa?",
+    "Jakie są klasy RE i coRE, a jakie języki należą do każdej z nich?"
+  ],
+  "source": "model",
+  "model": "qwen2.5:7b-instruct",
+  "ts": 1793711647.0266619
+}

@@ -1,0 +1,53 @@
+{
+  "chats": [
+    {
+      "id": "1b162afc",
+      "title": "Jakie są najważniejsze definicje?",
+      "created": 1793646388.7357402,
+      "updated": 1793646418.6928287,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Jakie są najważniejsze definicje?",
+          "ts": 1793646390.8121552
+        },
+        {
+          "role": "assistant",
+          "content": "Najważniejsze definicje z podanych fragmentów wykładu to:\n\n1. **Enumerator (Maszyna Turinga z dwukartą):**\n   - Definicja: Maszyna dwutaśmowa o nazwie handlowej \"maszyna Turinga z drukarką\", ale formalnie to _enumerator_.\n   - Taśma robocza (taśma wejściowa)\n   - Taśma drukarki (taśma wyjściowa)\n   - Brak stanu akceptującego/koncowego\n   - Stan wyliczenia: \\( q_E \\)\n   - Na drugiej taśmie można wytyczone zapisywać symbole z alfabetu \\(\\Sigma\\) lub nieprzerwane głowice\n   - Gdy enumerator uchodzi do stanu wyliczenia:\n     - Zatrzymuje drugą taśmę, zapisując pierwsze słowo z \\(\\Sigma^*\\)\n     - Druga taśma jest marana, a głowica wraca na początek\n\n2. **Język \\( L(E) \\):**\n   - Definicja: Zbiór słów wyliczanych przez enumeratora \\( E \\) uruchomiony na pustym wejściu, czyli \\( L(E) \\).\n\n3. **Język \\( H \\):**\n   - Definicja: Język stopu, który jest zdefiniowany jako:\n     \\[\n     H = \\{ \\langle M, x \\rangle \\mid M(x) \\text{ akceptuje} \\}\n     \\]\n\n4. **Uniwersalna maszyna Turinga:**\n   - Definicja: Maszyna Turinga, która symuluje inną maszynę Turinga otrzymując jej opis na wejściu.\n   - Kodowanie: \\(\\langle M \\rangle = \\langle \\Gamma \\rangle \\# \\langle Q \\rangle \\# \\langle \\delta \\rangle \\# \\#\\)\n\n5. **Klasa języków rozstrzygalnych (R), rekurencyjnie wyliczalnych (RE) i ko-rekurencyjnie wyliczalnych (coRE):**\n   - Definicje własności:\n     - \\( A, B \\in RE \\Rightarrow A \\cup B \\in RE \\)\n     - \\( A, B \\in RE \\Rightarrow A \\cap B \\in RE \\)\n     - \\( A, B \\in RE \\Rightarrow AB \\in RE \\)\n     - \\( A^* \\in RE \\)\n     - \\( A \\in R \\Rightarrow \\overline{A} \\in R \\)\n     - \\(\\frac{tu}{R} = RE \\cap coRE\\)\n\n6. **Problem stopu:**\n   - Definicja języka \\( H \\):\n     \\[\n     H = \\{ \\langle M, x \\rangle \\mid M(x) \\text{ akceptuje} \\}\n     \\]\n\n7. **Twierdzenie o rekursji:**\n   - Istnieje maszyna Turinga, która uruchomiona z pustym wejściem wypisuje swój własny kod źródłowy.\n\n8. **Metoda diagonalizacji:**\n   - Definicja języka przekątnej:\n     \\[\n     L = \\{ \\langle M \\rangle \\mid M \\text{ nie akceptuje } \\langle M \\rangle \\}\n     \\]\n   - Definicja języka dopełnienia przekątnej:\n     \\[\n     \\overline{L} = \\{ \\langle M \\rangle \\mid M \\text{ akceptuje } \\langle M \\rangle \\}\n     \\]\n\nTe definicje są kluczowe, ponieważ opisują podstawowe pojęcia i twierdzenia teoretyczne komputeryzacji.",
+          "ts": 1793646418.690606,
+          "sources": [
+            {
+              "kind": "notes",
+              "label": "Notatki (całość)"
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 00:40:59",
+              "t": 2459.53
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 00:59:09",
+              "t": 3549.48
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 01:19:03",
+              "t": 4743.66
+            },
+            {
+              "kind": "board",
+              "label": "Tablica 00:17:20",
+              "t": 1040.0
+            }
+          ],
+          "model": "qwen2.5:7b-instruct"
+        }
+      ],
+      "summary": "",
+      "summarized_upto": 0,
+      "model": "qwen2.5:7b-instruct",
+      "auto_title": true
+    }
+  ]
+}

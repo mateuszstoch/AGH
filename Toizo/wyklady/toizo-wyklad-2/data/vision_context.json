@@ -1,0 +1,652 @@
+[
+  {
+    "file": "frame_000013_t00026.jpg",
+    "timestamp": 26.0,
+    "text": "Tryb precyzyjny\n\nTO:ZO\nUyktad 2"
+  },
+  {
+    "file": "frame_000016_t00032.jpg",
+    "timestamp": 32.0,
+    "text": "### Definicja maszyny Turinga M\n\nMaszyna Turinga M to zestaw:\n\\[ M = (\\Sigma, \\Gamma, Q, \\delta, q_s, q_y, q_N, \\square) \\]\n\ngdzie:\n- \\(\\Sigma\\) - alfabet wejściowy (\\(\\square \\notin \\Sigma\\))\n- \\(\\Gamma\\) - alfabet roboczy (\\(\\square \\in \\Gamma\\)), \\(\\Sigma \\subseteq \\Gamma\\)\n- \\(\\square\\) - symbol pusty\n- \\(Q\\) - skończony zbiór stanów (\\(q_s, q_y, q_N \\in Q\\))\n- \\(q_s\\) - stan statyczny\n- \\(q_y\\) - stan akceptujący\n- \\(q_N\\) - stan odrzucający\n- \\(\\delta: (\\Gamma \\times Q) \\rightarrow (\\Gamma \\times Q \\times \\{\\leftarrow, \\rightarrow\\})\\) - funkcja przejścia\n\n### Definicja konfiguracji maszyny Turinga M\n\nKonfiguracja maszyny Turinga M to dowolny napis postaci:\n\\[ \\alpha q \\beta \\quad \\text{gdzie} \\quad \\alpha, \\beta \\in \\Gamma^* \\]\n- \\(|\\beta| \\geq 1\\)\n- \\(q \\in Q\\)\n\nUwaga: Jeśli \\(\\beta\\) jest nieskończonym ciągiem symboli \\(\\square\\), to:\n\n\\[\n\\begin{array}{c}\n\\text{1/011100111} \\\\\n\\text{1 q} \\\\\n\\text{\\(\\alpha\\) \\(\\beta\\)}\n\\end{array}\n\\]\n\nDiagram:\n- \\(\\alpha\\) - wejście\n- \\(\\beta\\) - wyjście\n- \\(q\\) - stan maszyny Turinga"
+  },
+  {
+    "file": "frame_000017_t00034.jpg",
+    "timestamp": 34.0,
+    "text": "### Definicja maszyny Turinga M\n\nMaszyna Turinga M to asemka:\n\\[ M = (\\Sigma, \\Gamma, Q, \\delta, q_s, q_y, q_N, \\square) \\]\n\ngdzie:\n- \\(\\Sigma\\) - alfabet wejściowy (\\(\\square \\notin \\Sigma\\))\n- \\(\\Gamma\\) - alfabet roboczy (\\(\\square \\in \\Gamma\\)), \\(\\Sigma \\subseteq \\Gamma\\)\n- \\(\\square\\) - symbol pusty\n- \\(Q\\) - skończony zbiór stanów (\\(q_s, q_y, q_N \\in Q\\))\n- \\(q_s\\) - stan statyczny\n- \\(q_y\\) - stan akceptujący\n- \\(q_N\\) - stan odrzucający\n- \\(\\delta: (\\Gamma \\times Q) \\rightarrow (\\Gamma \\times Q \\times \\{ \\leftarrow, \\rightarrow \\})\\) - funkcja przejścia\n\n### Definicja konfiguracji maszyny Turinga M\n\nKonfiguracja maszyny Turinga M to dowolny napis postaci:\n\\[ \\alpha q \\beta \\quad \\text{gdzie} \\quad \\alpha, \\beta \\in \\Gamma^* \\]\n- \\(|\\beta| \\geq 1\\)\n- \\(q \\in Q\\)\n\nUwaga: Jeśli za \\(\\beta\\) jest nieskończenie wiele symboli \\(\\square\\), to:\n\n\\[\n\\begin{array}{c}\n\\text{1/011100111} \\\\\n\\hline\n\\text{1/1} \\\\\n\\hline\n\\end{array}\n\\]\n\n\\[\n\\begin{array}{c}\n\\text{1/011100111} \\\\\n\\hline\n\\text{1/1} \\\\\n\\end{array}\n\\]"
+  },
+  {
+    "file": "frame_000018_t00036.jpg",
+    "timestamp": 36.0,
+    "text": "\\[\nL = \\{a, b, aba\\}\n\\]\n\\[\nL^2 = \\{aa, ab, aaba, ba, bba, baba, abaa, abab, abaaba\\}\n\\]\n\\[\nL^* = \\{\\varepsilon\\} \\cup L \\cup L^2 \\cup L^3 \\cup \\ldots\n\\]\na \\mid b \\mid a \\mid a \\mid a \\mid a \\mid b \\mid b \\mid b \\mid a \\mid a \\mid b \\mid \\in L^*\n\\text{[nieczytelne]}"
+  },
+  {
+    "file": "frame_000019_t00038.jpg",
+    "timestamp": 38.0,
+    "text": "Kiedy język L definiuje problem decyzyjny:\n\nProblem: $\\overline{L}$\nDane: $x \\in \\Sigma^*$ (nieczytelne napis nad $\\Sigma$)\nPytanie: Czy $x \\in L$?\n\nKiedy (sensowny) problem decyzyjny definiuje język:\n- zakończenie: posiadamy funkcję kodującą $\\langle x \\rangle$ (napis jednoznacznie i efektywnie koduje x)\n- jeśli x jest obiektem matematycznym to $\\langle x \\rangle$ jest jego kodowaniem.\n$\\overline{L} = (\\mathcal{D}_{\\overline{L}}, \\mathcal{Y}_{\\overline{L}}) \\longrightarrow L_{\\overline{L}} = \\{ \\langle x \\rangle \\mid x \\in \\mathcal{Y}_{\\overline{L}} \\}$\n\n\\begin{align*}\n\\mathcal{L} &= \\{ 0, 1 \\} \\\\\nx &= 3 \\quad \\langle x \\rangle = \\frac{1}{1011} \\\\\ny &= 2 \\quad \\langle y \\rangle = \\frac{1001}{0} \\\\\n\\langle x, y \\rangle &= 10111001\n\\end{align*}\n\nPowyżej:\n- $x \\in \\mathbb{N} \\rightarrow \\langle x \\rangle$ (napis: zapis liniowy x)\n- $x, y \\in \\mathbb{N} \\rightarrow \\langle x, y \\rangle = \\langle x \\rangle \\# \\langle y \\rangle$\n- $G$ - graf $\\rightarrow \\langle G \\rangle = $ (nieczytelne napis)"
+  },
+  {
+    "file": "frame_000040_t00080.jpg",
+    "timestamp": 80.0,
+    "text": "### Definicja maszyny Turinga M to zasada\n\n\\[ M = (\\Sigma, \\Gamma, Q, \\delta, q_s, q_y, q_N, \\square) \\]\n\ngdzie:\n- \\(\\Sigma\\) - alfabet wejściowy (\\(\\square \\notin \\Sigma\\))\n- \\(\\Gamma\\) - alfabet roboczy (\\(\\square \\in \\Gamma\\)), \\(\\Sigma \\subseteq \\Gamma\\)\n- \\(\\square\\) - symbol pusty\n- \\(Q\\) - skończony zbiór stanów (\\(q_s, q_y, q_N \\in Q\\))\n- \\(q_s\\) - stan statyczny\n- \\(q_y\\) - stan akceptujący\n- \\(q_N\\) - stan odrzucający\n- \\(\\delta: (\\Gamma \\times Q) \\rightarrow (\\Gamma \\times Q \\times \\{ \\leftarrow, \\rightarrow \\})\\) - funkcja przejścia\n\n### Definicja konfiguracji maszyny Turinga M\n\nto dowolny napis postaci\n\n\\[ \\alpha q \\beta \\quad \\text{gdzie} \\quad \\alpha, \\beta \\in \\Gamma^* \\]\n- \\(|\\beta| \\geq 1\\)\n- \\(q \\in Q\\)\n\n(czytamy jako, że za \\(\\beta\\) jest nieskończony ciąg symboli \\(\\square\\))\n\n\\[\n\\begin{array}{c}\n\\begin{array}{c}\n\\begin{array}{c}\n\\begin{array}{c"
+  },
+  {
+    "file": "frame_000049_t00098.jpg",
+    "timestamp": 98.0,
+    "text": "Slajd jest pusty."
+  },
+  {
+    "file": "frame_000064_t00128.jpg",
+    "timestamp": 128.0,
+    "text": "Slajd jest pusty."
+  },
+  {
+    "file": "frame_000175_t00350.jpg",
+    "timestamp": 350.0,
+    "text": "Tryb precyzyjny\n\n\\textbf{Układ 2}\n\n\\textbf{def}\n\nNiech \\( M = (\\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square) \\) będzie MT\n\nDefiniujemy relację \\(\\mathbf{1}_M\\) między konfiguracjami \\( M \\) w następujący sposób:\n\nJeśli \\(\\delta(l, q) = (c, q', \\leftarrow)\\) to\n\\[\n\\alpha q l \\beta \\mathbf{1}_M \\alpha q' a c \\beta\n\\]"
+  },
+  {
+    "file": "frame_000197_t00394.jpg",
+    "timestamp": 394.0,
+    "text": "Tojzo\nUkład 2\n\n\\textbf{def}\n\nNiech \\( M = (Z, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square) \\) będzie M\\(\\overline{T}\\)\n\nDefiniujemy relację \\(\\overline{t_M}\\) między konfiguracjami \\( M \\) w następujący sposób:\n\nJeśli \\(\\delta(l, q) = (c, q', \\leftarrow)\\) to\n\\[\n\\alpha q l \\beta \\overline{t_M} \\alpha q' \\alpha c \\beta\n\\]\n\nJeśli \\(\\delta(l, q)\\) [nieczytelne]"
+  },
+  {
+    "file": "frame_000199_t00398.jpg",
+    "timestamp": 398.0,
+    "text": "Tojzo\nUkład 2\n\n\\textbf{def}\n\nNiech \\( M = (Z, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square) \\) będzie M\\(\\bar{T}\\)\n\nDefiniujemy relację \\(\\bar{\\tau}\\) między konturami \\( M \\)\n\nU naszego\n\nJeśli \\( S \\bar{\\tau} Y \\) i \\( Y \\bar{\\tau} N \\)\n\nJeśli \\( S \\bar{\\tau} N \\)\n\nJeśli \\( S \\bar{\\tau} Y \\) i \\( Y \\bar{\\tau} N \\)\n\nJeśli \\( S \\bar{\\tau} N \\)\n\nJeśli \\( S \\bar{\\tau} Y \\) i \\( Y \\bar{\\tau} N \\)\n\nJeśli \\( S \\bar{\\tau} N \\)"
+  },
+  {
+    "file": "frame_000203_t00406.jpg",
+    "timestamp": 406.0,
+    "text": "### Definicja maszyny Turinga M\n\nMaszyna Turinga M to zestaw:\n\\[ M = (\\Sigma, \\Gamma, Q, \\delta, q_s, q_y, q_N, \\square) \\]\n\ngdzie:\n- \\(\\Sigma\\) - alfabet wejściowy (\\(\\square \\notin \\Sigma\\))\n- \\(\\Gamma\\) - alfabet roboczy (\\(\\square \\in \\Gamma\\)), \\(\\Sigma \\subseteq \\Gamma\\)\n- \\(\\square\\) - symbol pusty\n- \\(Q\\) - skończony zbiór stanów (\\(q_s, q_y, q_N \\in Q\\))\n- \\(q_s\\) - stan startowy\n- \\(q_y\\) - stan akceptujący\n- \\(q_N\\) - stan odrzucający\n- \\(\\delta: (\\Gamma \\times Q) \\rightarrow (\\Gamma \\times Q \\times \\{\\leftarrow, \\rightarrow\\})\\) - funkcja przejścia\n\n### Definicja konfiguracji maszyny Turinga M\n\nKonfiguracja maszyny Turinga M to dowolny napis postaci:\n\\[ \\alpha q \\beta \\quad \\text{gdzie} \\quad \\alpha, \\beta \\in \\Gamma^* \\]\n- \\(|\\beta| \\geq 1\\)\n- \\(q \\in Q\\)\n\n### Wyjaśnienie konfiguracji\n\nWyobraźmy sobie, że za \\(\\beta\\) jest nieskończony ciąg symboli \\(\\square\\).\n\n\\[\n\\begin{array}{cccccccc}\n1 & 0 & 1 & 1 & \\square & 0 & 1 & 1 \\\\\n\\hline\n\\end{array}\n\\]\n\n\\[\n\\begin{array}{c}\n\\text{q} \\\\\n\\hline\n\\end{array}\n\\]\n\n\\[\n\\begin{array}{c}\n\\alpha \\\\\n\\hline\n\\end{array}\n\\]\n\n\\begin{array}{c}\n\\beta \\\\"
+  },
+  {
+    "file": "frame_000215_t00430.jpg",
+    "timestamp": 430.0,
+    "text": "Tojzo\nUkład 2\n\n\\textbf{def}\nNiech \\( M = (Z, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square) \\) będzie M\\(\\bar{T}\\)\n\nDefiniujemy relację \\(\\overline{t_M}\\) między konfiguracjami \\( M \\) w następujący sposób:\nJeśli \\(\\delta(l, q) = (c, q', \\leftarrow)\\) to\n\\[\n\\alpha q l \\beta \\overline{t_M} \\alpha q' \\alpha c \\beta\n\\]\nJeśli \\(\\delta(l, q)\\) [nieczytelne].\n\nJeśli \\(\\delta(l, q)\\) [nieczytelne]."
+  },
+  {
+    "file": "frame_000221_t00442.jpg",
+    "timestamp": 442.0,
+    "text": "Tojzo\nUkład 2\n\n\\textbf{def}\n\nNiech \\( M = (Z, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square) \\) będzie M\\(\\bar{T}\\)\n\nDefiniujemy relację \\(\\overline{t_M}\\) między konfiguracjami \\( M \\) w następujący sposób:\n\nJeśli \\(\\delta(l, q) = (c, q', \\leftarrow)\\) to\n\\[\n\\alpha q l \\beta \\overline{t_M} \\alpha q' \\alpha c \\beta\n\\]\n\nJeśli \\(\\delta(l, q) = (c, q', \\rightarrow)\\) to"
+  },
+  {
+    "file": "frame_000249_t00498.jpg",
+    "timestamp": 498.0,
+    "text": "Tojzo\nUkład 2\n\n\\textbf{def}\nNiech \\( M = (Z, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square) \\) będzie M\\(\\overline{T}\\)\n\nDefiniujemy relację \\(\\overline{t_M}\\) między konfiguracjami \\( M \\) w następujący sposób:\n\nJeśli \\(\\delta(l, q) = (c, q', \\leftarrow)\\) to\n\\[\n\\alpha q l \\beta \\overline{t_n} \\alpha q' \\alpha c \\beta\n\\]\n\nJeśli \\(\\delta(l, q) = (c, q', \\rightarrow)\\) to\n\\[\n\\alpha q l \\beta \\overline{t_m} \\alpha c q' \\beta\n\\]"
+  },
+  {
+    "file": "frame_000359_t00718.jpg",
+    "timestamp": 718.0,
+    "text": "Tojzo\nUkład 2\n\n\\textbf{def}\nNiech \\( M = (Z, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square) \\) będzie M\\(\\bar{T}\\)\n\nDefiniujemy relację \\(\\overline{t_M}\\) między konfiguracjami \\( M \\) w następujący sposób:\n\nJeśli \\(\\delta(l, q) = (c, q', \\leftarrow)\\) to\n\\[\n\\alpha q l \\beta \\overline{t_n} \\alpha q' \\alpha c \\beta\n\\]\n\nJeśli \\(\\delta(l, q) = (c, q', \\rightarrow)\\) to\n\\[\n\\alpha q l \\beta \\overline{t_m} \\alpha c q' \\beta\n\\]\n\nJeśli \\(\\delta(l, q) = (c, q', \\leftarrow)\\) to\n\\[\n\\varepsilon q l \\beta \\overline{t_M} \\varepsilon q' c \\beta\n\\]\n\n\\begin{cases}\n\\text{ciche ignorowanie} \\\\\n\\text{\"utrud\" dotyczącego haku} \\\\\n\\text{możliwości kroku}\n\\end{cases}"
+  },
+  {
+    "file": "frame_000367_t00734.jpg",
+    "timestamp": 734.0,
+    "text": "### Definicja maszyny Turinga M\n\nMaszyna Turinga M to asemka:\n\\[ M = (\\Sigma, \\Gamma, Q, \\delta, q_s, q_y, q_N, \\square) \\]\n\ngdzie:\n- \\(\\Sigma\\) - alfabet wejściowy (\\(\\square \\notin \\Sigma\\))\n- \\(\\Gamma\\) - alfabet roboczy (\\(\\square \\in \\Gamma\\)), \\(\\Sigma \\subseteq \\Gamma\\)\n- \\(\\square\\) - symbol pusty\n- \\(Q\\) - skończony zbiór stanów (\\(q_s, q_y, q_N \\in Q\\))\n- \\(q_s\\) - stan statyczny\n- \\(q_y\\) - stan akceptujący\n- \\(q_N\\) - stan odrzucający\n- \\(\\delta: (\\Gamma \\times Q) \\rightarrow (\\Gamma \\times Q \\times \\{\\leftarrow, \\rightarrow\\})\\) - funkcja przejścia\n\n### Definicja konfiguracji maszyny Turinga M\n\nKonfiguracja maszyny Turinga M to dowolny napis postaci:\n\\[ \\alpha q \\beta \\quad \\text{gdzie} \\quad \\alpha, \\beta \\in \\Gamma^* \\]\n- \\(|\\beta| \\geq 1\\)\n- \\(q \\in Q\\)\n\nUwaga: Jeśli za \\(\\beta\\) jest niekończenie wiele symboli \\(\\square\\), to:\n\n\\[\n\\begin{array}{c}\n\\text{1/011100111} \\\\\n\\text{1 q} \\\\\n\\alpha \\downarrow \\beta\n\\end{array}\n\\]"
+  },
+  {
+    "file": "frame_000370_t00740.jpg",
+    "timestamp": 740.0,
+    "text": "Jaki jest wykonywanie obliczeń?\n\n- matematyk\n  - ma kartkę papieru\n  - ma ołówek i gumkę\n  - wie na jakim etapie obliczeń się znajduje\n  - nie wie się wykonywać obliczenia\n\nMaszyna\n- nieskończona taśma\n- głowica pisząco-czytająca\n- stan\n\nδ: widząc symbol s i będąc w stanie q,\n  zmien s na s', przejdź do stanu q'\n  i przeniś głowicę o jedno pole"
+  },
+  {
+    "file": "frame_000391_t00782.jpg",
+    "timestamp": 782.0,
+    "text": "Tojzo\nUkład 2\n\n\\textbf{def}\nNiech \\( M = (Z, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square) \\) będzie M\\(\\bar{T}\\)\nDefiniujemy relację \\(\\overline{t_M}\\) między konfiguracjami \\( M \\) w następujący sposób:\n\\[\n\\begin{cases}\n\\alpha, \\beta \\in \\Gamma^*, q \\in Q \\\\\n\\text{Jeśli } \\delta(v, q) = (c, q', \\leftarrow) \\text{ to} \\\\\n\\alpha q \\beta \\overline{t_n} \\alpha q' \\alpha c \\beta \\\\\n\\text{Jeśli } \\delta(v, q) = (c, q', \\rightarrow) \\text{ to} \\\\\n\\alpha q \\beta \\overline{t_m} \\alpha c q' \\beta \\\\\n\\text{Jeśli } \\delta(v, q) = (c, q', \\leftarrow) \\text{ to} \\\\\n\\varepsilon q \\beta \\overline{t_M} \\varepsilon q' c \\beta\n\\end{cases}\n\\]\n\n\\[\n\\begin{cases}\n\\text{ciche ignorowanie} \\\\\n\\text{\"utrud\" dotyczącego wakru} \\\\\n\\text{możliwości kroku}\n\\end{cases}\n\\]"
+  },
+  {
+    "file": "frame_000392_t00784.jpg",
+    "timestamp": 784.0,
+    "text": "Tojzo\nUkład 2\n\n\\textbf{def}\nNiech \\( M = (Z, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square) \\) będzie M\\(\\bar{T}\\)\nDefiniujemy relację \\(\\overline{t_M}\\) między konfiguracjami \\( M \\) w następujący sposób:\n\\[\n\\begin{cases}\n\\alpha, \\beta \\in \\Gamma^*, q \\in Q \\\\\n\\text{Jeśli } \\delta(v, q) = (c, q', \\leftarrow) \\text{ to} \\\\\n\\alpha q \\beta \\overline{t_n} \\alpha q' \\alpha c \\beta \\\\\n\\text{Jeśli } \\delta(v, q) = (c, q', \\rightarrow) \\text{ to} \\\\\n\\alpha q \\beta \\overline{t_m} \\alpha c q' \\beta \\\\\n\\text{Jeśli } \\delta(v, q) = (c, q', \\leftarrow) \\text{ to} \\\\\n\\varepsilon q \\beta \\overline{t_M} \\varepsilon q' c \\beta\n\\end{cases}\n\\]\n\\[\n\\begin{cases}\n\\text{ciche ignorowanie} \\\\\n\\text{\"utrud\" dotyczącego wakru} \\\\\n\\text{możliwości kroku}\n\\end{cases}\n\\]"
+  },
+  {
+    "file": "frame_000395_t00790.jpg",
+    "timestamp": 790.0,
+    "text": "### Definicja maszyny Turinga M to zestawka\n\\[ M = \\left( \\Sigma, \\Gamma, Q, \\delta, q_s, q_y, q_N, \\square \\right) \\]\n\ngdzie:\n- \\(\\Sigma\\) - alfabet wejściowy (\\(\\square \\notin \\Sigma\\))\n- \\(\\Gamma\\) - alfabet roboczy (\\(\\square \\in \\Gamma\\)), \\(\\Sigma \\subseteq \\Gamma\\)\n- \\(\\square\\) - symbol pusty\n- \\(Q\\) - skończony zbiór stanów (\\(q_s, q_y, q_N \\in Q\\))\n- \\(q_s\\) - stan statyczny\n- \\(q_y\\) - stan akceptujący\n- \\(q_N\\) - stan odrzucający\n- \\(\\delta: \\left( \\Gamma \\times Q \\right) \\rightarrow \\left( \\Gamma \\times Q \\times \\{ \\leftarrow, \\rightarrow \\} \\right)\\) - funkcja przejścia\n\n### Definicja konfiguracji maszyny Turinga M\nto dowolny napis postaci\n\\[ \\alpha q \\beta \\quad \\text{gdzie} \\quad \\alpha, \\beta \\in \\Gamma^* \\]\n\\[ |\\beta| \\geq 1 \\]\n\\[ q \\in Q \\]\n\n### (Uwaga: uznajemy, że za \\(\\beta\\) jest niekończące się ciąg symboli \\(\\square\\))\n\n\\[\n\\begin{array}{c}\n\\begin{array}{c}\n\\begin{array}{c}"
+  },
+  {
+    "file": "frame_000413_t00826.jpg",
+    "timestamp": 826.0,
+    "text": "Tojzo\nUkład 2\n\n\\textbf{def}\nNiech \\( M = (Z, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square) \\) będzie M\\(\\bar{T}\\)\nDefiniujemy relację \\(\\overline{t_M}\\) między konfiguracjami \\( M \\) w następujący sposób:\n\\[\n\\begin{cases}\n\\alpha, \\beta \\in \\Gamma^*, q \\in Q \\\\\n\\text{Jeśli } \\delta(v, q) = (c, q', \\leftarrow) \\text{ to} \\\\\n\\alpha q \\beta \\overline{t_n} \\alpha q' \\alpha c \\beta \\\\\n\\text{Jeśli } \\delta(v, q) = (c, q', \\rightarrow) \\text{ to} \\\\\n\\alpha q \\beta \\overline{t_m} \\alpha c q' \\beta \\square \\\\\n\\text{Jeśli } \\delta(v, q) = (c, q', \\leftarrow) \\text{ to} \\\\\n\\varepsilon q \\beta \\overline{t_M} \\varepsilon q' c \\beta \\square\n\\end{cases}\n\\]\n\\[\n\\begin{cases}\n\\text{ciche ignorowanie} \\\\\n\\text{\"Utłdu\" dotyczącego wakru} \\\\\n\\text{możliwości kroku}\n\\end{cases}\n\\]"
+  },
+  {
+    "file": "frame_000439_t00878.jpg",
+    "timestamp": 878.0,
+    "text": "Tryb precyzyjny\n\n\\begin{align*}\nM &\\stackrel{\\text{def}}{=} (\\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_M, \\square) \\\\\n\\alpha q \\beta, \\times q' y &\\text{ - dwa konfig.}\n\\end{align*}\n\n\\begin{align*}\n\\text{Lądne MT} \\\\\n\\text{konfiguracjami M} \\\\\n\\begin{cases}\n\\alpha, \\beta \\in \\Gamma^*, \\quad q \\in Q \\\\\n\\alpha, \\beta \\in \\Gamma^*\n\\end{cases}\n\\end{align*}"
+  },
+  {
+    "file": "frame_000440_t00880.jpg",
+    "timestamp": 880.0,
+    "text": "### Slide Content\n\n#### Wykład 2\n\n**Definicja:**\nNiech \\( M = (\\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square) \\) będzie M1.\n\nDefiniujemy relację \\( \\overline{M} \\) między konfiguracjami \\( M \\) w następujący sposób:\n\n1. Jeśli \\( \\delta(v, q) = (c, q', \\leftarrow) \\) to\n   \\[\n   \\alpha q \\beta \\overline{M} \\alpha q' \\alpha c \\beta\n   \\]\n\n2. Jeśli \\( \\delta(v, q) = (c, q', \\rightarrow) \\) to\n   \\[\n   \\alpha q \\beta \\overline{M} \\alpha c q' \\beta \\square\n   \\]\n\n3. Jeśli \\( \\delta(v, q) = (c, q', \\leftarrow) \\) to\n   \\[\n   \\varepsilon q \\beta \\overline{M} \\varepsilon q' c \\beta \\square\n   \\]\n\n### Dodatkowe notatki:\n- \\( \\alpha q \\beta \\), \\( \\alpha q' \\beta \\) – dwa konfiguracje.\n\n### Dodatkowe informacje:\n- Ciche ignorowanie \"utrudnienia\" dotyczącego haiku możliwosci kroku."
+  },
+  {
+    "file": "frame_000441_t00882.jpg",
+    "timestamp": 882.0,
+    "text": "Slajd jest pusty."
+  },
+  {
+    "file": "frame_000442_t00884.jpg",
+    "timestamp": 884.0,
+    "text": "To rozwiązać zadanie:\n\n\\section*{Tryb precyzyjny}\n\n\\section*{Układ 2}\n\n\\section*{Definicja}\n\nNiech \\( M = (Σ, Γ, Q, δ, q_S, q_Y, q_M, □) \\) będzie maszyną Turinga. Definiujemy relację \\( \\overline{M} \\) między konfiguracjami \\( M \\) w następujący sposób:\n\nJeśli \\( δ(v, q) = (c, q', \\leftarrow) \\) to\n\\[\nα q β \\overline{M} α q' α c β\n\\]\n\nJeśli \\( δ(v, q) = (c, q', \\rightarrow) \\) to\n\\[\nα q β \\overline{M} α c q' β □\n\\]\n\nJeśli \\( δ(v, q) = (c, q', \\leftarrow) \\) to\n\\[\nε q β \\overline{M} ε q' c β □\n\\]\n\n\\section*{Uwagi dodatkowe}\n\n\\section*{Definicja}\n\nM = (Σ, Γ, Q, δ, q_S, q_Y, q_M, □)\n\n\\section*{Uwagi dodatkowe}\n\n\\section*{Definicja}\n\nα q β, x q' y - dwa konfiguracje M\n\n\\section*{Uwagi dodatkowe}\n\n\n\\text{Uwagi dotyczące haku}\n\n\n\n\\text{Uwagi dotyczące haku}\n\n\n\n\\text{Uwagi dotyczące haku}"
+  },
+  {
+    "file": "frame_000477_t00954.jpg",
+    "timestamp": 954.0,
+    "text": "M = (Σ, Γ, Q, δ, q_s, q_y, q_m, □)\n\nα q β, × q' y - dnie konfiguracje\n\nMówimy, że:\nα q β +* × q' y\n\njeśli istnieje ciąg konfiguracji\nα_0 q_0 β_0, α_1 q_1 β_1, ..., α_t q_t β_t,\n\ntakże że:"
+  },
+  {
+    "file": "frame_000478_t00956.jpg",
+    "timestamp": 956.0,
+    "text": "To rozwiązać zadanie:\n\n\\section*{Układ 2}\n\n\\textbf{Definicja:} Niech \\( M = (Z, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square) \\) będzie M1.\n\nDefiniujemy relację \\( \\stackrel{M}{\\rightarrow} \\) między konfiguracjami \\( M \\) w następujący sposób:\n\nJeśli \\( \\delta(v, q) = (c, q', \\leftarrow) \\) to\n\\[\n\\alpha q \\beta \\stackrel{M}{\\rightarrow} \\alpha q' \\alpha c \\beta\n\\]\n\nJeśli \\( \\delta(v, q) = (c, q', \\rightarrow) \\) to\n\\[\n\\alpha q \\beta \\stackrel{M}{\\rightarrow} \\alpha c q' \\beta \\square\n\\]\n\nJeśli \\( \\delta(v, q) = (c, q', \\leftarrow) \\) to\n\\[\n\\varepsilon q \\beta \\stackrel{M}{\\rightarrow} \\varepsilon q' c \\beta \\square\n\\]\n\n\\textbf{Definicja:} \\( M = (\\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square) \\)\n\n\\(\\alpha q \\beta\\), \\(\\alpha q' \\beta\\) - dwa konfiguracje \\( M \\)\n\n\\textbf{Definicja:} Jeśli istnieje ciąg konfiguracji\n\\alpha_0 q_0 \\beta_0, \\alpha_1 q_1 \\beta_1, \\ldots, \\alpha_t q_t \\beta_t,\ntakże \\( \\stackrel{M}{\\rightarrow} \\).\n\n\\textbf{Uwaga:} Siche ignowowane \"Utwierdzenie dotyczące haku możliwości kroku\"."
+  },
+  {
+    "file": "frame_000524_t01048.jpg",
+    "timestamp": 1048.0,
+    "text": "To rozwiązać zadanie:\n\nNiech \\( M = (Σ, Γ, Q, δ, q_S, q_Y, q_N, □) \\) będzie MTM.\n\nDefiniujemy relację \\( t_M \\) między konfiguracjami \\( M \\) w następujący sposób:\n\nJeśli \\( δ(v, q) = (c, q', \\leftarrow) \\) to\n\\[\nα q β \\stackrel{t_M}{\\longrightarrow} α q' α c β\n\\]\n\nJeśli \\( δ(v, q) = (c, q', \\rightarrow) \\) to\n\\[\nα q β \\stackrel{t_M}{\\longrightarrow} α c q' β □\n\\]\n\nJeśli \\( δ(v, q) = (c, q', \\leftarrow) \\) to\n\\[\nε q β \\stackrel{t_M}{\\longrightarrow} ε q' c β □\n\\]\n\nDefinicja:\nM = (Σ, Γ, Q, δ, q_S, q_Y, q_N, □)\n\n\\( α q β \\) i \\( x q' y \\) – dwa konfiguracje \\( M \\).\n\nMówimy, że:\nα q β \\stackrel{t_M^*}{\\longrightarrow} x q' y\n\nJeśli istnieje ciąg konfiguracji:\nα_0 q_0 β_0, α_1 q_1 β_1, \\ldots, α_t q_t β_t,\ntalu że:\n- α_0 q_0 β_0 = α q β\n- α_t q_t β_t = x q' y\n- dla i ∈ \\{1, \\ldots, t\\}: α_{i-1} q_{i-1} β_{i-1} \\stackrel{t_M}{\\longrightarrow} α_i q_i β_i\n\nCiche ignorowanie \"utrudnienia dotyczącego haku możliwego kroku\"."
+  },
+  {
+    "file": "frame_000535_t01070.jpg",
+    "timestamp": 1070.0,
+    "text": "To rozwiązać zadanie:\n\nNiech \\( M = (Σ, Γ, Q, δ, q_S, q_Y, q_N, □) \\) będzie MTM.\n\nDefiniujemy relację \\( \\stackrel{M}{\\rightarrow} \\) między konfiguracjami \\( M \\) w następujący sposób:\n\nJeśli \\( δ(l, q) = (c, q', \\leftarrow) \\) to\n\\[\nα q l β \\stackrel{M}{\\rightarrow} α q' α c β\n\\]\n\nJeśli \\( δ(l, q) = (c, q', \\rightarrow) \\) to\n\\[\nα q l β \\stackrel{M}{\\rightarrow} α c q' β □\n\\]\n\nJeśli \\( δ(l, q) = (c, q', \\leftarrow) \\) to\n\\[\nε q l β \\stackrel{M}{\\rightarrow} ε q' c β □\n\\]\n\nDefiniujemy:\nM = (Σ, Γ, Q, δ, q_S, q_Y, q_N, □)\n\nα q β, x q' y - dwa konfiguracje M\n\nMożemy zć:\nα q β \\stackrel{M}{\\rightarrow} x q' y\n\nJeśli istnieje ciąg konfiguracji:\nα_0 q_0 β_0, α_1 q_1 β_1, \\ldots, α_t q_t β_t,\ntalu zć:\n- α_0 q_0 β_0 = α q β\n- α_t q_t β_t = x q' y\n- dla i ∈ \\{1, \\ldots, t\\}: α_{i-1} q_{i-1} β_i \\stackrel{M}{\\rightarrow} α_i q_i β_i\n\nDefiniujemy:\nM akceptuje (odnucia)"
+  },
+  {
+    "file": "frame_000541_t01082.jpg",
+    "timestamp": 1082.0,
+    "text": "Tojzo\n\nUkład 2\n\nDefinicja relacji \\( \\mathbf{t}_{\\mathbf{M}} \\) między konfiguracjami M w następujący sposób:\n\nJeśli \\( \\delta(v, q) = (c, q', \\leftarrow) \\) to\n\\[ \\alpha q \\beta \\mathbf{t}_{\\mathbf{M}} \\alpha q' \\alpha c \\beta \\]\n\nJeśli \\( \\delta(v, q) = (c, q', \\rightarrow) \\) to\n\\[ \\alpha q \\beta \\mathbf{t}_{\\mathbf{M}} \\alpha c q' \\beta \\square \\]\n\nJeśli \\( \\delta(v, q) = (c, q', \\leftarrow) \\) to\n\\[ \\varepsilon q \\beta \\mathbf{t}_{\\mathbf{M}} \\varepsilon q' c \\beta \\square \\]\n\nDefinicja M akceptuje (odnucia) słowo \\( x \\in \\Sigma^* \\) jeśli:\n\n\\[\n\\begin{aligned}\n& \\mathbf{M} = (\\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_M \\square) \\\\\n& \\alpha q \\beta, \\times q' y - dwa konfiguracje M \\\\\n& \\text{Mówimy, że:} \\\\\n& \\alpha q \\beta \\mathbf{t}_{\\mathbf{M}}^* \\times q' y \\\\\n& \\text{jaki istnieje ciąg konfiguracji} \\\\\n& \\alpha_0 q_0 \\beta_0, \\alpha_1 q_1 \\beta_1, \\ldots, \\alpha_t q_t \\beta_t, \\\\\n& \\text{taki że:} \\\\\n& \\alpha_0 q_0 \\beta_0 = \\alpha q \\beta \\\\\n& \\alpha_t q_t \\beta_t = \\times q' y \\\\\n& \\text{dla } i \\in \\{1, \\ldots, t\\}: \\alpha_{i-1} q_{i-1} \\beta_i \\mathbf{t}_{\\mathbf{M}} \\alpha_i q_i \\beta_i \\\\\n\\end{aligned}\n\\]"
+  },
+  {
+    "file": "frame_000555_t01110.jpg",
+    "timestamp": 1110.0,
+    "text": "Tryb precyzyjny\n\n\\[\n\\left\\{ \\alpha, \\beta \\in \\Gamma^* \\right\\}\n\\]\n\nto\n\n\\[\n\\beta\n\\]\n\nto\n\n\\[\n\\text{to}\n\\]\n\n\\left\\{ \\text{ciche ignorowanie} \\right.\n\\left. \\text{\"LT_idu\" dotyczącego haku} \\right.\n\\left. \\text{możliwości kroku} \\right."
+  },
+  {
+    "file": "frame_000556_t01112.jpg",
+    "timestamp": 1112.0,
+    "text": "To jest obrazek białego tablicy z napisanymi w ręcznie formułami i tekstem w języku polskim. Tekst opisuje definicję maszyny Turinga (MT) i relacji między konfiguracjami tej maszyny. Oto transkrypcja:\n\n---\n\n\\textbf{To jest wykład 2}\n\n\\textbf{Definicja:}\n\nNiech \\( M = (Σ, Γ, Q, δ, q_S, q_Y, q_N, □) \\) będzie maszyną Turinga. Definiujemy relację \\( t_M \\) między konfiguracjami \\( M \\) w następujący sposób:\n\nJeśli \\( δ(v, q) = (c, q', \\leftarrow) \\) to\n\\[\nα q β \\stackrel{t_M}{\\longrightarrow} α q' α c β\n\\]\n\nJeśli \\( δ(v, q) = (c, q', \\rightarrow) \\) to\n\\[\nα q β \\stackrel{t_M}{\\longrightarrow} α c q' β □\n\\]\n\nJeśli \\( δ(v, q) = (c, q', \\leftarrow) \\) to\n\\[\nε q β \\stackrel{t_M}{\\longrightarrow} ε q' c β □\n\\]\n\n\\textbf{Nieczytelne:}\n\\text{Utłdu dotyczącego haku możliwosci kroku}\n\n\\textbf{Definicja:}\nM \\text{ akceptuje (odnucia) słowo } x ∈ Σ^* \\text{ jeśli }\nq_S x \\stackrel{t_M^*}{\\longrightarrow} q_Y β \\text{ (xq_N β)}, gdzie\n\n---\n\nTen tekst opisuje definicję maszyny Turinga i relacji między konfiguracjami, a także definiuje, jak maszyna Turinga akceptuje słowo."
+  },
+  {
+    "file": "frame_000566_t01132.jpg",
+    "timestamp": 1132.0,
+    "text": "To rozwiązać zadanie 2.\n\n\\textbf{Definicja:}\nNiech \\( M = (Σ, Γ, Q, δ, q_S, q_Y, q_N, □) \\) będzie MTM.\nDefiniujemy relację \\( t_M \\) między konfiguracjami \\( M \\) w następujący sposób:\n\nJeśli \\( δ(l, q) = (c, q', \\leftarrow) \\) to\n\\[\nα q l β \\stackrel{t_M}{\\longrightarrow} α q' α c β\n\\]\n\nJeśli \\( δ(l, q) = (c, q', \\rightarrow) \\) to\n\\[\nα q l β \\stackrel{t_M}{\\longrightarrow} α c q' β □\n\\]\n\nJeśli \\( δ(l, q) = (c, q', \\leftarrow) \\) to\n\\[\nε q l β \\stackrel{t_M}{\\longrightarrow} ε q' c β □\n\\]\n\n\\textbf{Definicja:}\n\\( M \\) akceptuje (odnosi) słowo \\( x ∈ Σ^* \\) jeśli\nq_S x \\stackrel{t_M^*}{\\longrightarrow} x q_Y β \\quad (x q_Y β), \\quad gdzie \\quad x ∈ Γ^*, \\quad β ∈ Γ^+\n\n\\textbf{Definicja:}\nM = (Σ, Γ, Q, δ, q_S, q_Y, q_N, □)\n\nα q β, \\quad x q' y \\quad - \\quad dwa konfiguracje M\n\n\\textbf{Notacja:}\nα q β \\stackrel{t_M^*}{\\longrightarrow} x q' y\n\n\\textbf{Wniosek:}\nJeśli istnieje ciąg konfiguracji\nα_0 q_0 β_0, \\quad α_1 q_1 β_1, \\quad \\ldots, \\quad α_t q_t β_t,\ntaki że:\n- α_0 q_0 β_0 = α q β\n- α_t q_t β_t = x q' y\n- dla \\quad i ∈ \\{1, \\ldots, t\\}: \\quad α_{i-1} q_{i-1} β_i \\stackrel{t_M}{\\longrightarrow} α_i q_i β_i\n\n\\( M \\) akceptuje (odnosi) słowo \\( x ∈ Σ^* \\) jeśli\nq_S x \\stackrel{t_M^*}{\\longrightarrow} x q_Y β \\quad (x q_Y β), \\quad gdzie \\quad x ∈ Γ^*, \\quad β ∈ Γ^+"
+  },
+  {
+    "file": "frame_000574_t01148.jpg",
+    "timestamp": 1148.0,
+    "text": "To rozwiązać zadanie:\n\nNiech \\( M = (Σ, Γ, Q, δ, q_S, q_Y, q_N, □) \\) będzie M1.\n\nDefiniujemy relację \\( \\stackrel{M}{\\rightarrow} \\) między konfiguracjami \\( M \\) w następujący sposób:\n\nJeśli \\( δ(v, q) = (c, q', \\leftarrow) \\) to\n\\[ α q β \\stackrel{M}{\\rightarrow} α q' α c β \\]\n\nJeśli \\( δ(v, q) = (c, q', \\rightarrow) \\) to\n\\[ α q β \\stackrel{M}{\\rightarrow} α c q' β □ \\]\n\nJeśli \\( δ(v, q) = (c, q', \\leftarrow) \\) to\n\\[ ε q β \\stackrel{M}{\\rightarrow} ε q' c β □ \\]\n\nNiektóre ignorowane \"utrudnienia dotyczące haku możliwego kroku\"\n\n\\[\n\\begin{aligned}\n& \\text{def } M \\text{ akceptuje (odnucia) słowo } x \\in Σ^* \\text{ jeśli} \\\\\n& q_S x \\stackrel{M}{\\rightarrow}^* x q_Y β \\text{ (x q_N β)}, gdzie } α \\in Γ^*, β \\in Γ^+\n\\end{aligned}\n\\]\n\n\\[\n\\begin{aligned}\n& \\text{def } M = (Σ, Γ, Q, δ, q_S, q_Y, q_N, □) \\\\\n& α q β, x q' y - \\text{dwa konfiguracje } M \\\\\n& \\text{Możemy zć:} \\\\\n& α q β \\stackrel{M}{\\rightarrow}^* x q' y \\\\\n& \\text{jaki istnieje ciąg konfiguracji} \\\\\n& α_0 q_0 β_0, α_1 q_1 β_1, \\ldots, α_t q_t β_t, \\\\\n& \\text{taki że:} \\\\\n& - α_0 q_0 β_0 = α q β \\\\\n& - α_t q_t β_t = x q' y \\\\\n& - \\text{dla } i \\in \\{1, \\ldots, t\\}: α_{i-1} q_{i-1} β_{i-1} \\stackrel{M}{\\rightarrow} α_i q_i β_i\n\\end{aligned}\n\\]"
+  },
+  {
+    "file": "frame_000583_t01166.jpg",
+    "timestamp": 1166.0,
+    "text": "Tryb precyzyjny\n\n1) to\n   \\(\\alpha, \\beta \\in \\Gamma^*\\)\n\n2) to\n   \\(\\beta\\)\n\n3) to\n   \\(\\square\\)\n\n4) to\n   \\(\\left\\{\\begin{array}{l}\n   \\text{ciche ignorowanie} \\\\\n   \\text{\"UT_idu\" dotyczącego waku} \\\\\n   \\text{możliwości kroku}\n   \\end{array}\\right.\\)"
+  },
+  {
+    "file": "frame_000584_t01168.jpg",
+    "timestamp": 1168.0,
+    "text": "Tojzo\n\nUkład 2\n\nDefinicja:\n\nNiech \\( M = (\\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square) \\) będzie MTM\n\nDefiniujemy relację \\( \\xrightarrow{M} \\) między konfiguracjami \\( M \\) w następujący sposób:\n\nJeśli \\( \\delta(v, q) = (c, q', \\leftarrow) \\) to\n\\[\n\\alpha q \\beta \\xrightarrow{M} \\alpha q' \\alpha \\beta\n\\]\n\nJeśli \\( \\delta(v, q) = (c, q', \\rightarrow) \\) to\n\\[\n\\alpha q \\beta \\xrightarrow{M} \\alpha c q' \\beta \\square\n\\]\n\nJeśli \\( \\delta(v, q) = (c, q', \\leftarrow) \\) to\n\\[\n\\alpha q \\beta \\xrightarrow{M} \\alpha q' \\alpha \\beta\n\\]\n\nJeśli \\( \\delta(v, q) = (c, q', \\rightarrow) \\) to\n\\alpha q \\beta \\xrightarrow{M} \\alpha c q' \\beta \\square\n\nJeśli \\( \\delta(v, q) = (c, q', \\leftarrow) \\) to\n\\alpha q \\beta \\xrightarrow{M} \\alpha q' \\alpha \\beta\n\nJeśli \\( \\delta(v, q) = (c, q', \\rightarrow) \\) to\n\\alpha q \\beta \\xrightarrow{M} \\alpha c q' \\beta \\square\n\n\n\n\n\n\n\n\n\n\nJeśli \\( \\delta(v, q) = (c, q', \\rightarrow"
+  },
+  {
+    "file": "frame_000600_t01200.jpg",
+    "timestamp": 1200.0,
+    "text": "To rozwiązać zadanie 2:\n\n\\textbf{Definicja:}\nNiech \\( M = (Σ, Γ, Q, δ, q_S, q_Y, q_N, □) \\) będzie MTM (Maszyną Turinga).\n\nDefiniujemy relację \\( \\stackrel{M}{\\rightarrow} \\) między konfiguracjami \\( M \\) w następujący sposób:\n\nJeśli \\( δ(l, q) = (c, q', \\leftarrow) \\) to:\n\\[\n\\alpha q l β \\stackrel{M}{\\rightarrow} \\alpha q' α c β\n\\]\n\nJeśli \\( δ(l, q) = (c, q', \\rightarrow) \\) to:\n\\[\n\\alpha q l β \\stackrel{M}{\\rightarrow} \\alpha c q' β □\n\\]\n\nJeśli \\( δ(l, q) = (c, q', \\leftarrow) \\) to:\n\\[\nε q l β \\stackrel{M}{\\rightarrow} ε q' c β □\n\\]\n\n\\textbf{Definicja:}\n\\( M \\) akceptuje (odnucia) słowo \\( x \\in Σ^* \\) jeśli:\nq_S x \\stackrel{M}{\\rightarrow}^* q_Y β \\quad (x q_Y β), \\quad gdzie \\quad α ∈ Γ^*, \\quad β ∈ Γ^+\n\nJeśli \\( M \\) akceptuje odnucia \\( x \\), to mówimy, że dniał w umeskonizacji.\n\n\\textbf{Definicja:}\nM = (Σ, Γ, Q, δ, q_S, q_Y, q_N, □)\n\nα q β, \\quad x q' y \\quad - \\quad dwa konfiguracje M\n\n\\textbf{Przykład:}\nα q β \\stackrel{M}{\\rightarrow}^* x q' y\n\nJeśli istnieje ciąg konfiguracji:\nα_0 q_0 β_0, \\quad α_1 q_1 β_1, \\quad \\ldots, \\quad α_t q_t β_t,\n\ntakże:\n- α_0 q_0 β_0 = α q β\n- α_t q_t β_t = x q' y\n- dla i ∈ \\{1, \\ldots, t\\}: \\quad α_{i-1} q_{i-1} β_{i-1} \\stackrel{M}{\\rightarrow} α_i q_i β_i\n\n\\( M \\) akceptuje (odnucia) słowo \\( x \\in Σ^* \\) jeśli:\nq_S x \\stackrel{M}{\\rightarrow}^* q_Y β \\quad (x q_Y β), \\quad gdzie \\quad α ∈ Γ^*, \\quad β ∈ Γ^+\n\nJeśli \\( M \\) akceptuje odnucia \\( x \\), to mówimy, że dniał w umeskonizacji."
+  },
+  {
+    "file": "frame_000611_t01222.jpg",
+    "timestamp": 1222.0,
+    "text": "To rozwiązać zadanie:\n\nNiech \\( M = (\\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square) \\) będzie MTM.\n\nDefiniujemy relację \\( \\xrightarrow{M} \\) między konfiguracjami \\( M \\) w następujący sposób:\n\nJeśli \\( \\delta(v, q) = (c, q', \\leftarrow) \\) to\n\\[\n\\alpha q \\beta \\xrightarrow{M} \\alpha q' \\alpha c \\beta\n\\]\n\nJeśli \\( \\delta(v, q) = (c, q', \\rightarrow) \\) to\n\\[\n\\alpha q \\beta \\xrightarrow{M} \\alpha c q' \\beta \\square\n\\]\n\nJeśli \\( \\delta(v, q) = (c, q', \\leftarrow) \\) to\n\\[\n\\varepsilon q \\beta \\xrightarrow{M} \\varepsilon q' c \\beta \\square\n\\]\n\nJeśli istnieje ciąg konfiguracji\n\\alpha_0 q_0 \\beta_0, \\alpha_1 q_1 \\beta_1, \\ldots, \\alpha_t q_t \\beta_t,\ntakże:\n\\alpha_0 q_0 \\beta_0 = \\alpha q \\beta,\n\\alpha_t q_t \\beta_t = \\times q' y,\n\\text{dla } i \\in \\{1, \\ldots, t\\}: \\alpha_{i-1} q_{i-1} \\beta_{i-1} \\xrightarrow{M} \\alpha_i q_i \\beta_i,\ndefiniujemy:\nM \\text{ akceptuje (odnucie) słowo } x \\in \\Sigma^* \\text{ jeśli }\nq_S \\times \\xrightarrow{M}^* \\times q_Y \\beta \\text{ (x q_Y \\beta), gdzie } \\alpha \\in \\Gamma^*, \\beta \\in \\Gamma^+.\nJeśli \\( M \\) akceptuje jakieś odnucie \\( x \\), to mówimy, że działa w miarę poprawnie.\n\n\\Gamma^+ = \\Gamma \\Gamma^*"
+  },
+  {
+    "file": "frame_000623_t01246.jpg",
+    "timestamp": 1246.0,
+    "text": "Jeśli istnieje ciąg konfiguracji\n\n\\[\n\\alpha_0 q_0 \\beta_0, \\alpha_1 q_1 \\beta_1, \\ldots, \\alpha_t q_t \\beta_t,\n\\]\n\ntakże:\n\n\\[\n\\alpha_0 q_0 \\beta_0 = \\alpha q \\beta\n\\]\n\n\\[\n\\alpha_t q_t \\beta_t = \\times q'y\n\\]\n\n\\text{dla } i \\in \\{1, \\ldots, t\\}: \\alpha_{i-1} q_{i-1} \\beta_{i-1} \\stackrel{!}{\\rightarrow} \\alpha_i q_i \\beta_i\n\nodnucia pierwotne działanie w nieskończoność."
+  },
+  {
+    "file": "frame_000670_t01340.jpg",
+    "timestamp": 1340.0,
+    "text": "### Slide Content\n\n#### Wykład 2\n\n**Definicja:**\n\nNiech \\( M = (\\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square) \\) będzie MTM.\n\nDefiniujemy relację \\( \\stackrel{M}{\\rightarrow} \\) między konfiguracjami \\( M \\) w następujący sposób:\n\n1. Jeśli \\( \\delta(l, q) = (c, q', \\leftarrow) \\) to\n   \\[\n   \\alpha q l \\beta \\stackrel{M}{\\rightarrow} \\alpha q' \\alpha c \\beta\n   \\]\n\n2. Jeśli \\( \\delta(l, q) = (c, q', \\rightarrow) \\) to\n   \\[\n   \\alpha q l \\beta \\stackrel{M}{\\rightarrow} \\alpha c q' \\beta \\square\n   \\]\n\n3. Jeśli \\( \\delta(l, q) = (c, q', \\leftarrow) \\) to\n   \\[\n   \\varepsilon q l \\beta \\stackrel{M}{\\rightarrow} \\varepsilon q' c \\beta \\square\n   \\]\n\n**Definicja:**\n\n\\( M \\) akceptuje (odnucie) słowo \\( x \\in \\Sigma^* \\) jeśli\nq_S \\stackrel{M}{\\rightarrow}^* q_Y \\beta \\quad \\text{(gdzie } \\alpha \\in \\Gamma^*, \\beta \\in \\Gamma^+ \\text{)}\nJeśli \\( M \\) akceptuje jakieś odnucie \\( x \\), to mówimy, że dniał \\( x \\) w maszynie.\n\n**Definicja:**\n\nM = (\\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square)\n\n\\alpha q \\beta, \\quad \\times q' y \\quad \\text{dwa konfiguracje } M\n\nMówimy, że:\n\\alpha q \\beta \\stackrel{M}{\\rightarrow}^* \\times q' y\njeśli istnieje ciąg konfiguracji\n\\alpha_0 q_0 \\beta_0, \\quad \\alpha_1 q_1 \\beta_1, \\quad \\ldots, \\quad \\alpha_t q_t \\beta_t,\ntaki że:\n\\begin{aligned}\n& \\alpha_0 q_0 \\beta_0 = \\alpha q \\beta \\\\\n& \\alpha_t q_t \\beta_t = \\times q' y \\\\\n& \\text{dla } i \\in \\{1, \\ldots, t\\}: \\quad \\alpha_{i-1} q_{i-1} \\beta_{i-1} \\stackrel{M}{\\rightarrow} \\alpha_i q_i \\beta_i\n\\end{aligned}\n\n\n\\Gamma^+ = \\Gamma^* \\Gamma^+\n\n**Odnucie przez działanie w niekonieczności:**\n\n\\begin{aligned}\n& \\alpha q l \\beta \\stackrel{M}{\\rightarrow} \\alpha q' \\alpha c \\beta \\\\\n& \\alpha q l \\beta \\stackrel{M}{\\rightarrow} \\alpha c q' \\beta \\square \\\\\n& \\varepsilon q l \\beta \\stackrel{M}{\\rightarrow} \\varepsilon q' c \\beta \\square\n\\end{aligned}\n\n**Odnucie uproszczonie:**\n\n\\begin{"
+  },
+  {
+    "file": "frame_000672_t01344.jpg",
+    "timestamp": 1344.0,
+    "text": "### Definicja maszyny Turinga M to zestawka\n\\[ M = \\left( \\Sigma, \\Gamma, Q, \\delta, q_s, q_y, q_N, \\square \\right) \\]\n\ngdzie:\n- \\(\\Sigma\\) - alfabet wejściowy (\\(\\square \\notin \\Sigma\\))\n- \\(\\Gamma\\) - alfabet roboczy (\\(\\square \\in \\Gamma\\)), \\(\\Sigma \\subseteq \\Gamma\\)\n- \\(\\square\\) - symbol pusty\n- \\(Q\\) - skończony zbiór stanów (\\(q_s, q_y, q_N \\in Q\\))\n- \\(q_s\\) - stan statyczny\n- \\(q_y\\) - stan akceptujący\n- \\(q_N\\) - stan odrzucający\n- \\(\\delta: \\left( \\Gamma \\times Q \\right) \\rightarrow \\left( \\Gamma \\times Q \\times \\{ \\leftarrow, \\rightarrow \\} \\right)\\) - funkcja przejścia\n\n### Definicja konfiguracji maszyny Turinga M\nto dowolny napis postaci\n\\[ \\alpha q \\beta \\]\ngdzie\n- \\(\\alpha, \\beta \\in \\Gamma^*\\)\n- \\(|\\beta| \\geq 1\\)\n- \\(q \\in Q\\)\n\n(czytamy jako, że za \\(\\beta\\) jest nieskończony ciąg symboli \\(\\square\\))\n\n\\[\n\\begin{array}{c}\n\\begin{array}{c}\n\\begin{array}{c}\n\\"
+  },
+  {
+    "file": "frame_000705_t01410.jpg",
+    "timestamp": 1410.0,
+    "text": "### Slide Content\n\n#### Wykład 2\n\n**Definicja:**\n\nNiech \\( M = (\\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square) \\) będzie M[1].\n\nDefiniujemy relację \\( \\stackrel{M}{\\rightarrow} \\) między konfiguracjami \\( M \\) w następujący sposób:\n\n- Jeśli \\( \\delta(l, q) = (c, q', \\leftarrow) \\) to\n  \\[\n  \\alpha q l \\beta \\stackrel{M}{\\rightarrow} \\alpha q' \\alpha c \\beta\n  \\]\n- Jeśli \\( \\delta(l, q) = (c, q', \\rightarrow) \\) to\n  \\[\n  \\alpha q l \\beta \\stackrel{M}{\\rightarrow} \\alpha c q' \\beta \\square\n  \\]\n- Jeśli \\( \\delta(l, q) = (c, q', \\leftarrow) \\) to\n  \\[\n  \\varepsilon q l \\beta \\stackrel{M}{\\rightarrow} \\varepsilon q' c \\beta \\square\n  \\]\n\n#### Definicja:\n\nM = (\\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square)\n\n\\alpha q \\beta, \\quad \\times q' y \\quad - \\text{dwa konfiguracje } M\n\nMówimy, że:\n\\alpha q \\beta \\stackrel{M}{\\rightarrow} \\times q' y\n\nJaki istnieje ciąg konfiguracji:\n\\alpha_0 q_0 \\beta_0, \\quad \\alpha_1 q_1 \\beta_1, \\ldots, \\alpha_t q_t \\beta_t,\n\ntaki że:\n\\alpha_0 q_0 \\beta_0 = \\alpha q \\beta\n\\alpha_t q_t \\beta_t = \\times q' y\n\\text{dla } i \\in \\{1, \\ldots, t\\}: \\quad \\alpha_{i-1} q_{i-1} \\beta_{i-1} \\stackrel{M}{\\rightarrow} \\alpha_i q_i \\beta_i\n\n#### Definicja:\n\nM akceptuje (odnucie) słowo \\( x \\in \\Sigma^* \\) jeśli\nq_S \\stackrel{M}{\\rightarrow} \\times q_Y \\beta \\quad (\\times q_Y \\beta), \\quad \\text{gdzie } \\alpha \\in \\Gamma^*, \\beta \\in \\Gamma^+\n\nJeli M akceptuje albo nie odnucia \\( x \\), to mówimy że dniał u mieszkanowani.\n\n\\Gamma^+ = \\Gamma \\Gamma^*"
+  },
+  {
+    "file": "frame_000707_t01414.jpg",
+    "timestamp": 1414.0,
+    "text": "The slide is blank. There is no text, mathematical formulas, code, or any other content present."
+  },
+  {
+    "file": "frame_000814_t01628.jpg",
+    "timestamp": 1628.0,
+    "text": "```\ndef\nMówimy, że maszyna Turinga M akceptuje język L, jeśli M akceptuje słowo x ∈ Σ* wtedy x ∈ L\n\ndef\nMówimy, że maszyna M rozstrzyga o języku L ⊆ Σ* jeśli M go akceptuje oraz dla każdego słowa x ∈ Σ* korzyść działania.\n```"
+  },
+  {
+    "file": "frame_000831_t01662.jpg",
+    "timestamp": 1662.0,
+    "text": "```\ndef\nMówimy, że maszyna Turinga M akceptuje język L ⊆ Σ*\njeśli M akceptuje słowo x ∈ Σ* wtedy x ∈ L\n\ndef\nMówimy, że maszyna M rozstrzyga o języku L ⊆ Σ*\njeśli M go akceptuje oraz dla każdego słowa x ∈ Σ*\nkorzyści działania.\n```"
+  },
+  {
+    "file": "frame_000849_t01698.jpg",
+    "timestamp": 1698.0,
+    "text": "```\ndef\nMówimy, że maszyna Turinga M akceptuje język L ⊆ Σ*\njeśli M akceptuje słowo x ∈ Σ* wtedy x ∈ L\n\ndef\nMówimy, że maszyna M rozstrzyga o języku L ⊆ Σ*\njeśli M go akceptuje oraz dla każdego słowa x ∈ Σ*\nkorzyści działanie.\n\nNotacja\nM - maszyna Turinga\nL(M) - język akceptowany przez M\n```"
+  },
+  {
+    "file": "frame_000877_t01754.jpg",
+    "timestamp": 1754.0,
+    "text": "Tryb precyzyjny\n\nakceptuje język \\( L \\subseteq \\Sigma^* \\)\n\ntzn. gdy \\( x \\in L \\)\n\nRE = \\{ L \\subseteq \\Sigma^* \\mid \\exists \\text{TM } n \\)\n\nnieczytelne\n\nakceptuje język \\( L \\subseteq \\Sigma^* \\)\n\nkażdego słowa \\( x \\in \\Sigma^* \\)"
+  },
+  {
+    "file": "frame_000922_t01844.jpg",
+    "timestamp": 1844.0,
+    "text": "```\ndef\nMówimy, że maszyna Turinga M akceptuje język L ⊆ Σ*\njeśli M akceptuje słowo x ∈ Σ* utw. gdy x ∈ L\n\ndef\nMówimy, że maszyna M rozstępuje o język L ⊆ Σ*\njeśli M go akceptuje oraz dla każdego słowa x ∈ Σ*\nkorzyści działania.\n\nNotacja\nM - maszyna Turinga\nL(M) - język akceptowany przez M\n\nRE = {L ⊆ Σ* | (∃M i n) [L(M) = L]}\nR = {L ⊆ Σ* | (∃M i n) [M rozstępuje o język L]}\n```"
+  },
+  {
+    "file": "frame_000930_t01860.jpg",
+    "timestamp": 1860.0,
+    "text": "### Slide Content:\n\n#### Definicje:\n\n1. **Makrodefinicja:**\n   - Definiujemy, że maszyna Turinga \\( M \\) akceptuje język \\( L \\subseteq \\Sigma^* \\), jeśli \\( M \\) akceptuje słowo \\( x \\in \\Sigma^* \\) utw. gdy \\( x \\in L \\).\n\n2. **Definicja:**\n   - Definiujemy, że maszyna \\( M \\) rozstrzyga o języku \\( L \\subseteq \\Sigma^* \\), jeśli \\( M \\) go akceptuje oraz dla każdego słowa \\( x \\in \\Sigma^* \\) kończy działanie.\n\n#### Notacja:\n- \\( M \\) - maszyna Turinga\n\n#### Definicje:\n- \\( \\text{RE} = \\left\\{ L \\subseteq \\Sigma^* \\middle| (\\exists M \\in \\mathcal{N}) \\left[ L(M) = L \\right] \\right\\} \\)\n  - recursively enumerable\n- \\( \\text{R} = \\left\\{ L \\subseteq \\Sigma^* \\middle| (\\exists M \\in \\mathcal{N}) \\left[ M \\text{ rozstrzyga o języku } L \\right] \\right\\} \\)\n  - recursive\n\n#### Dodatkowe informacje:\n- Wskaznik laserowy\n- Pióro\n- Wyróżnienie\n- Gumka\n- Wymaz całe pismo odręczne na slajdzie"
+  },
+  {
+    "file": "frame_001033_t02066.jpg",
+    "timestamp": 2066.0,
+    "text": "### Definicje\n\n**Definicja 1:**\nMówimy, że maszyna Turinga \\( M \\) akceptuje język \\( L \\subseteq \\Sigma^* \\), jeśli \\( M \\) akceptuje słowo \\( x \\in \\Sigma^* \\) wtedy i tylko wtedy, gdy \\( x \\in L \\).\n\n**Definicja 2:**\nMówimy, że maszyna \\( M \\) rozstrzyga o języku \\( L \\subseteq \\Sigma^* \\), jeśli \\( M \\) go akceptuje oraz dla każdego słowa \\( x \\in \\Sigma^* \\) kończy działanie.\n\n**Notacja:**\n- \\( M \\) - maszyna Turinga\n- \\( L(M) \\) - język akceptowany przez \\( M \\)\n\n### Klasa języków\n\n\\[\n\\text{RE} = \\left\\{ L \\subseteq \\Sigma^* \\middle| (\\exists M \\in \\mathcal{N}) \\left[ L(M) = L \\right] \\right\\}\n\\]\n\n\\[\n\\text{R} = \\left\\{ L \\subseteq \\Sigma^* \\middle| (\\exists M \\in \\mathcal{N}) \\left[ M \\text{ rozstrzyga o języku } L \\right] \\right\\}\n\\]\n\n\\[\n\\text{coRE} = \\left\\{ \\overline{L} \\middle| L \\in \\text{RE} \\right\\}\n\\]\n\n### Diagram\n\n\\begin{tikzpicture}\n  \\draw (0,0) rectangle (10,5);\n\\end{tikzpicture}"
+  },
+  {
+    "file": "frame_001038_t02076.jpg",
+    "timestamp": 2076.0,
+    "text": "Slajd zawiera następujące notatki:\n\nTryb precyzyjny\n\n\\[\n\\text{R = } \\{ L \\subseteq \\Sigma^* \\mid (\\exists \\text{TM } n) \\text{[nieczytelne]}\n\\]\n\n\\[\n\\text{coRE = } \\{ \\overline{L} \\mid L \\in \\text{RE} \\}\n\\]\n\nZbiór wszystkich jaz."
+  },
+  {
+    "file": "frame_001069_t02138.jpg",
+    "timestamp": 2138.0,
+    "text": "Slajd zawiera następujące elementy:\n\n1. Tekst:\n   - \"Tryb precyzyjny\"\n   - \"go słowa x∈Σ*\"\n   - \"zbiór wszystkich języków\"\n\n2. Formuły matematyczne:\n   - \\( R = \\{ L \\subseteq \\Sigma^* | \\exists M \\in \\mathcal{N} \\} \\)\n   - \\( \\text{recursive} \\)\n   - \\( \\text{coRE} = \\{ \\overline{L} | L \\in \\text{RE} \\} \\)\n\n3. Diagram:\n   - Zawiera trzy集:\n     - \\( R \\)\n     - \\( \\text{RE} \\)\n     - \\( \\text{coRE} \\)\n   - Diagram przedstawia relację między tymi集ami."
+  },
+  {
+    "file": "frame_001093_t02186.jpg",
+    "timestamp": 2186.0,
+    "text": "### Slide Content:\n\n#### Definicje:\n\n1. **Mającym maszynę Turinga M akceptuje język L ⊆ Σ***:\n   Jeśli M akceptuje słowo x ∈ Σ* wtedy x ∈ L.\n\n2. **Mającym maszynę Turinga M rozszerza o język L ⊆ Σ***:\n   Jeśli M go akceptuje oraz dla każdego słowa x ∈ Σ* korzyścią działania.\n\n#### Notacja:\n\n- M - maszyna Turinga\n- L(M) - język akceptowany przez M\n\n#### Definicje:\n\n- **RE = {L ⊆ Σ* | (∃M i n) [L(M) = L]}**\n  - recursively enumerable\n- **R = {L ⊆ Σ* | (∃M i n) [M rozszerza o języku L]}**\n  - recursive\n- **coRE = {L | L ∈ RE}**\n\n#### Diagram:\n\n- Zbiór wszystkich języków\n  - RE\n  - coRE\n  - R"
+  },
+  {
+    "file": "frame_001248_t02496.jpg",
+    "timestamp": 2496.0,
+    "text": "Teza Turinga-Churcha\n\nPojęcie maszyny Turinga jest równoważne intuicyjnemu pojęciu algorytmu."
+  },
+  {
+    "file": "frame_001322_t02644.jpg",
+    "timestamp": 2644.0,
+    "text": "Teza Turinga-Churcha\n\nPonieważ maszyny Turinga jut\nrośmowazne intuicyjne mu\npojęciu algorytmu\n\nTryb precyzyjny\n\nRozszerzenia maszyny Turinga\n1."
+  },
+  {
+    "file": "frame_001340_t02680.jpg",
+    "timestamp": 2680.0,
+    "text": "Tryb precyzyjny\n\nRozszerzenia maszyny Turinga\n1. MT z taśmą nieskończoną w obie strony\n\n\\begin{equation}\n\\begin{array}{c}\n\\text{nieczytelne} \\\\\n\\text{intuicyjne mu} \\\\\n\\text{pojawn algorytmu}\n\\end{array}\n\\end{equation}\n\n\\begin{equation}\n\\begin{array}{c}\n\\text{Rozszerzenia maszyny Turinga} \\\\\n1. \\text{MT z taśmą nieskończoną w obie strony}\n\\end{array}\n\\end{equation}"
+  },
+  {
+    "file": "frame_001351_t02702.jpg",
+    "timestamp": 2702.0,
+    "text": "### Teza Turinga-Churcha\n\nPojęcie maszyny Turinga jest równoważne intuicyjnemu pojęciu algorytmu.\n\n### Rozszerzenia maszyny Turinga\n\n1. MT z taśmą nieskończoną w obie strony\n   \\[\n   \\begin{array}{c}\n   \\hline\n   \\hline\n   \\hline\n   \\h"
+  },
+  {
+    "file": "frame_001367_t02734.jpg",
+    "timestamp": 2734.0,
+    "text": "Teza Turinga-Churcha\n\nPojęcie maszyny Turinga jest równoważne intuicyjnemu pojęciu algorytmu.\n\nRozszerzenia maszyny Turinga\n\n1. MT z taśmą nieskończoną w obie strony\n\n2. Maszyna k-taśmowa (k ∈ IN, stała)"
+  },
+  {
+    "file": "frame_001403_t02806.jpg",
+    "timestamp": 2806.0,
+    "text": "Teza Turinga-Churcha\n\nPojęcie maszyny Turinga jest równoważne intuicyjnemu pojęciu algorytmu.\n\nRozszerzenia maszyny Turinga\n\n1. MT z taśmą nieskończoną w obie strony\n\n2. Maszyna k-taśmowa (k ∈ IN, stała)\n\n\\[\n\\delta: \\left( \\Gamma^k \\times Q \\right) \\rightarrow \\left( \\Gamma^k \\times Q \\times \\{ \\leftarrow, \\rightarrow, \\cdot \\}^k \\right)\n\\]"
+  },
+  {
+    "file": "frame_001404_t02808.jpg",
+    "timestamp": 2808.0,
+    "text": "Slajd jest pusty."
+  },
+  {
+    "file": "frame_001416_t02832.jpg",
+    "timestamp": 2832.0,
+    "text": "Teza Turinga-Churcha\n\nPojęcie maszyny Turinga jest równoważne intuicyjnemu pojęciu algorytmu\n\nRozszerzenia maszyny Turinga\n1. MT z taśmą nieskończoną w obie strony\n\n2. Maszyna k-taśmowa (k ∈ IN, stała)\n\n\\[\n\\delta: \\left( \\Gamma^k \\times Q \\right) \\rightarrow \\left( \\Gamma^k \\times Q \\times \\{ \\leftarrow, \\rightarrow, \\cdot \\}^k \\right)\n\\]\n\n\\[\nk = 3\n\\]\n\n\\[\n\\delta(a, b, a, q) = (b, c, a, q)\n\\]"
+  },
+  {
+    "file": "frame_001417_t02834.jpg",
+    "timestamp": 2834.0,
+    "text": "K = 3\n\nδ(a, b, a, q) = (b, c, a, q')."
+  },
+  {
+    "file": "frame_001430_t02860.jpg",
+    "timestamp": 2860.0,
+    "text": "Tryb precyzyjny\n\n\\[\nk = 3\n\\]\n\n\\[\n\\delta(a, b, a, q) = (b, c, a, q', \\leftarrow, \\leftarrow, \\cdot)\n\\]"
+  },
+  {
+    "file": "frame_001452_t02904.jpg",
+    "timestamp": 2904.0,
+    "text": "Teza Turinga-Churcha\n\nPojęcie maszyny Turinga jest równoważne intuicyjnemu pojęciu algorytmu\n\nRozszerzenia maszyny Turinga\n\n1. MT z taśmą nieskończoną w obie strony\n\n2. Maszyna k-taśmowa (k ∈ IN, stała)\n\nδ: (Γ^k × Q) → (Γ^k × Q × {←, →, .3^k})"
+  },
+  {
+    "file": "frame_001458_t02916.jpg",
+    "timestamp": 2916.0,
+    "text": "Nie ma żadnych formuł matematycznych ani diagramów na tej stronie."
+  },
+  {
+    "file": "frame_001525_t03050.jpg",
+    "timestamp": 3050.0,
+    "text": "Twierdzenie: Niech L będzie pewnym językiem. L jest akceptowalny przez maszynę k-taśmową, oto. gdy jest akceptowalny przez 1-taśmową maszynę Turinga.\n\n\\[\n\\begin{aligned}\n& \\text{Niech } L \\text{ będzie pewnym językiem. } L \\text{ jest akceptowalny} \\\\\n& \\text{przez maszynę k-taśmową, oto. gdy jest akceptowalny} \\\\\n& \\text{przez 1-taśmową maszynę Turinga.}\n\\end{aligned}\n\\]"
+  },
+  {
+    "file": "frame_001526_t03052.jpg",
+    "timestamp": 3052.0,
+    "text": "Nie ma żadnych tekstów, formuł matematycznych ani kodu na tej stronie."
+  },
+  {
+    "file": "frame_001544_t03088.jpg",
+    "timestamp": 3088.0,
+    "text": "Twierdzenie: Jeśli język L jest akceptowany przez maszynę k-taśmową, to jest akceptowany przez maszynę Turinga.\n\nDowód:\n\n\\[\n\\text{Nie jest jasne, co oznaczają symbole w nawiasach.}\n\\]"
+  },
+  {
+    "file": "frame_001550_t03100.jpg",
+    "timestamp": 3100.0,
+    "text": "Slajd 1 - Taimowa maszyna Turinga\n\nDowód\n\n1. Jeśli L jest akcept."
+  },
+  {
+    "file": "frame_001556_t03112.jpg",
+    "timestamp": 3112.0,
+    "text": "\\textbf{Tw} Niech \\( L \\) będzie pewnym językiem. \\( L \\) jest akceptowalny przez maszynę k-tajmową, oto, gdy jest akceptowalny przez 1-tajmową maszynę Turinga.\n\n\\textbf{Dowód}\n\n\\textbf{1} Jeśli \\( L \\) jest akceptowalny przez 1-tajmową MT\n\n\\[\n\\mathcal{M}^k = Q \\times \\{ \\leftarrow, \\rightarrow, \\cdot, \\exists^k \\}\n\\]"
+  },
+  {
+    "file": "frame_001562_t03124.jpg",
+    "timestamp": 3124.0,
+    "text": "Dowód\n\n1. Jeśli L jest akceptowalny, to 1-ta wersja jest akceptowalna."
+  },
+  {
+    "file": "frame_001568_t03136.jpg",
+    "timestamp": 3136.0,
+    "text": "Twierdzenie: Jeśli L jest językiem akceptowanym przez maszynę k-taśmową, to jest język akceptowany przez 1-taśmową maszynę Turinga.\n\nDowód:\n1. Jeśli L jest językiem akceptowanym przez 1-taśmową MT, to jest język akceptowany przez k-taśmową MT.\n\n\\[\n\\begin{aligned}\n& \\text{Nieczytelne} \\\\\n& \\text{Nieczytelne} \\\\\n& \\text{Nieczytelne} \\\\\n& \\text{Nieczy"
+  },
+  {
+    "file": "frame_001576_t03152.jpg",
+    "timestamp": 3152.0,
+    "text": "Twierdzenie: Jeśli L jest językiem akceptowanym przez maszynę k-taśmową, to jest język akceptowany przez maszynę 1-taśmową Turinga.\n\nDowód:\n1. Jeśli L jest akceptowany przez 1-taśmową MT, to jest akceptowany przez k-taśmową MT.\n\n\\[\n\\begin{aligned}\n&\\text{Dowód:} \\\\\n&\\text{1. Jeśli L jest akceptowany przez 1-taśmową MT, to jest akceptowany przez k-taśmową MT.}\n\\end{aligned}\n\\]\n\n\\[\n\\begin{aligned}\n&\\text{Dowód:} \\\\\n&\\text{1. Jeśli L jest akceptowany przez 1-taśmową MT, to jest akceptowany przez k-taśmową MT.}\n\\end{aligned}\n\\]"
+  },
+  {
+    "file": "frame_001584_t03168.jpg",
+    "timestamp": 3168.0,
+    "text": "Na slajdzie znajduje się następujący tekst:\n\n\\textbf{Twierdzenie:} Jeśli język \\( L \\) jest akceptowany przez maszynę Turinga, to język \\( L \\) jest akceptowany przez \\( k \\)-tasmową maszynę Turinga.\n\n\\textbf{Dowód:}\n\\begin{enumerate}\n    \\item Jeśli język \\( L \\) jest akceptowany przez \\( 1 \\)-tasmową maszynę Turinga, to język \\( L \\) jest akceptowany przez \\( k \\)-tasmową maszynę Turinga.\n\\end{enumerate}\n\n\\textbf{Dowód:}\n\\begin{enumerate}\n    \\item Jeśli język \\( L \\) jest akceptowany przez \\( 1 \\)-tasmową maszynę Turinga, to język \\( L \\) jest akceptowany przez \\( k \\)-tasmową maszynę Turinga.\n\\end{enumerate}\n\n\\[\n\\text{Ogólnie!}\n\\]\n\n\\[\n\\text{Jeśli język } L \\text{ jest akceptowany przez } k \\text{-tasmową maszynę Turinga, to język } L \\text{ jest akceptowany przez } k \\text{-tasmową maszynę Turinga.}\n\\]\n\n\\[\n\\text{Jeśli język } L \\text{ jest akceptowany przez } k \\text{-tasmową maszynę Turinga, to język } L \\text{ jest akceptowany przez } k \\text{-tasmową maszynę Turinga.}\n\\]\n\n\\text{Jeśli język } L \\text{ jest akceptowany przez } k \\text{-tasmową maszynę Turinga, to język } L \\text{ jest akceptowany przez } k \\text{-tasmową maszynę Turinga.}\n\n\n\n\n\n\n\n\\text{Jeśli język"
+  },
+  {
+    "file": "frame_001598_t03196.jpg",
+    "timestamp": 3196.0,
+    "text": "Twierdzenie: Jeśli L jest językiem akceptowanym przez maszynę k-taśmową, to jest język akceptowany przez maszynę Turinga.\n\nDowód:\n1. Jeśli L jest akceptowany przez 1-taśmową MT, to L jest akceptowany przez k-taśmową MT.\n2. Jeśli L jest akceptowany przez k-taśmową MT, to L jest akceptowany przez 1-taśmową MT.\n\n\\[\n\\begin{aligned}\n&\\text{Jeśli L jest akceptowany przez 1-taśmową MT, to L jest akceptowany przez k-taśmową MT.} \\\\\n&\\text{Jeśli L jest akceptowany przez k-taśmową MT, to L jest akceptowany przez 1-taśmową MT.}\n\\end{aligned}\n\\]\n\n\\[\n\\begin{aligned}\n&\\text{Jeśli L jest akceptowany przez 1-taśmową MT, to L jest akceptowany przez k-taśmową MT.} \\\\\n&\\text{Jeśli L jest akceptowany przez k-taśmową MT, to L jest akceptowany przez 1-taśmową MT.}\n\\end{aligned}\n\\]"
+  },
+  {
+    "file": "frame_001614_t03228.jpg",
+    "timestamp": 3228.0,
+    "text": "### Slide Content:\n\n#### Tryb precyzyjny\n\n1. Jeśli L jest akceptowalny przez 1-taśmową maszynę Turinga\n2. Jeśli L jest akceptowalny przez k-taśmową maszynę Turinga\n   - to należy udowodnić\n   - zastosujemy sy\n\n#### Dowód\n\n1. Jeśli L jest akceptowalny przez 1-taśmową maszynę Turinga\n2. Jeśli L jest akceptowalny przez k-taśmową maszynę Turinga\n   - to należy udowodnić\n   - zastosujemy sy\n\n#### Struktura:\n\n1. Jeśli L jest akceptowalny przez 1-taśmową maszynę Turinga\n2. Jeśli L jest akceptowalny przez k-taśmową maszynę Turinga\n   - to należy udowodnić\n   - zastosujemy sy\n\n#### Formuły:\n\n\n#### Diagram:\n\nNie ma diagramów na slide'u."
+  },
+  {
+    "file": "frame_001624_t03248.jpg",
+    "timestamp": 3248.0,
+    "text": "Twierdzenie: Jeśli L jest językiem akceptowanym przez maszynę k-taśmową, to jest język akceptowany przez maszynę Turinga.\n\nDowód:\n1. Jeśli L jest akceptowany przez 1-taśmową MT, to jest akceptowany przez k-taśmową MT.\n2. Jeśli L jest akceptowany przez k-taśmową MT, to należy udowodnić, że zastosujemy symulację.\n\n\\[\n\\begin{aligned}\n&\\text{Jeśli L jest akceptowany przez 1-taśmową MT, to jest akceptowany przez k-taśmową MT.} \\\\\n&\\text{Jeśli L jest akceptowany przez k-taśmową MT, to należy udowodnić, że zastosujemy symulację.}\n\\end{aligned}\n\\]"
+  },
+  {
+    "file": "frame_001627_t03254.jpg",
+    "timestamp": 3254.0,
+    "text": "Ten slajd jest pusty."
+  },
+  {
+    "file": "frame_001632_t03264.jpg",
+    "timestamp": 3264.0,
+    "text": "Tryb precyzyjny\n\nnieczytelne"
+  },
+  {
+    "file": "frame_001680_t03360.jpg",
+    "timestamp": 3360.0,
+    "text": "Maszyna symulowana\n\n\\begin{tabular}{|c|c|}\n\\hline\n\\begin{tabular}{c}\nx y x x \\\\\n\\hline\n\\end{tabular} & \\begin{tabular}{c}\nMaszyna \\\\\n\\hline\n\\end{tabular} \\\\\n\\begin{tabular}{c}\nx y y y x \\\\\n\\end{tabular} & \\begin{tabular}{c}\n\\end{tabular} \\\\\n\\begin{tabular}{c}\nx x [y] \\\\\n\\end{tabular} & \\begin{tabular}{c}\n\\end{tabular} \\\\\n\\textcircled{8} q \\\\\n\\end{tabular}\n\n\\begin{tabular}{|c|}\n\\end{tabular}\n\n\\begin{tabular}{|c|}\n\\end{tabular}"
+  },
+  {
+    "file": "frame_001689_t03378.jpg",
+    "timestamp": 3378.0,
+    "text": "Tryb precyzyjny\n\nMaszyna symulacyjna\n\n\\[\n\\sqrt{8} \\cdot q'\n\\]\n\nSchemat dowodu"
+  },
+  {
+    "file": "frame_001690_t03380.jpg",
+    "timestamp": 3380.0,
+    "text": "Maszyna symulowana\n\n\\begin{tabular}{|c|}\n\\hline\n\\begin{tabular}{|c|}\n\\hline\n\\begin{tabular}{|c|}\n\\hline"
+  },
+  {
+    "file": "frame_001710_t03420.jpg",
+    "timestamp": 3420.0,
+    "text": "Maszyna symulowana\n\n\\begin{tabular}{|c|}\n\\hline\nxyxx \\\\\n\\hline\nxyyyx \\\\\n\\hline\n\\end{tabular}\n\nMaszyna symulująca\n\n\\begin{tabular}{|c|}\nxxyyyx \\\\\n\\end{tabular}\n\nSchemat dowodu\n\n(i) reprezentacja maszyny symulowanej na symulującej"
+  },
+  {
+    "file": "frame_001716_t03432.jpg",
+    "timestamp": 3432.0,
+    "text": "Maszyna symulowana\n\n\\begin{tabular}{|c|}\n\\hline\nxyxx \\\\\n\\hline\nxyyyx \\\\\n\\hline\n\\end{tabular}\n\nMaszyna symulująca\n\n\\begin{tabular}{|c|}\nxxyyyx \\\\\n\\end{tabular}\n\nSchemat dowodu\n\n(i) reprezentacja konfiguracji maszyny symulowanej na symulującej"
+  },
+  {
+    "file": "frame_001720_t03440.jpg",
+    "timestamp": 3440.0,
+    "text": "Slajd zawiera napisy i formuły matematyczne w języku polskim. Tekst na slajdzie brzmi:\n\n```\nMaszyna symulująca\n#|√[S] q'\n```\n\nSlajd nie zawiera żadnych wykresów lub diagramów."
+  },
+  {
+    "file": "frame_001721_t03442.jpg",
+    "timestamp": 3442.0,
+    "text": "Maszyna symulowana\n\n\\begin{tabular}{|c|c|}\n\\hline\n\\begin{tabular}{c}\n\\textbf{Tryb precyzyjny} \\\\\n\\end{tabular} & \\begin{tabular}{c}\n\\textbf{Maszyna symulująca} \\\\\n\\end{tabular} \\\\\n\\hline\n\\begin{tabular}{c}\n\\textbf{Maszyna symulowana} \\\\\n\\end{tabular} & \\begin{tabular}{c}\n\\textbf{Maszyna symulująca} \\\\\n\\end{tabular} \\\\\n\\hline\n\\begin{tabular}{c}\n\\textbf{Tryb precyzyjny} \\\\\n\\end{tabular} & \\begin{tabular}{c}\n\\textbf{Maszyna symulująca} \\\\\n\\end{tabular} \\\\\n\\textbf{Tryb precyzyjny} \\\\\n\\"
+  },
+  {
+    "file": "frame_001736_t03472.jpg",
+    "timestamp": 3472.0,
+    "text": "Maszyna symulowana\n\nTryb precyzyjny\n\n\\[\nM = (\\Gamma, \\Sigma, Q, \\delta, q_s, q_h, q_{N_1}, \\square)\n\\]\n\nMaszyna symulująca\n\n\\[\nM' = (\\Gamma', \\Sigma, Q', \\delta')\n\\]\n\nSchemat dowodu\n\n(i) reprezentacja konfiguracji maszyny symulowanej na symulującej"
+  },
+  {
+    "file": "frame_001741_t03482.jpg",
+    "timestamp": 3482.0,
+    "text": "Maszyna symulowana\n\n\\[\n\\begin{array}{c}\n\\text{Wy} \\\\\n\\text{xy} \\\\\n\\text{xx} \\\\\n\\text{xy} \\\\\n\\text{yy} \\\\\n\\text{yx} \\\\\n\\text{xy} \\\\\n\\text{yy} \\\\\n\\text{yx} \\\\\n\\text{yy} \\\\\n\\text{yx} \\\\\n\\text{"
+  },
+  {
+    "file": "frame_001784_t03568.jpg",
+    "timestamp": 3568.0,
+    "text": "Maszyna symulowana\n\n\\begin{tabular}{|c|c|}\n\\hline\n\\begin{tabular}{c}\n\\#x y x x \\\\\nx y y y x \\\\\n\\end{tabular} & \\begin{tabular}{c}\n\\#x y x x \\#x y y y x \\#x x y \\# \\\\\n\\end{tabular} \\\\\n\\hline\n\\begin{tabular}{c}\n\\#x x \\#y \\\\\n\\end{tabular} & \\begin{tabular}{c}\n\\#x y x x \\#x y y y x \\#x x y \\# \\\\\n\\end{tabular} \\\\\n\\hline\n\\begin{tabular}{c}\n\\#x x \\#y \\\\\n\\end{tabular} & \\begin{tabular}{c}\n\\#x y x x \\#x y y y x \\#x x y \\# \\\\\n\\end{tabular} \\\\\n\\#q \\\\\n\\#q' \\\\\n\\end{tabular}\n\n\\[\nM = (\\Gamma, \\Sigma, Q, \\delta, q_s, q_y, q_n, \\square)\n\\]\n\nMaszyna symulująca\n\n\\begin{tabular}{|c|c|}\n\\#q' \\\\\n\\#q' \\\\\n\\end{tabular}\n\n\\[\nM' = (\\Gamma', \\Sigma, Q', \\delta', q_s, q_y, q_n, \\square)\n\\]\n\n\\[\n\\Gamma' = \\Gamma \\cup \\{\\# \\} \\cup \\ldots\n\\]\n\nSchemat dowodu\n\n(i) reprezentacja konfiguracji maszyny symulowanej na symulującej"
+  },
+  {
+    "file": "frame_001854_t03708.jpg",
+    "timestamp": 3708.0,
+    "text": "Maszyna symulowana\n\n\\begin{tabular}{|c|c|}\n\\hline\n\\begin{tabular}{c}\n\\# \\\\\n\\hline\n\\end{tabular} & \\begin{tabular}{c}\n\\# \\\\\n\\hline\n\\end{tabular} \\\\\n\\begin{tabular}{c}\n\\# \\\\\n\\end{tabular} & \\begin{tabular}{c}\n\\end{tabular} \\\\\n\\begin{tabular}{c}\n\\end{tabular} & \\begin{tabular}{c}\n\\end{tabular} \\\\\n\\end{tabular}\n\n\\begin{tabular}{|c|c|}\n\\end{tabular}\n\n\\begin{tabular}{|c|c|}\n\\end{tabular}"
+  },
+  {
+    "file": "frame_001876_t03752.jpg",
+    "timestamp": 3752.0,
+    "text": "### Maszyna symulowana\n\n\\[\n\\begin{array}{l}\n\\text{Maszyna symulowana} \\\\\n\\text{Wyjście} \\\\\n\\text{Wyjście} \\\\\n\\text{Wyjście} \\\\\n\\text"
+  },
+  {
+    "file": "frame_001881_t03762.jpg",
+    "timestamp": 3762.0,
+    "text": "Tryb precyzyjny\n\n(c) reprezentacja konfiguracji maszyny symulowanej na symulującej\n\n(ii) wykonanie pojedynczej operacji\n\n\\[\n\\Gamma' = \\Sigma \\cup \\{\\#, \\square\\} \\cup \\{s' \\mid s \\in \\Gamma\\}\n\\]"
+  },
+  {
+    "file": "frame_001883_t03766.jpg",
+    "timestamp": 3766.0,
+    "text": "(c) reprezentacja konfiguracji maszyny symulowanej na symulującej\n\n(ii) wykonanie pojedynczego kroku.\n\n\\(\\delta', q_s, q_y, q_n, \\square\\)\n\n\\(\\{s' \\mid s \\in \\Gamma\\}\\)"
+  },
+  {
+    "file": "frame_001884_t03768.jpg",
+    "timestamp": 3768.0,
+    "text": "### Maszyna symulowana\n\n\\[\n\\begin{aligned}\n& \\text{Maszyna symulowana} \\\\\n& \\text{Wyjście} \\\\\n& \\text{Wyjście} \\\\\n& \\text{Wyjście} \\\\\n& \\text{Wyj"
+  },
+  {
+    "file": "frame_001886_t03772.jpg",
+    "timestamp": 3772.0,
+    "text": "### Slide Content\n\n#### Sekcja 1: Definicja Maszyny Turinga\n\n**Definicja:**\nNiech \\( M = (\\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square) \\) będzie maszyną Turinga. Definiujemy relację \\( \\stackrel{M}{\\rightarrow} \\) między konfiguracjami \\( M \\) w następujący sposób:\n\n- Jeśli \\( \\delta(l, q) = (c, q', \\leftarrow) \\) to:\n  \\[\n  \\alpha q l \\beta \\stackrel{M}{\\rightarrow} \\alpha q' \\alpha c \\beta\n  \\]\n- Jeśli \\( \\delta(l, q) = (c, q', \\rightarrow) \\) to:\n  \\[\n  \\alpha q l \\beta \\stackrel{M}{\\rightarrow} \\alpha c q' \\beta \\square\n  \\]\n- Jeśli \\( \\delta(l, q) = (c, q', \\leftarrow) \\) to:\n  \\[\n  \\varepsilon q l \\beta \\stackrel{M}{\\rightarrow} \\varepsilon q' c \\beta \\square\n  \\]\n\n#### Sekcja 2: Relacja \\( \\stackrel{M}{\\rightarrow} \\)\n\n- Jeśli \\( \\delta(l, q) = (c, q', \\leftarrow) \\) to:\n  \\alpha q l \\beta \\stackrel{M}{\\rightarrow} \\alpha q' \\alpha c \\beta\n- Jeśli \\( \\delta(l, q) = (c, q', \\rightarrow) \\) to:\n  \\alpha q l \\beta \\stackrel{M}{\\rightarrow} \\alpha c q' \\beta \\square\n  \\varepsilon q l \\beta \\stackrel{M}{\\rightarrow} \\varepsilon q' c \\beta \\square\n\n#### Sekcja 3: Definicja Akceptacji\n\nDefinicja \\( M \\) akceptuje (odnucie) słowo \\( x \\in \\Sigma^* \\) jeśli:\n- \\( q_S \\stackrel{M}{\\rightarrow}^* q_Y \\beta \\) gdzie \\( \\alpha \\in \\Gamma^* \\), \\( \\beta \\in \\Gamma^+ \\).\n- Jeśli \\( M \\) akceptuje słowo \\( x \\), to mówimy, że dniał u mieniono.\n\n#### Sekcja 4: Definicja Konfiguracji\n\nM = (\\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square)\n\n- \\( \\alpha q \\beta \\), \\( \\times q' \\gamma \\) - dwa konfiguracje \\( M \\).\n\n#### Sekcja 5: Definicja Relacji \\( \\stackrel{M}{\\rightarrow} \\)\n\n- Jeśli istnieje ciąg konfiguracji:\n  \\alpha_0 q_0 \\beta_0, \\alpha_1 q_1 \\beta_1, \\ldots, \\alpha_t q_t \\beta_t,\n  to:\n  \\alpha_0 q_0 \\beta_0 \\stackrel{M}{\\rightarrow} \\alpha q \\beta\n  \\alpha_t q_t \\beta_t \\stackrel{M}{\\rightarrow} \\times q' \\gamma\n  dla \\( i \\in"
+  },
+  {
+    "file": "frame_001887_t03774.jpg",
+    "timestamp": 3774.0,
+    "text": "```\ndef\nM=(Σ,Γ,Q,δ,qS,qY,qM□)\n\nαqβ, xq'y - dwa konfiguracje M\n\nNawijmy, że:\nαqβ +*M xq'y\n\njeśli istnieje ciąg konfiguracji\nα0q0β0, α1q1β1, ..., αtqtβt,\n\ntuli że:\n- α0q0β0 = αqβ\n- αtqtβt = xq'y\n- dla i ∈ {1, ..., t}: αi-1qi-1βi-1 1M αiqiβi\n\ndef M akceptuje (odnucia) słowo x ∈ Σ* jeśli\nqSx 1M* xqYβ (xqWβ), gdzie α ∈ Γ*, β ∈ Γ+\n\njeśli M ani nie akceptuje słowa x, to mówimy że drzewo u nieskończoności\nΓ+ = ΓΓ*\n```"
+  },
+  {
+    "file": "frame_001899_t03798.jpg",
+    "timestamp": 3798.0,
+    "text": "Maszyna symulowana\n\n\\begin{tabular}{|c|c|}\n\\hline\n\\begin{tabular}{c}\n\\(\\text{xyxx}\\) \\\\\n\\(\\text{xyyyx}\\) \\\\\n\\(\\text{xxyyyx}\\)\n\\end{tabular} & \\begin{tabular}{c}\n\\(\\text{#xyx}\\) \\\\\n\\(\\text{xyx}\\) \\\\\n\\(\\text{#xyyyx}\\) \\\\\n\\(\\text{#xxyyyx}\\) \\\\\n\\(\\text{#xxyx}\\) \\\\\n\\(\\text{#xy}\\) \\\\\n\\(\\text{#}\\)\n\\end{tabular} \\\\\n\\hline\n\\end{tabular}\n\n\\[\nM = (\\Gamma, \\Sigma, Q, \\delta, q_s, q_y, q_n, \\square)\n\\]\n\nMaszyna symulująca\n\n\\begin{tabular}{|c|c|}\n\\hline\n\\begin{tabular}{c}\n\\(\\text{1-tasma}\\) \\\\\n\\(\\text{2-tasma}\\) \\\\\n\\(\\text{3-tasma}\\)\n\\end{tabular} & \\begin{tabular}{c}\n\\(\\text{#}\\) \\\\\n\\(\\text{xyx}\\) \\\\\n\\(\\text{x}\\) \\\\\n\\(\\text{#}\\) \\\\\n\\(\\text{xyyyx}\\) \\\\\n\\(\\text{x}\\) \\\\\n\\(\\text{#}\\) \\\\\n\\(\\text{xy}\\) \\\\\n\\(\\text{#}\\)\n\\end{tabular} \\\\\n\\end{tabular}\n\n\\[\nM' = (\\Gamma', \\Sigma, Q', \\delta', q_s, q_y, q_n, \\square)\n\\]\n\n\\[\n\\Gamma' = \\Gamma \\cup \\{\\#\\} \\cup \\{s' \\mid s \\in \\Gamma\\}\n\\]\n\nSchemat dowodu\n\n(i) reprezentacja konfiguracji maszyny symulowanej na symulującej\n\n(ii) wykonanie pojedynczego kroku"
+  },
+  {
+    "file": "frame_001907_t03814.jpg",
+    "timestamp": 3814.0,
+    "text": "### Maszyna symulowana\n\n\\[\nM = (\\Gamma, \\Sigma, Q, \\delta, q_s, q_y, q_n, \\square)\n\\]\n\n### Maszyna symulująca\n\n\\[\nM' = (\\Gamma', \\Sigma, Q', \\delta', q_s, q_y, q_n, \\square)\n\\]\n\n\\[\n\\Gamma' = \\Gamma \\cup \\{\\# \\} \\cup \\{ s' \\mid s \\in \\Gamma \\}\n\\]\n\n### Schemat dowodu\n\n(i) Reprezentacja konfiguracji maszyny symulowanej na symulującej\n\n(ii) Wykonanie pojedynczego kroku - pustą głowicę."
+  },
+  {
+    "file": "frame_001930_t03860.jpg",
+    "timestamp": 3860.0,
+    "text": "### Schemat dowodu\n\n(i) Reprezentacja konfiguracji maszyny symulowanej na symulacji\n\n(ii) Wykonanie pojedynczego kroku\n- Przysłanjaj głowicę od pierwszego do ostatniego `#` zapamiętując (w stanie) podglądane przez symulowaną maszynę symbole\n\n\\[\n\\begin{aligned}\n& \\text{Maszyna symulowana} \\\\\n& \\text{Maszyna symulująca} \\\\\n& \\text{1-tasma} \\\\\n& \\text{2-tasma} \\\\\n& \\text{3-tasma} \\\\\n& \\text{M} = (\\Gamma, \\Sigma, Q, \\delta, q_s, q_h, q_{N}, \\square) \\\\\n& \\text{M'} = (\\Gamma', \\Sigma, Q', \\delta', q_s, q_h, q_{N}, \\square) \\\\\n& \\Gamma' = \\Gamma \\cup \\{ \\# \\} \\cup \\{ s' \\mid s \\in \\Gamma \\}\n\\end{aligned}\n\\]"
+  },
+  {
+    "file": "frame_001996_t03992.jpg",
+    "timestamp": 3992.0,
+    "text": "### Maszyna symulowana\n\n\\[\nM = (\\Gamma, \\Sigma, Q, \\delta, q_s, q_y, q_n, \\square)\n\\]\n\n### Maszyna symulująca\n\n\\[\nM' = (\\Gamma', \\Sigma, Q', \\delta', q_s, q_y, q_n, \\square)\n\\]\n\n\\[\n\\Gamma' = \\Gamma \\cup \\{\\#, s' \\mid s \\in \\Gamma\\}\n\\]\n\n### Schemat dowodu\n\n(i) Reprezentacja konfiguracji maszyny symulowanej na symulującej\n\n(ii) Wykonanie pojedynczego kroku\n- Przesunięcie głowicy od pierwszego do ostatniego \\# zapamiętując (w stanie) podglądane przez symulowaną maszynę symbole"
+  },
+  {
+    "file": "frame_002001_t04002.jpg",
+    "timestamp": 4002.0,
+    "text": "### Maszyna symulowana\n\n\\[\nM = (\\Gamma, \\Sigma, Q, \\delta, q_S, q_H, q_N, \\square)\n\\]\n\n### Maszyna symulująca\n\n\\[\nM' = (\\Gamma', \\Sigma, Q', \\delta', q_S, q_H, q_N, \\square)\n\\]\n\n\\[\n\\Gamma' = \\Gamma \\cup \\{\\#, s'\\} \\cup \\{s' \\mid s \\in \\Gamma\\}\n\\]\n\n### Schemat dowodu\n\n(i) Reprezentacja konfiguracji maszyny symulowanej na symulującej\n\n(ii) Wykonanie pojedynczego kroku\n- Przesunięcie głowicy od pierwszego do ostatniego \\# zapamiętującego (w stanie) podglądane przez symulowaną maszynę symbole\n- Utrzymanie głowicy."
+  },
+  {
+    "file": "frame_002023_t04046.jpg",
+    "timestamp": 4046.0,
+    "text": "Tryb precyzyjny\n\n(ii) wykonanie pojedynczego kroku\n- przesuwaj głowicę od pierwszego do ostatniego # [nieczytelne] (w stanie) podglądane przez symulowaną maszynę symułowaną\n- wdrążeniu głowicę od ostatniego # do pierwszego, wykonując tąże ruchy głowicą, jakie wykonatyły maszyna symułowaną.\n\n\\[\n\\{ s', q_y, q_n, \\square \\}\n\\]\n\n\\[\n\\{ s' \\mid s \\in \\Gamma \\}\n\\]"
+  },
+  {
+    "file": "frame_002075_t04150.jpg",
+    "timestamp": 4150.0,
+    "text": "### Maszyna symulowana\n\n\\[\nM = (\\Gamma, \\Sigma, Q, \\delta, q_s, q_y, q_n, \\square)\n\\]\n\n### Maszyna symulująca\n\n\\[\nM' = (\\Gamma', \\Sigma, Q', \\delta', q_s, q_y, q_n, \\square)\n\\]\n\n\\[\n\\Gamma' = \\Gamma \\cup \\{\\#, s' \\mid s \\in \\Gamma\\}\n\\]\n\n### Schemat dowodu\n\n(i) Reprezentacja konfiguracji maszyny symulowanej na symulującej\n\n(ii) Wykonanie pojedynczego kroku\n- Przesunięcie głowicy od pierwszego do ostatniego \\# zapamiętującego (w stanie) podglądane przez symulowaną maszynę symbole\n- Utrzymanie głowicy od ostatniego \\# do pierwszego, wykonując takie same ruchy głowicy, jakie wykonują maszyna symulowana"
+  },
+  {
+    "file": "frame_002079_t04158.jpg",
+    "timestamp": 4158.0,
+    "text": "Tryb precyzyjny\n\n\\[\n\\text{(ii) wykonanie pojedynczego}\n\\]\n\n- przesuwaj głowicę od pierw [nieczytelne] zapamiętując (w stanie) symulowaną maszynę symu\n- udrążamy głowicę od pierw [nieczytelne], wykonając to jąliu cykronatły mas\nPROBLEM!"
+  },
+  {
+    "file": "frame_002097_t04194.jpg",
+    "timestamp": 4194.0,
+    "text": "### Maszyna symulowana\n\n\\[\n\\begin{aligned}\n& \\text{Maszyna symulowana} \\\\\n& \\begin{array}{c}\n\\text{Wyjście} \\\\\n\\text{Wyjście} \\\\\n\\text{Wyjście} \\\\\n\\text{"
+  },
+  {
+    "file": "frame_002123_t04246.jpg",
+    "timestamp": 4246.0,
+    "text": "### Maszyna symulowana\n\n\\[\nM = (\\Gamma, \\Sigma, Q, \\delta, q_s, q_h, q_n, \\square)\n\\]\n\n### Maszyna symulująca\n\n\\[\nM' = (\\Gamma', \\Sigma, Q', \\delta', q_s, q_h, q_n, \\square)\n\\]\n\n\\[\n\\Gamma' = \\Gamma \\cup \\{\\#, s' \\mid s \\in \\Gamma\\}\n\\]\n\n### Schemat dowodu\n\n(i) Reprezentacja konfiguracji maszyny symulowanej na symulującej\n\n(ii) Wykonanie pojedynczego kroku\n- Przesunięcie głowicy od pierwszego do ostatniego \\# zapamiętującego (w stanie) podglądane przez symulację maszynę symbole\n- Utrzymanie głowicy od ostatniego \\# do pierwszego, wykonując takie same ruchy głowicy, jakie wykonują maszyna symulowana\n\n### Problem!\nPrzy symulowaniu kroku daną taśmę w prawo może się skończyć miejsce"
+  },
+  {
+    "file": "frame_002132_t04264.jpg",
+    "timestamp": 4264.0,
+    "text": "### Maszyna symulowana\n\n\\[\n\\begin{aligned}\n& \\text{Tryb precyzyjny} \\\\\n& M = (\\Gamma, \\Sigma, Q, \\delta, q_S, q_H, q_N, \\square)\n\\end{aligned}\n\\]\n\n### Maszyna symulująca\n\n\\[\n\\begin{aligned}\n& \\text{1-tażna} \\\\\n& \\text{2-tażna} \\\\\n& \\text{3-tażna}\n\\end{aligned}\n\\]\n\n\\[\n\\begin{aligned}\n& \\text{Tryb precyzyjny} \\\\\n& M' = (\\Gamma', \\Sigma, Q', \\delta', q_S, q_H, q_N, \\square) \\\\\n& \\Gamma' = \\Gamma \\cup \\{\\#, s'\\} \\cup \\{s' \\mid s \\in \\Gamma\\}\n\\end{aligned}\n\\]\n\n### Schemat dowodu\n\n& \\text{(i) reprezentacja konfiguracji} \\\\\n& \\text{maszyny symulowanej} \\\\\n& \\text{na symulującej} \\\\\n& \\text{(ii) wykonanie pojedynczego kroku} \\\\\n& \\text{- prawdziwą głowicę od pierwszego do ostatniego \\#} \\\\\n& \\text{zapisującą (w stanie) podglądane przez} \\\\\n& \\text{symulowaną maszynę symbole} \\\\\n& \\text{- utrzymywaną głowicę od ostatniego \\# do} \\\\\n& \\text{pierwszego, wykonującą takie same kroki,} \\\\\n& \\text{jako wykonywany maszyną symulowaną} \\\\\n& \\text{PROBLEM! Przy symulowania kroku} \\\\\n& \\text{danyj tażny w masz moze się skończyć} \\\\\n& \\text{mięże}\n\n### Diagram\n\n& \\text{Tryb precyzyjny} \\\\\n& \\text{Maszyna symulowana} \\\\\n& \\text{Maszyna symulująca}"
+  },
+  {
+    "file": "frame_002140_t04280.jpg",
+    "timestamp": 4280.0,
+    "text": "Tryb precyzyjny\n\n\\[\nM' = (\\Gamma', \\Sigma, Q', \\delta', q_s, q_y, q_n, \\square)\n\\]\n\n\\[\n\\Gamma' = \\Gamma \\cup \\{\\# \\} \\cup \\{ s' \\mid s \\in \\Gamma \\}\n\\]\n\n\\[\n\\begin{array}{|c|c|c|c|c|c|}\n\\hline\nx & y & x' & \\# & x & x' & y & \\# \\\\\n\\hline\n\\end{array}\n\\]\n\nJeśli wykonując krok o prawo trafiemy na \\# to musimy cały zanurzyć tam."
+  },
+  {
+    "file": "frame_002207_t04414.jpg",
+    "timestamp": 4414.0,
+    "text": "### Maszyna symulowana\n\n\\[\nM = (\\Gamma, \\Sigma, Q, \\delta, q_s, q_y, q_N, \\square)\n\\]\n\n### Maszyna symulująca\n\n\\[\nM' = (\\Gamma', \\Sigma, Q', \\delta', q_s, q_y, q_n, \\square)\n\\]\n\n\\[\n\\Gamma' = \\Gamma \\cup \\{\\#, s\\} \\cup \\{s' \\mid s \\in \\Gamma\\}\n\\]\n\n### Schemat dowodu\n\n1. **Reprezentacja konfiguracji maszyny symulowanej na symulującej**\n2. **Wykonanie pojedynczego kroku**\n   - Przesunięcie głowicy od pierwszego do ostatniego \\# zapamiętującego (w stanie) podglądane przez symulowaną maszynę symbole\n   - Utrzymanie głowicy od ostatniego \\# do pierwszego, wykonując takie same ruchy głowicy, jakie wykonuje maszyna symulowana\n\n### Problem!\nPrzy symulowaniu kroku daną taśmę w maszynie może się skończyć miejsce\n\n\\begin{array}{c}\nxyx \\cdot \\# x' y \\# \\\\\n\\hline\n\\end{array}\n\nJeśli wykonując krok w maszynie trafiamy na \\# to maszyna ta zawsze taśmę od tego \\# 1 pole w maszynie"
+  },
+  {
+    "file": "frame_002281_t04562.jpg",
+    "timestamp": 4562.0,
+    "text": "Tryb precyzyjny\n\nSchemat dowodu (c.d.)"
+  },
+  {
+    "file": "frame_002282_t04564.jpg",
+    "timestamp": 4564.0,
+    "text": "Na slajdzie znajduje się napis:\n\n```\nSchemat dowodu (c.d.)\n```"
+  },
+  {
+    "file": "frame_002294_t04588.jpg",
+    "timestamp": 4588.0,
+    "text": "### Maszyna symulowana\n\n\\[\nM = (\\Gamma, \\Sigma, Q, \\delta, q_s, q_h, q_n, \\square)\n\\]\n\n### Maszyna symulująca\n\n\\[\nM' = (\\Gamma', \\Sigma, Q', \\delta', q_s, q_h, q_n, \\square)\n\\]\n\n\\[\n\\Gamma' = \\Gamma \\cup \\{\\#, s\\} \\cup \\{s' \\mid s \\in \\Gamma\\}\n\\]\n\n### Schemat dowodu\n\n(i) Reprezentacja konfiguracji maszyny symulowanej na symulującej\n\n(ii) Wykonanie pojedynczego kroku\n- Przesunięcie głowicy od pierwszego do ostatniego \\# zapamiętującego (w stanie) podglądane przez symulację maszynę symbole\n- Utrzymanie głowicy od ostatniego \\# do pierwszego, wykonując takie same ruchy głowicy, jakie wykonują maszyna symulowana\n\n**PROBLEM!** Przy symulowaniu kroku daną taśmę w maszynie może się skończyć miejsce\n\n\\begin{array}{c}\n\\text{xyxx} \\\\\n\\text{xyyyx} \\\\\n\\text{xxyyyx} \\\\\n\\text{xyyyxy} \\\\\n\\text{xyxyxy} \\\\\n\\text{xyxyxy} \\\\\n\\text{xyxyxy} \\\\"
+  },
+  {
+    "file": "frame_002297_t04594.jpg",
+    "timestamp": 4594.0,
+    "text": "Schemat dowodu (c.d.)"
+  },
+  {
+    "file": "frame_002306_t04612.jpg",
+    "timestamp": 4612.0,
+    "text": "Schemat dowodu (c.d.)\n\n(iii) konwersja wejść"
+  },
+  {
+    "file": "frame_002341_t04682.jpg",
+    "timestamp": 4682.0,
+    "text": "Maszyna symulowana\n\n\\begin{tabular}{|c|c|}\n\\hline\n$x_1$ & $x_2$ \\\\\n\\hline\n$x_3$ & $x_n$ \\\\\n\\hline\n\\end{tabular}\n\nMaszyna symulująca\n\n\\begin{tabular}{|c|c|}\n\\end{tabular}\n\nSchemat dowodu (c.d.)\n\n(iii) konwersja wejść"
+  },
+  {
+    "file": "frame_002357_t04714.jpg",
+    "timestamp": 4714.0,
+    "text": "### Slide Content\n\n#### Maszyna symulowana\n\\[\n\\begin{array}{c}\nx_1 | x_2 | x_3 | \\ldots | x_n \\\\\n\\hline\n\\hline\n\\hline"
+  },
+  {
+    "file": "frame_002359_t04718.jpg",
+    "timestamp": 4718.0,
+    "text": "### Maszyna symulowana\n\n\\[\nM = (\\Gamma, \\Sigma, Q, \\delta, q_s, q_y, q_N, \\square)\n\\]\n\n### Maszyna symulująca\n\n\\[\nM' = (\\Gamma', \\Sigma, Q', \\delta', q_s, q_y, q_N, \\square)\n\\]\n\n\\[\n\\Gamma' = \\Gamma \\cup \\{\\#, s\\} \\cup \\{s' \\mid s \\in \\Gamma\\}\n\\]\n\n### Schemat dowodu\n\n(i) Reprezentacja konfiguracji maszyny symulowanej na symulującej\n\n(ii) Wykonanie pojedynczego kroku\n- Przesunięcie głowicy od pierwszego do ostatniego \\# zapamiętującego (w stanie) podglądane przez symulowaną maszynę symbole\n- Utrzymanie głowicy od ostatniego \\# do pierwszego, wykonując takie same ruchy głowicy, jakie wykonuje maszyna symulowana\n\n**PROBLEM!** Przy symulowaniu kroku daną taśmę w momencie sięgania się miejsca\n\n\\text{Jeśli wykonując krok w momencie trafiamy na \\# to musimy cały zawsześci taśmy od tego \\# 1 pole w momencie}"
+  },
+  {
+    "file": "frame_002364_t04728.jpg",
+    "timestamp": 4728.0,
+    "text": "Maszyna symulowana\n\n\\begin{tabular}{|c|c|c|c|}\n\\hline\n$x_{1}$ & $x_{2}$ & $x_{3}$ & $\\ldots$ & $x_{n}$ \\\\\n\\hline\n\\end{tabular}\n\n\\begin{tabular}{|c|}\n\\hline\n\\begin{tabular}{|c|}\n$\\delta$ \\\\\n$q_{s}$ \\\\\n\\end{tabular} \\\\\n\\end{tabular}\n\nMaszyna symulująca\n\n\\begin{tabular}{|c|c|c|c|}\n$x_{1}$ & $x_{2}$ & $x_{3}$ & $\\ldots$ & $x_{n}$ \\\\\n\\end{tabular}\n\n\\begin{tabular}{|c|}\n$\\delta^{1}$ \\\\\n$q_{s}$ \\\\\n\\end{tabular} \\\\\n\nSchemat dowodu (c.d.)\n\n(iii) konwersja wejść"
+  },
+  {
+    "file": "frame_002392_t04784.jpg",
+    "timestamp": 4784.0,
+    "text": "Maszyna symulowana\n\n\\begin{tabular}{|c|c|c|c|}\n\\hline\n$x_{1}$ & $x_{2}$ & $x_{3}$ & $\\ldots$ & $x_{n}$ \\\\\n\\hline\n\\end{tabular}\n\n\\begin{tabular}{|c|}\n\\hline\n\\begin{tabular}{|c|}\n$\\delta$ & $q_{s}$ \\\\\n\\end{tabular} \\\\\n\\end{tabular}\n\nMaszyna symulująca\n\n\\begin{tabular}{|c|c|c|c|}\n$x_{1}$ & $x_{2}$ & $x_{3}$ & $\\ldots$ & $x_{n}$ \\\\\n\\end{tabular}\n\n\\begin{tabular}{|c|}\n$\\delta^{1}$ & $q_{s}$ \\\\\n\\end{tabular} \\\\\n\nSchemat dowodu (c.d.)\n\n(iii) konwersja wejść\n\n\\begin{tabular}{|c|c|c|c|}\n\\# & $x_{1}$ & $x_{2}$ & $x_{3}$ \\\\\n\\ldots & $x_{n}$ & \\# & \\# \\\\"
+  },
+  {
+    "file": "frame_002428_t04856.jpg",
+    "timestamp": 4856.0,
+    "text": "### Schemat dowodu (c.d.)\n\n(iii) konwersja wejścia\n\n\\begin{itemize}\n    \\item \\textbf{Maszyna symulowana}\n    \\begin{equation}\n    \\begin{array}{|c|c|c|c|c|}\n    \\hline\n    x_1 & x_2 & x_3 & \\ldots & x_n \\\\\n    \\hline\n    \\end{array}\n    \\end{equation}\n    \\begin{equation}\n    \\begin{array}{|c|c|}\n    \\hline\n    \\delta & q_S \\\\\n    \\end{array}\n    \\end{equation}\n\n    \\item \\textbf{Maszyna symulująca}\n    \\begin{equation}\n    \\begin{array}{|c|c|c|c|c|}\n    x_1 & x_2 & x_3 & \\ldots & x_n \\\\\n    \\end{array}\n    \\end{equation}\n    \\begin{array}{|c|c|}\n    \\delta' & q_S \\\\\n\n    \\item \\textbf{Schemat dowodu (c.d.)}\n    \\begin{array}{|c|c|c|c|c|}\n    \\# & x_1 & x_2 & x_3 & \\ldots & x_n & \\# & \\cdot & \\# & \\cdot & \\# & \\ldots \\\\\n\\end{itemize}\n\n\\textit{cykliczne tej transformacji jest zadaniem punktu (iii) schematu dowodu}"
+  },
+  {
+    "file": "frame_002446_t04892.jpg",
+    "timestamp": 4892.0,
+    "text": "### Maszyna symulowana\n\n\\[\nM = (\\Gamma, \\Sigma, Q, \\delta, q_s, q_y, q_N, \\square)\n\\]\n\n### Maszyna symulująca\n\n\\[\nM' = (\\Gamma', \\Sigma, Q', \\delta', q_s, q_y, q_N, \\square)\n\\]\n\n\\[\n\\Gamma' = \\Gamma \\cup \\{\\#, s\\} \\cup \\{s' \\mid s \\in \\Gamma\\}\n\\]\n\n### Schemat dowodu\n\n(i) Reprezentacja konfiguracji maszyny symulowanej na symulującej\n\n(ii) Wykonanie pojedynczego kroku\n- Przesunięcie głowicy od pierwszego do ostatniego \\# zapamiętującego (w stanie) podglądane przez symulowaną maszynę symbole\n- Utrzymanie głowicy od ostatniego \\# do pierwszego, wykonując takie same ruchy głowicy, jakie wykonują maszyna symulowana\n\n**PROBLEM!** Przy symulowaniu kroku dany taki w maszynie może się skończyć miejsce\n\nJeśli wykonując krok w maszynie trafiamy na \\# to musimy cały zarejestrować od tego \\# 1 pole w maszynie"
+  },
+  {
+    "file": "frame_002505_t05010.jpg",
+    "timestamp": 5010.0,
+    "text": "### Schemat dowodu (c.d.)\n\n(iii) konwersja wejścia\n\n\\begin{itemize}\n    \\item Maszyna symulowana\n    \\begin{equation}\n    \\begin{array}{|c|c|c|c|c|}\n    \\hline\n    x_1 & x_2 & x_3 & \\ldots & x_n \\\\\n    \\hline\n    \\end{array}\n    \\end{equation}\n    \\begin{equation}\n    \\begin{array}{|c|c|}\n    \\hline\n    \\delta & q_S \\\\\n    \\end{array}\n    \\end{equation}\n\n    \\item Maszyna symulująca\n    \\begin{equation}\n    \\begin{array}{|c|c|c|c|c|}\n    x_1 & x_2 & x_3 & \\ldots & x_n \\\\\n    \\end{array}\n    \\end{equation}\n    \\begin{array}{|c|c|}\n    \\delta' & q_S \\\\\n\n    \\item Schemat dowodu (c.d.)\n    \\begin{array}{|c|c|c|c|c|}\n    \\# & x_1 & x_2 & x_3 & \\ldots & x_n & \\# & \\cdot & \\# & \\cdot & \\# & \\ldots \\\\\n\\end{itemize}\n\n\\begin{itemize}\n    \\item Wykonanie tej transformacji jest zadaniem punktu (iii) schematu dowodu\n\\end{itemize}"
+  },
+  {
+    "file": "frame_002531_t05062.jpg",
+    "timestamp": 5062.0,
+    "text": "### Maszyna symulowana\n\n\\[\nM = (\\Gamma, \\Sigma, Q, \\delta, q_s, q_y, q_N, \\square)\n\\]\n\n### Maszyna symulująca\n\n\\[\nM' = (\\Gamma', \\Sigma, Q', \\delta', q_s, q_y, q_n, \\square)\n\\]\n\n\\[\n\\Gamma' = \\Gamma \\cup \\{\\#, s\\} \\cup \\{s' \\mid s \\in \\Gamma\\}\n\\]\n\n### Schemat dowodu\n\n(i) Reprezentacja konfiguracji maszyny symulowanej na symulującej\n\n(ii) Wykonanie pojedynczego kroku\n- Przesunięcie głowicy od pierwszego do ostatniego \\# zapamiętującego (w stanie) podglądane przez symulowaną maszynę symbole\n- Utrzymanie głowicy od ostatniego \\# do pierwszego, wykonując takie same ruchy głowicy, jakie wykonują maszyna symulowana\n\nPROBLEM! Przy symulowaniu kroku danyj tasiem w momencie może się skończyć miejsce\n\nJeśli wykonując krok o momo trafiemy na \\# to musiśmy cały zarejestrować od tego \\# 1 pole o momo"
+  },
+  {
+    "file": "frame_002536_t05072.jpg",
+    "timestamp": 5072.0,
+    "text": "Twierdzenie: Jeśli L jest językiem akceptowanym przez maszynę k-taśmową, to jest akceptowany przez maszynę 1-taśmową Turinga.\n\nDowód:\n1. Jeśli L jest akceptowany przez 1-taśmową MT, to jest akceptowany przez k-taśmową MT.\n2. Jeśli L jest akceptowany przez k-taśmową MT, to należy udowodnić, że zastosujemy symulację.\n\n\\[\n\\begin{aligned}\n&\\text{Jeśli L jest akceptowany przez 1-taśmową MT, to jest akceptowany przez k-taśmową MT.} \\\\\n&\\text{Jeśli L jest akceptowany przez k-taśmową MT, to należy udowodnić, że zastosujemy symulację.}\n\\end{aligned}\n\\]\n\n\\[\n\\begin{aligned}\n&\\text{Zastosujemy symulację.}\n\\end{aligned}\n\\]"
+  },
+  {
+    "file": "frame_002597_t05194.jpg",
+    "timestamp": 5194.0,
+    "text": "### Maszyna symulowana\n\n\\[\nM = (\\Gamma, \\Sigma, Q, \\delta, q_s, q_y, q_N, \\square)\n\\]\n\n### Maszyna symulująca\n\n\\[\nM' = (\\Gamma', \\Sigma, Q', \\delta', q_s, q_y, q_N, \\square)\n\\]\n\n\\[\n\\Gamma' = \\Gamma \\cup \\{\\#, s\\} \\cup \\{s' \\mid s \\in \\Gamma\\}\n\\]\n\n### Schemat dowodu\n\n(i) Reprezentacja konfiguracji maszyny symulowanej na symulującej\n\n(ii) Wykonanie pojedynczego kroku\n- Przesunięcie głowicy od pierwszego do ostatniego \\# zapamiętującego (w stanie) podglądane przez symulowaną maszynę symbole\n- Utrzymanie głowicy od ostatniego \\# do pierwszego, wykonując takie same ruchy głowicy, jakie wykonują maszyna symulowana\n\n### Problem!\nPrzy symulowaniu kroku danyj tasiem w momencie trafiamy na \\# to musiśmy całkowicie zanurzyć tasiem od tego \\# i pole w momencie"
+  },
+  {
+    "file": "frame_002631_t05262.jpg",
+    "timestamp": 5262.0,
+    "text": "### Schemat dowodu (c.d.)\n\n(iii) konwersja wejścia\n\n\\begin{itemize}\n    \\item Maszyna symulowana\n    \\begin{equation}\n    \\begin{array}{|c|c|c|c|c|}\n    \\hline\n    x_1 & x_2 & x_3 & \\ldots & x_n \\\\\n    \\hline\n    \\end{array}\n    \\end{equation}\n    \\item Maszyna symulująca\n    \\begin{equation}\n    \\begin{array}{|c|c|c|c|c|}\n    \\hline\n    x_1 & x_2 & x_3 & \\ldots & x_n \\\\\n    \\end{array}\n    \\end{equation}\n    \\begin{equation}\n    \\begin{array}{|c|c|}\n    \\delta' & q_S \\\\\n    \\end{array}\n    \\end{equation}\n    \\item Schemat dowodu (c.d.)\n    \\begin{array}{|c|c|c|c|c|}\n    \\# & x_1 & x_2 & x_3 & \\ldots & x_n & \\# & \\cdot & \\# & \\cdot & \\# & \\ldots \\\\\n\\end{itemize}\n\n\\begin{itemize}\n    \\item Wykonanie tej transformacji jest zadaniem punktu (iii) schematu dowodu\n\\end{itemize}"
+  },
+  {
+    "file": "frame_002699_t05398.jpg",
+    "timestamp": 5398.0,
+    "text": "### Schemat dowodu (c.d.)\n\n(iii) konwersja wejścia\n\n- **Maszyna symulowana**\n  \\[\n  \\begin{array}{|c|c|c|c|c|}\n  \\hline\n  x_1 & x_2 & x_3 & \\ldots & x_n \\\\\n  \\hline\n  \\end{array}\n  \\]\n\n- **Maszyna symulująca**\n  \\[\n  \\begin{array}{|c|c|c|c|c|}\n  \\hline\n  x_1 & x_2 & x_3 & \\ldots & x_n \\\\\n  \\end{array}\n  \\]\n\n  \\[\n  \\begin{array}{|c|c|}\n  \\delta' & q_S \\\\\n  \\end{array}\n  \\]\n\n  \\begin{array}{|c|c|}\n  \\# & x_1 \\, x_2 \\, x_3 \\, \\ldots \\, x_n \\, \\# \\, \\cdot' \\, \\# \\, \\cdot' \\, \\# \\, \\ldots \\\\\n\n  \\text{cykłoname tej transformacji:}\n  \\text{jest zadaniem punktu (iii) schematu dowodu}\n\n3. **Maszyna Turinga z dwukanbą (tzw. enumerator)**"
+  },
+  {
+    "file": "frame_002701_t05402.jpg",
+    "timestamp": 5402.0,
+    "text": "Slajd jest pusty."
+  },
+  {
+    "file": "frame_002823_t05646.jpg",
+    "timestamp": 5646.0,
+    "text": "Na slajdzie znajduje się ręcznie narysowany diagram przedstawiający proces przetwarzania danych. Diagram zawiera następujące elementy:\n\n1. Na górze znajduje się narysowany prostokąt z trzema kolumnami:\n   - Pierwsza kolumna zawiera liczbę 8.\n   - Druga kolumna zawiera liczbę 6.\n   - Trzecia kolumna zawiera liczbę 1.\n\n2. Poniżej prostokąta znajduje się narysowany prostokąt z liczbami:\n   - 0, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0.\n\n3. Poniżej tego prostokąta znajduje się narysowany prostokąt z literą \"d\" i indeksem 9.\n\n4. Na diagramie znajdują się strzałki wskazujące na różne elementy, co sugeruje proces przetwarzania danych."
+  }
+]

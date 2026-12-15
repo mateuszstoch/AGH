@@ -1,0 +1,667 @@
+[
+  {
+    "file": "frame_000039_t00078.jpg",
+    "timestamp": 78.0,
+    "index": 39
+  },
+  {
+    "file": "frame_000041_t00082.jpg",
+    "timestamp": 82.0,
+    "index": 41
+  },
+  {
+    "file": "frame_000042_t00084.jpg",
+    "timestamp": 84.0,
+    "index": 42
+  },
+  {
+    "file": "frame_000051_t00102.jpg",
+    "timestamp": 102.0,
+    "index": 51
+  },
+  {
+    "file": "frame_000054_t00108.jpg",
+    "timestamp": 108.0,
+    "index": 54
+  },
+  {
+    "file": "frame_000057_t00114.jpg",
+    "timestamp": 114.0,
+    "index": 57
+  },
+  {
+    "file": "frame_000118_t00236.jpg",
+    "timestamp": 236.0,
+    "index": 118
+  },
+  {
+    "file": "frame_000177_t00354.jpg",
+    "timestamp": 354.0,
+    "index": 177
+  },
+  {
+    "file": "frame_000195_t00390.jpg",
+    "timestamp": 390.0,
+    "index": 195
+  },
+  {
+    "file": "frame_000216_t00432.jpg",
+    "timestamp": 432.0,
+    "index": 216
+  },
+  {
+    "file": "frame_000236_t00472.jpg",
+    "timestamp": 472.0,
+    "index": 236
+  },
+  {
+    "file": "frame_000237_t00474.jpg",
+    "timestamp": 474.0,
+    "index": 237
+  },
+  {
+    "file": "frame_000243_t00486.jpg",
+    "timestamp": 486.0,
+    "index": 243
+  },
+  {
+    "file": "frame_000294_t00588.jpg",
+    "timestamp": 588.0,
+    "index": 294
+  },
+  {
+    "file": "frame_000304_t00608.jpg",
+    "timestamp": 608.0,
+    "index": 304
+  },
+  {
+    "file": "frame_000330_t00660.jpg",
+    "timestamp": 660.0,
+    "index": 330
+  },
+  {
+    "file": "frame_000338_t00676.jpg",
+    "timestamp": 676.0,
+    "index": 338
+  },
+  {
+    "file": "frame_000360_t00720.jpg",
+    "timestamp": 720.0,
+    "index": 360
+  },
+  {
+    "file": "frame_000389_t00778.jpg",
+    "timestamp": 778.0,
+    "index": 389
+  },
+  {
+    "file": "frame_000440_t00880.jpg",
+    "timestamp": 880.0,
+    "index": 440
+  },
+  {
+    "file": "frame_000469_t00938.jpg",
+    "timestamp": 938.0,
+    "index": 469
+  },
+  {
+    "file": "frame_000473_t00946.jpg",
+    "timestamp": 946.0,
+    "index": 473
+  },
+  {
+    "file": "frame_000496_t00992.jpg",
+    "timestamp": 992.0,
+    "index": 496
+  },
+  {
+    "file": "frame_000514_t01028.jpg",
+    "timestamp": 1028.0,
+    "index": 514
+  },
+  {
+    "file": "frame_000517_t01034.jpg",
+    "timestamp": 1034.0,
+    "index": 517
+  },
+  {
+    "file": "frame_000520_t01040.jpg",
+    "timestamp": 1040.0,
+    "index": 520
+  },
+  {
+    "file": "frame_000523_t01046.jpg",
+    "timestamp": 1046.0,
+    "index": 523
+  },
+  {
+    "file": "frame_000577_t01154.jpg",
+    "timestamp": 1154.0,
+    "index": 577
+  },
+  {
+    "file": "frame_000580_t01160.jpg",
+    "timestamp": 1160.0,
+    "index": 580
+  },
+  {
+    "file": "frame_000594_t01188.jpg",
+    "timestamp": 1188.0,
+    "index": 594
+  },
+  {
+    "file": "frame_000597_t01194.jpg",
+    "timestamp": 1194.0,
+    "index": 597
+  },
+  {
+    "file": "frame_000606_t01212.jpg",
+    "timestamp": 1212.0,
+    "index": 606
+  },
+  {
+    "file": "frame_000615_t01230.jpg",
+    "timestamp": 1230.0,
+    "index": 615
+  },
+  {
+    "file": "frame_000617_t01234.jpg",
+    "timestamp": 1234.0,
+    "index": 617
+  },
+  {
+    "file": "frame_000682_t01364.jpg",
+    "timestamp": 1364.0,
+    "index": 682
+  },
+  {
+    "file": "frame_000708_t01416.jpg",
+    "timestamp": 1416.0,
+    "index": 708
+  },
+  {
+    "file": "frame_000791_t01582.jpg",
+    "timestamp": 1582.0,
+    "index": 791
+  },
+  {
+    "file": "frame_000802_t01604.jpg",
+    "timestamp": 1604.0,
+    "index": 802
+  },
+  {
+    "file": "frame_000840_t01680.jpg",
+    "timestamp": 1680.0,
+    "index": 840
+  },
+  {
+    "file": "frame_000866_t01732.jpg",
+    "timestamp": 1732.0,
+    "index": 866
+  },
+  {
+    "file": "frame_000878_t01756.jpg",
+    "timestamp": 1756.0,
+    "index": 878
+  },
+  {
+    "file": "frame_000883_t01766.jpg",
+    "timestamp": 1766.0,
+    "index": 883
+  },
+  {
+    "file": "frame_000908_t01816.jpg",
+    "timestamp": 1816.0,
+    "index": 908
+  },
+  {
+    "file": "frame_000955_t01910.jpg",
+    "timestamp": 1910.0,
+    "index": 955
+  },
+  {
+    "file": "frame_001012_t02024.jpg",
+    "timestamp": 2024.0,
+    "index": 1012
+  },
+  {
+    "file": "frame_001090_t02180.jpg",
+    "timestamp": 2180.0,
+    "index": 1090
+  },
+  {
+    "file": "frame_001095_t02190.jpg",
+    "timestamp": 2190.0,
+    "index": 1095
+  },
+  {
+    "file": "frame_001169_t02338.jpg",
+    "timestamp": 2338.0,
+    "index": 1169
+  },
+  {
+    "file": "frame_001191_t02382.jpg",
+    "timestamp": 2382.0,
+    "index": 1191
+  },
+  {
+    "file": "frame_001209_t02418.jpg",
+    "timestamp": 2418.0,
+    "index": 1209
+  },
+  {
+    "file": "frame_001218_t02436.jpg",
+    "timestamp": 2436.0,
+    "index": 1218
+  },
+  {
+    "file": "frame_001257_t02514.jpg",
+    "timestamp": 2514.0,
+    "index": 1257
+  },
+  {
+    "file": "frame_001264_t02528.jpg",
+    "timestamp": 2528.0,
+    "index": 1264
+  },
+  {
+    "file": "frame_001265_t02530.jpg",
+    "timestamp": 2530.0,
+    "index": 1265
+  },
+  {
+    "file": "frame_001313_t02626.jpg",
+    "timestamp": 2626.0,
+    "index": 1313
+  },
+  {
+    "file": "frame_001314_t02628.jpg",
+    "timestamp": 2628.0,
+    "index": 1314
+  },
+  {
+    "file": "frame_001327_t02654.jpg",
+    "timestamp": 2654.0,
+    "index": 1327
+  },
+  {
+    "file": "frame_001353_t02706.jpg",
+    "timestamp": 2706.0,
+    "index": 1353
+  },
+  {
+    "file": "frame_001365_t02730.jpg",
+    "timestamp": 2730.0,
+    "index": 1365
+  },
+  {
+    "file": "frame_001400_t02800.jpg",
+    "timestamp": 2800.0,
+    "index": 1400
+  },
+  {
+    "file": "frame_001409_t02818.jpg",
+    "timestamp": 2818.0,
+    "index": 1409
+  },
+  {
+    "file": "frame_001414_t02828.jpg",
+    "timestamp": 2828.0,
+    "index": 1414
+  },
+  {
+    "file": "frame_001435_t02870.jpg",
+    "timestamp": 2870.0,
+    "index": 1435
+  },
+  {
+    "file": "frame_001440_t02880.jpg",
+    "timestamp": 2880.0,
+    "index": 1440
+  },
+  {
+    "file": "frame_001466_t02932.jpg",
+    "timestamp": 2932.0,
+    "index": 1466
+  },
+  {
+    "file": "frame_001472_t02944.jpg",
+    "timestamp": 2944.0,
+    "index": 1472
+  },
+  {
+    "file": "frame_001528_t03056.jpg",
+    "timestamp": 3056.0,
+    "index": 1528
+  },
+  {
+    "file": "frame_001545_t03090.jpg",
+    "timestamp": 3090.0,
+    "index": 1545
+  },
+  {
+    "file": "frame_001561_t03122.jpg",
+    "timestamp": 3122.0,
+    "index": 1561
+  },
+  {
+    "file": "frame_001591_t03182.jpg",
+    "timestamp": 3182.0,
+    "index": 1591
+  },
+  {
+    "file": "frame_001652_t03304.jpg",
+    "timestamp": 3304.0,
+    "index": 1652
+  },
+  {
+    "file": "frame_001759_t03518.jpg",
+    "timestamp": 3518.0,
+    "index": 1759
+  },
+  {
+    "file": "frame_001809_t03618.jpg",
+    "timestamp": 3618.0,
+    "index": 1809
+  },
+  {
+    "file": "frame_001810_t03620.jpg",
+    "timestamp": 3620.0,
+    "index": 1810
+  },
+  {
+    "file": "frame_001844_t03688.jpg",
+    "timestamp": 3688.0,
+    "index": 1844
+  },
+  {
+    "file": "frame_001901_t03802.jpg",
+    "timestamp": 3802.0,
+    "index": 1901
+  },
+  {
+    "file": "frame_001923_t03846.jpg",
+    "timestamp": 3846.0,
+    "index": 1923
+  },
+  {
+    "file": "frame_001966_t03932.jpg",
+    "timestamp": 3932.0,
+    "index": 1966
+  },
+  {
+    "file": "frame_001983_t03966.jpg",
+    "timestamp": 3966.0,
+    "index": 1983
+  },
+  {
+    "file": "frame_001992_t03984.jpg",
+    "timestamp": 3984.0,
+    "index": 1992
+  },
+  {
+    "file": "frame_002017_t04034.jpg",
+    "timestamp": 4034.0,
+    "index": 2017
+  },
+  {
+    "file": "frame_002032_t04064.jpg",
+    "timestamp": 4064.0,
+    "index": 2032
+  },
+  {
+    "file": "frame_002039_t04078.jpg",
+    "timestamp": 4078.0,
+    "index": 2039
+  },
+  {
+    "file": "frame_002101_t04202.jpg",
+    "timestamp": 4202.0,
+    "index": 2101
+  },
+  {
+    "file": "frame_002107_t04214.jpg",
+    "timestamp": 4214.0,
+    "index": 2107
+  },
+  {
+    "file": "frame_002113_t04226.jpg",
+    "timestamp": 4226.0,
+    "index": 2113
+  },
+  {
+    "file": "frame_002118_t04236.jpg",
+    "timestamp": 4236.0,
+    "index": 2118
+  },
+  {
+    "file": "frame_002124_t04248.jpg",
+    "timestamp": 4248.0,
+    "index": 2124
+  },
+  {
+    "file": "frame_002129_t04258.jpg",
+    "timestamp": 4258.0,
+    "index": 2129
+  },
+  {
+    "file": "frame_002132_t04264.jpg",
+    "timestamp": 4264.0,
+    "index": 2132
+  },
+  {
+    "file": "frame_002135_t04270.jpg",
+    "timestamp": 4270.0,
+    "index": 2135
+  },
+  {
+    "file": "frame_002153_t04306.jpg",
+    "timestamp": 4306.0,
+    "index": 2153
+  },
+  {
+    "file": "frame_002221_t04442.jpg",
+    "timestamp": 4442.0,
+    "index": 2221
+  },
+  {
+    "file": "frame_002263_t04526.jpg",
+    "timestamp": 4526.0,
+    "index": 2263
+  },
+  {
+    "file": "frame_002284_t04568.jpg",
+    "timestamp": 4568.0,
+    "index": 2284
+  },
+  {
+    "file": "frame_002301_t04602.jpg",
+    "timestamp": 4602.0,
+    "index": 2301
+  },
+  {
+    "file": "frame_002309_t04618.jpg",
+    "timestamp": 4618.0,
+    "index": 2309
+  },
+  {
+    "file": "frame_002318_t04636.jpg",
+    "timestamp": 4636.0,
+    "index": 2318
+  },
+  {
+    "file": "frame_002322_t04644.jpg",
+    "timestamp": 4644.0,
+    "index": 2322
+  },
+  {
+    "file": "frame_002326_t04652.jpg",
+    "timestamp": 4652.0,
+    "index": 2326
+  },
+  {
+    "file": "frame_002333_t04666.jpg",
+    "timestamp": 4666.0,
+    "index": 2333
+  },
+  {
+    "file": "frame_002338_t04676.jpg",
+    "timestamp": 4676.0,
+    "index": 2338
+  },
+  {
+    "file": "frame_002366_t04732.jpg",
+    "timestamp": 4732.0,
+    "index": 2366
+  },
+  {
+    "file": "frame_002374_t04748.jpg",
+    "timestamp": 4748.0,
+    "index": 2374
+  },
+  {
+    "file": "frame_002391_t04782.jpg",
+    "timestamp": 4782.0,
+    "index": 2391
+  },
+  {
+    "file": "frame_002393_t04786.jpg",
+    "timestamp": 4786.0,
+    "index": 2393
+  },
+  {
+    "file": "frame_002438_t04876.jpg",
+    "timestamp": 4876.0,
+    "index": 2438
+  },
+  {
+    "file": "frame_002455_t04910.jpg",
+    "timestamp": 4910.0,
+    "index": 2455
+  },
+  {
+    "file": "frame_002478_t04956.jpg",
+    "timestamp": 4956.0,
+    "index": 2478
+  },
+  {
+    "file": "frame_002480_t04960.jpg",
+    "timestamp": 4960.0,
+    "index": 2480
+  },
+  {
+    "file": "frame_002481_t04962.jpg",
+    "timestamp": 4962.0,
+    "index": 2481
+  },
+  {
+    "file": "frame_002487_t04974.jpg",
+    "timestamp": 4974.0,
+    "index": 2487
+  },
+  {
+    "file": "frame_002497_t04994.jpg",
+    "timestamp": 4994.0,
+    "index": 2497
+  },
+  {
+    "file": "frame_002525_t05050.jpg",
+    "timestamp": 5050.0,
+    "index": 2525
+  },
+  {
+    "file": "frame_002543_t05086.jpg",
+    "timestamp": 5086.0,
+    "index": 2543
+  },
+  {
+    "file": "frame_002548_t05096.jpg",
+    "timestamp": 5096.0,
+    "index": 2548
+  },
+  {
+    "file": "frame_002549_t05098.jpg",
+    "timestamp": 5098.0,
+    "index": 2549
+  },
+  {
+    "file": "frame_002551_t05102.jpg",
+    "timestamp": 5102.0,
+    "index": 2551
+  },
+  {
+    "file": "frame_002554_t05108.jpg",
+    "timestamp": 5108.0,
+    "index": 2554
+  },
+  {
+    "file": "frame_002582_t05164.jpg",
+    "timestamp": 5164.0,
+    "index": 2582
+  },
+  {
+    "file": "frame_002607_t05214.jpg",
+    "timestamp": 5214.0,
+    "index": 2607
+  },
+  {
+    "file": "frame_002631_t05262.jpg",
+    "timestamp": 5262.0,
+    "index": 2631
+  },
+  {
+    "file": "frame_002646_t05292.jpg",
+    "timestamp": 5292.0,
+    "index": 2646
+  },
+  {
+    "file": "frame_002676_t05352.jpg",
+    "timestamp": 5352.0,
+    "index": 2676
+  },
+  {
+    "file": "frame_002687_t05374.jpg",
+    "timestamp": 5374.0,
+    "index": 2687
+  },
+  {
+    "file": "frame_002703_t05406.jpg",
+    "timestamp": 5406.0,
+    "index": 2703
+  },
+  {
+    "file": "frame_002708_t05416.jpg",
+    "timestamp": 5416.0,
+    "index": 2708
+  },
+  {
+    "file": "frame_002714_t05428.jpg",
+    "timestamp": 5428.0,
+    "index": 2714
+  },
+  {
+    "file": "frame_002718_t05436.jpg",
+    "timestamp": 5436.0,
+    "index": 2718
+  },
+  {
+    "file": "frame_002787_t05574.jpg",
+    "timestamp": 5574.0,
+    "index": 2787
+  },
+  {
+    "file": "frame_002913_t05826.jpg",
+    "timestamp": 5826.0,
+    "index": 2913
+  },
+  {
+    "file": "frame_002922_t05844.jpg",
+    "timestamp": 5844.0,
+    "index": 2922
+  },
+  {
+    "file": "frame_002942_t05884.jpg",
+    "timestamp": 5884.0,
+    "index": 2942
+  }
+]

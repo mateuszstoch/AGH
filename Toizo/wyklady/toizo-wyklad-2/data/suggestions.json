@@ -1,0 +1,26 @@
+{
+  "keywords": [
+    "relacja",
+    "konfiguracja",
+    "maszyna Turinga",
+    "alfabet",
+    "stany",
+    "funkcja przejścia",
+    "ignorowanie błędu",
+    "taśma",
+    "ignorowanie",
+    "kroki",
+    "zakonczenie",
+    "teza Turinga-Churcha"
+  ],
+  "questions": [
+    "Jak definiuje się relację $t_M$ między konfiguracjami maszyny Turinga i jakie są jej zastosowania w teorii obliczeń?",
+    "Czy maszyna Turinga z taśmą nieskończoną w obie strony jest bardziej mocna niż jedna z taśmą nieskończoną w jednym kierunku? Proszę wyjaśnić.?",
+    "Jakie są kryteria akceptowania języka przez maszynę Turinga i jakie to oznacza dla języków RE i R?",
+    "Czy maszyna Turinga z wieloma taśmami jest równoważna z jednostronną maszyną Turinga? Proszę podać dowód.?",
+    "Jakie są kryteria rozstrzygania języka przez maszynę Turinga i jakie to oznacza dla języków RE i R?"
+  ],
+  "source": "model",
+  "model": "qwen2.5:7b-instruct",
+  "ts": 1793711864.5340629
+}

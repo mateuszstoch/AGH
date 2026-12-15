@@ -1,0 +1,46 @@
+{
+  "terms": [
+    {
+      "term": "Obliczenie",
+      "definition": "Proces mechaniczny, bez użycia inteligencji, który można formalnie opisać. Algorytm to skończone i precyzyjne instrukcje prowadzące do rozwiązania danego problemu."
+    },
+    {
+      "term": "Problem decyzyjny",
+      "definition": "Problem, na którym odpowiedź brzmi 'tak' lub 'nie'. Przykłady: czy graf posiada cykl, czy liczba jest pierwsza."
+    },
+    {
+      "term": "Klasa języka formalnego",
+      "definition": "Klasyfikacja języków formalnych, np. regulaminowe, kontekstowe, nieregulaminowe."
+    },
+    {
+      "term": "Operacje na językach",
+      "definition": "Unia, intersekcja, konkatenacja i potęga klina języków formalnych."
+    },
+    {
+      "term": "Maszyna Turinga",
+      "definition": "Abstrakcyjny model obliczeń z taśmą nieskończoną, głowicą i stanami, który pozwala formalnie opisać proces obliczeń."
+    },
+    {
+      "term": "Kodowanie obiektów",
+      "definition": "Formalne opisanie obiektów matematycznych jako napisy nad alfabetem, np. liczby, pary liczb, grafy."
+    },
+    {
+      "term": "Problem factoring-dec",
+      "definition": "Problem decyzyjny, który polega na sprawdzeniu, czy istnieje nietrywialny dzielnik liczby naturalnej $n$ mniejszy lub równy $k$."
+    },
+    {
+      "term": "Złożoność Kołmogorowa",
+      "definition": "Złożoność konkretnych napisów, gdzie trzeba bardzo precyzyjnie kodować wszystko. W praktyce ograniczona do maneglowania konwencjami."
+    },
+    {
+      "term": "Konfiguracja maszyny Turinga",
+      "definition": "Snapshot działania maszyny Turinga, składający się z stanu maszyny i symboli na taśmie, np. [1/011] qY [011]."
+    },
+    {
+      "term": "Problem vertex cover",
+      "definition": "Problem decyzyjny, który polega na znalezieniu minimalnej liczby wierzchołków takich, że każda krawędź dotyka co najmniej jednego z tych wierzchołków."
+    }
+  ],
+  "model": "qwen2.5:7b-instruct",
+  "ts": 1793715697.5545022
+}

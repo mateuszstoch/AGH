@@ -1,0 +1,667 @@
+[
+  {
+    "file": "frame_000039_t00078.jpg",
+    "timestamp": 78.0,
+    "text": "Slajd 3\n\n### Panel Uczestniczy\n- Uczestnicy\n- Jakub Wieliczko\n- [nieczytelne]\n-"
+  },
+  {
+    "file": "frame_000041_t00082.jpg",
+    "timestamp": 82.0,
+    "text": "Maszyna symulowana\n\n\\begin{tabular}{|c|c|}\n\\hline\n$x_{0}$ & $x_{1}$ \\\\\n\\hline\n$x_{2}$ & $x_{3}$ \\\\\n\\hline\n\\end{tabular}\n\nMaszyna symulująca\n\n\\begin{tabular}{|c|c|}\n$x_{0}$ & $x_{1}$ \\\\\n$x_{2}$ & $x_{3}$ \\\\\n\\end{tabular}\n\n\\begin{tabular}{|c|}\n$[\\delta^{1}]q_{S}$ \\\\\n\\end{tabular}\n\nSchemat dowodu (cd.)\n\n(iii) konwersja wejścia\n\n\\begin{tabular}{|c|}"
+  },
+  {
+    "file": "frame_000042_t00084.jpg",
+    "timestamp": 84.0,
+    "text": "Maszyna symulowana\n\n\\begin{tabular}{|c|c|}\n\\hline\n$x_{1}$ & $x_{2}$ \\\\\n\\hline\n$x_{3}$ & $x_{4}$ \\\\\n\\hline\n\\end{tabular}\n\nMaszyna symulująca\n\n\\begin{tabular}{|c|c|}\n$x_{1}$ & $x_{2}$ \\\\\n$x_{3}$ & $x_{4}$ \\\\\n\\end{tabular}\n\n\\begin{tabular}{|c|}\n$[\\delta^{1}]q_{S}$ \\\\\n\\end{tabular}\n\nSchemat dowodu (cd.)\n\n(iii) konwersja wejścia\n\n\\begin{tabular}{|c|}"
+  },
+  {
+    "file": "frame_000051_t00102.jpg",
+    "timestamp": 102.0,
+    "text": "Twierdzenie: Jeśli L jest językiem akceptowanym przez maszynę k-taśmową, to jest język akceptowany przez 1-taśmową maszynę Turinga.\n\nDowód:\n1. Jeśli L jest akceptowany przez 1-taśmową MT, to L jest akceptowany przez k-taśmową MT.\n2. Jeśli L jest akceptowany przez k-taśmową MT, to należy udowodnić, że L jest akceptowany przez 1-taśmową MT. Zastosujemy symulację.\n\n\\[\nM^k = Q \\times \\{ \\leftarrow, \\rightarrow, \\cdot \\}^k\n\\]"
+  },
+  {
+    "file": "frame_000054_t00108.jpg",
+    "timestamp": 108.0,
+    "text": "Maszyna symulowana\n\n\\begin{tabular}{|c|c|}\n\\hline\n$x_{1}$ & $x_{2}$ \\\\\n\\hline\n$x_{3}$ & $x_{4}$ \\\\\n\\hline\n\\end{tabular}\n\nMaszyna symulująca\n\n\\begin{tabular}{|c|c|}\n$x_{1}$ & $x_{2}$ \\\\\n$x_{3}$ & $x_{4}$ \\\\\n\\end{tabular}\n\n\\begin{tabular}{|c|}\n$[\\delta^{1} q_{s}]$ \\\\\n\\end{tabular}\n\nSchemat dowodu (cd.)\n\n(iii) konwersja wejścia\n\n\\begin{tabular}{|c|}"
+  },
+  {
+    "file": "frame_000057_t00114.jpg",
+    "timestamp": 114.0,
+    "text": "Slajd jest pusty."
+  },
+  {
+    "file": "frame_000118_t00236.jpg",
+    "timestamp": 236.0,
+    "text": "TO:20\nTryb precyzyjny\nUkład 3\n\nMaszyna Turinga z dwukąg (enumerator)\n\n\\begin{tikzpicture}[scale=0.5]\n\\draw[thick] (0,0) -- (10,0);\n\\draw[thick] (0,1) -- (10,1);\n\\draw[thick] (0,2) -- (10,2);\n\\draw[thick] (0,3) -- (10,3);\n\\draw[thick] (0,4) -- (10,4);\n\\draw[thick] (0,5) -- (10,5);\n\\draw[thick] (0,6) -- (10,6);\n\\draw[thick] (0,7) -- (10,7);\n\\draw[thick] (0,8) -- (10,8);\n\\draw[thick] (0,9) -- (10,9);\n\\draw[thick] (0,10) -- (10,10);\n\\draw[thick] (0,11) -- (10,11);\n\\draw[thick] (0,12) -- (10,12);\n\\draw[thick] (0,13) -- (10,13);\n\\draw[thick] (0,14) -- (10,14);\n\\draw[thick] (0,15) -- (10,15);\n\\draw[thick] (0,16) -- (10,16);\n\\draw[thick] (0,17) -- (10,17);\n\\draw[thick] (0,18) -- (10,18);\n\\draw[thick] (0,19) -- (10,19);\n\\draw[thick] (0,20) -- (10,20);\n\\draw[thick] (0,21) -- (10,21);\n\\draw[thick] (0,22) -- (10,22);\n\\draw[thick] (0,23) -- (10,23);\n\\draw[thick] (0,24) -- (10,24);\n\\draw[thick] (0,25) -- (10,25);\n\\draw[thick] (0,26) -- (10,26);\n\\draw[thick] (0,27) -- (10,27);\n\\draw[thick] (0,28) -- (10,28);\n\\draw[thick] (0,29) -- (10,29);\n\\draw[thick] (0,30) -- (10,30);\n\\draw[thick] (0,31) -- (10,31);\n\\draw[thick] (0,32) -- (10,32);\n\\draw[thick] (0,33) -- (10,33);\n\\draw[thick] (0,34) -- (10,34);\n\\draw[thick] (0,35) -- (10,35);\n\\draw[thick] (0,36) -- (10,36);\n\\draw[thick] (0,37) -- (10,37);\n\\draw[thick] (0,38) -- (1"
+  },
+  {
+    "file": "frame_000177_t00354.jpg",
+    "timestamp": 354.0,
+    "text": "TO:20\nUkład 3\n\nMaszyna Turinga z dwukąg (enumerator)\n\n\\begin{itemize}\n    \\item taśma robocza\n    \\item taśma drukarki\n\\end{itemize}\n\nJest to zwykła maszyna 2-taśmowa, ale\n\\begin{itemize}\n    \\item nie ma stanu akceptującego/kończącego\n    \\item ma dodatkowy stan \\( q_E \\) (stan wykluczenia)\n    \\item na drugiej taśmie można wytyczone zapisywać symbole z alfabetu \\( \\Sigma \\) (lub niepierwsze głowicy)\n    \\item gdy enumerator ukladu w stan wykluczenia\n\\end{itemize}"
+  },
+  {
+    "file": "frame_000195_t00390.jpg",
+    "timestamp": 390.0,
+    "text": "TO:20\nUkład 3\n\nMaszyna Turinga z dwukawką (enumerator)\n\n\\begin{itemize}\n    \\item taśma robocza\n    \\item taśma drukarki\n\\end{itemize}\n\nJest to zwykła maszyna 2-taśmowa, ale\n\\begin{itemize}\n    \\item nie ma stanu akceptującego/kończącego\n    \\item ma dodatkowy stan \\( q_E \\) (stan wykluczenia)\n    \\item na drugiej taśmie można wytyczyć zapisywać symbole z alfabetu \\( \\Sigma \\) (lub nieprzerwane głowicy)\n    \\item gdy enumerator uładowu w stan wykluczenia\n        \\begin{itemize}\n            \\item zatrzymać drugą taśmę (pewne stwo z \\( \\Sigma^* \\))\n            \\item zostaje \"wykluczone\"\n        \\end{itemize}\n\\end{itemize}"
+  },
+  {
+    "file": "frame_000216_t00432.jpg",
+    "timestamp": 432.0,
+    "text": "TO:20\nUkład 3\n\nMaszyna Turinga z dwukawką (enumerator)\n\n\\begin{itemize}\n    \\item taśma robocza\n    \\item taśma drukarki\n\\end{itemize}\n\nJest to zwykła maszyna 2-taśmowa, ale\n\\begin{itemize}\n    \\item nie ma stanu akceptującego/korzystającego\n    \\item ma dodatkowy stan \\( q_E \\) (stan wyliczenia)\n    \\item na drugiej taśmie można wytyczyć zapisywać symbole z alfabetu \\( \\Sigma \\) (lub nieprzerwane głowicy)\n    \\item gdy enumerator uładowu w stan wyliczenia\n        \\begin{itemize}\n            \\item zatrzymać drugą taśmę (pierwsze stwo z \\( \\Sigma^* \\))\n            \\item zostaje \"wyliczone\"\n        \\end{itemize}\n    \\item druga taśma jest marana a głowica wraca na początek\n\\end{itemize}"
+  },
+  {
+    "file": "frame_000236_t00472.jpg",
+    "timestamp": 472.0,
+    "text": "Tryb precyzyjny\n\nE - enumerator\nL(E) - zbiór stow暴力\n\nna voloca\ndrukarki\n\nR - taśmowa, ale\n(nieczytelne)"
+  },
+  {
+    "file": "frame_000237_t00474.jpg",
+    "timestamp": 474.0,
+    "text": "TO;20\nUkład 3\n\nMaszyna Turinga z dwukąrką (enumerator)\n\n\\begin{itemize}\n    \\item taśma robocza\n    \\item taśma drukarki\n\\end{itemize}\n\nJest to zwykła maszyna 2-taśmowa, ale\n\\begin{itemize}\n    \\item nie ma stanu akceptującego/kończącego\n    \\item ma dodatkowy stan \\( q_E \\) (stan wyliczenia)\n    \\item na drugiej taśmie można wytyczone zapisywać symbole z alfabetu \\( \\Sigma \\) (lub nieprzecięte głowicy)\n    \\item gdy enumerator ujednood w stan wyliczenia\n        \\begin{itemize}\n            \\item zatrzymać drugą taśmę (pewne stwo z \\( \\Sigma^* \\))\n            \\item zostaje \"wyliczone\"\n        \\end{itemize}\n    \\item druga taśma jest maszyną głowica wraca na początek\n\\end{itemize}\n\nTryb precyzyjny\n\n    \\item E - enumerator\n    \\item L(E) - zbiór stos wyliczenia."
+  },
+  {
+    "file": "frame_000243_t00486.jpg",
+    "timestamp": 486.0,
+    "text": "TO:20\nUkład 3\n\nMaszyna Turinga z dwukawką (enumerator)\n\n\\begin{itemize}\n    \\item taśma robocza\n    \\item taśma drukarki\n\\end{itemize}\n\nJest to zwykła maszyna 2-tasowa, ale\n- nie ma stanu akceptującego/kończącego\n- ma dodatkowy stan \\( q_E \\) (stan wyliczenia)\n- na drugiej taśmie można wytyczyć zapisywać symbole z alfabetu \\( \\Sigma \\) (lub niepierwsze głosy)\n- gdy enumerator wchodzi w stan wyliczenia\n    \\begin{itemize}\n        \\item zatrzymać drugą taśmę (pierwsze stwo z \\( \\Sigma^* \\))\n        zostaje \"wyliczone\"\n        \\item druga taśma jest marana a głosia wraca na początek\n    \\end{itemize}\n\nE - enumerator\n\\( L(E) \\) - zbiór stosów wyliczonych przez E"
+  },
+  {
+    "file": "frame_000294_t00588.jpg",
+    "timestamp": 588.0,
+    "text": "TO:20\nUkład 3\n\nMaszyna Turinga z drukarką (enumerator)\n\n\\begin{itemize}\n    \\item taśma robocza\n    \\item taśma drukarki\n\\end{itemize}\n\nJest to zwykła maszyna 2-taśmowa, ale\n\\begin{itemize}\n    \\item nie ma stanu akceptującego/kończącego\n    \\item ma dodatkowy stan \\( q_E \\) (stan wyliczenia)\n    \\item na drugiej taśmie można wytyczyć zapisywanie symboli z alfabetu \\( \\Sigma \\) (lub niepierwsze głowicy)\n    \\item gdy enumerator wchodzi w stan wyliczenia\n        \\begin{itemize}\n            \\item zatrzymać drugą taśmę (pierwsze stwo z \\( \\Sigma^* \\))\n            \\item zostaje \"wyliczone\"\n        \\end{itemize}\n    \\item druga taśma jest marana a głowica wraca na początek\n\\end{itemize}\n\nE - enumerator\n\\( L(E) \\) - zbiór stow wyliczanych przez E uruchomiony na pustym rejestrze"
+  },
+  {
+    "file": "frame_000304_t00608.jpg",
+    "timestamp": 608.0,
+    "text": "To:20\nUkład 3\n\nMaszyna Turinga z dwukąrką (enumerator)\n\n\\begin{itemize}\n    \\item Taśma robocza\n    \\item Taśma drukarki\n\\end{itemize}\n\nJest to zwykła maszyna 2-tasowa, ale:\n- nie ma stanu akceptującego/kończącego\n- ma dodatkowy stan \\( q_E \\) (stan wyliczenia)\n- na drugiej taśmie można wytyczone zapisywać symbole z alfabetu \\( \\Sigma \\) (lub niepierwsze głosy)\n- gdy enumerator uchodzi w stan wyliczenia\n    \\begin{itemize}\n        \\item zatrzymać drugą taśmę (pierwsze stwo z \\( \\Sigma^* \\) zostaje \"wyliczone\")\n        \\item druga taśma jest marta, a głosia wraca na początek\n    \\end{itemize}\n\nL(E) - zbiór stow wyliczanych przez E uruchomiony na pustym wejściu\n\ntu \\( L \\in R \\) utw. gdy"
+  },
+  {
+    "file": "frame_000330_t00660.jpg",
+    "timestamp": 660.0,
+    "text": "TO:20\nUkład 3\n\nMaszyna Turinga z dwukartą (enumerator)\n\n\\begin{itemize}\n    \\item taśma robocza\n    \\item taśma drukarki\n\\end{itemize}\n\nJest to zwykła maszyna 2-tasowa, ale\n- nie ma stanu akceptującego/kończącego\n- ma dodatkowy stan \\( q_E \\) (stan wykluczenia)\n- na drugiej taśmie można wytyczyć zapisywanie symboli z alfabetu \\( \\Sigma \\) (lub nieprzecięci: głowicy)\n- gdy enumerator wchodzi w stan wykluczenia\n    \\begin{itemize}\n        \\item zatrzymuje drugą taśmę (pierwsze stwo z \\( \\Sigma^* \\))\n        zostaje \"wykluczone\"\n        \\item druga taśma jest marana a głowica wraca na początek\n    \\end{itemize}\n\nE - enumerator\n\\( L(E) \\) - zbiór stow wykluczonych przez E uruchomiony na pustym rejestrze\n\n\\begin{itemize}\n    \\item Tu \\( L \\in RE \\) utw. gdy istnieje enumerator \\( E \\) t.i., \\( L(E) = L \\)\n\\end{itemize}\n\nDowód"
+  },
+  {
+    "file": "frame_000338_t00676.jpg",
+    "timestamp": 676.0,
+    "text": "Na pustym tle:\n\n- volowa\n- rikawki\n- - taśmowa, ale\n- o innego\n- (stan wyłnienia)\n- [nieczytelne] zapisywanie:\n- [nieczytelne] głowicy)\n\nTu L ∈ RE utu. gdy istnieje\nDavid\n1. Namy enumevator E."
+  },
+  {
+    "file": "frame_000360_t00720.jpg",
+    "timestamp": 720.0,
+    "text": "TO:20\nUkład 3\n\nMaszyna Turinga z dwukąrką (enumerator)\n\n\\begin{itemize}\n    \\item taśma robocza\n    \\item taśma drukarki\n\\end{itemize}\n\nJest to zwykła maszyna 2-tasmowa, ale\n- nie ma stanu akceptującego/kończącego\n- ma dodatkowy stan \\( q_E \\) (stan wykluczenia)\n- na drugiej taśmie można wytyczyć zapisywanie symboli z alfabetu \\( \\Sigma \\) (lub nieprzerwane głowicy)\n- gdy enumerator uległowi w stan wykluczenia\n    \\begin{itemize}\n        \\item zatrzymać drugą taśmę (pierwsze stwo z \\( \\Sigma^* \\))\n        zostaje \"wykluczone\"\n        \\item druga taśma jest marana a głowica wraca na początek\n    \\end{itemize}\n\nE - enumerator\n\\( L(E) \\) - zbiór stow wykluczonych przez E uzupełnionych na pustym rejestrze\n\nTu \\( L \\in RE \\) utw. gdy istnieje enumerator \\( E \\) t.i., \\( L(E) = L \\)\n\nDowód\n\\begin{enumerate}\n    \\item Mamy enumeratora \\( E \\). Chcemy pokazać, że \\( L(E) \\in RE \\)\n\\end{enumerate}\n\nMT \\( n \\): \\( L(n) = L(E) \\)"
+  },
+  {
+    "file": "frame_000389_t00778.jpg",
+    "timestamp": 778.0,
+    "text": "TO:20\nUkład 3\n\nMaszyna Turinga z dwukąg (enumerator)\n\n\\begin{itemize}\n    \\item taśma robocza\n    \\item taśma drukarki\n\\end{itemize}\n\nJest to zwykła maszyna 2-tasmowa, ale\n- nie ma stanu akceptującego/kończącego\n- ma dodatkowy stan \\( q_E \\) (stan wyliczenia)\n- na drugiej taśmie można wytyczyć zapisywanie symboli z alfabetu \\( \\Sigma \\) (lub niepierwsze głowicy)\n- gdy enumerator uchodzi w stan wyliczenia\n    \\begin{itemize}\n        \\item zatrzymać drugą taśmę (pierwsze stwo z \\( \\Sigma^* \\))\n        \\item zostaje \"wyliczone\"\n    \\end{itemize}\n- druga taśma jest maszna a głowica wraca na początek\n\nE - enumerator\n\\( L(E) \\) - zbiór stow wyliczanych przez E uruchomiony na pustym wejściu\n\nTu \\( L \\in RE \\) utw. gdy istnieje enumerator E t.i., \\( L(E) = L \\)\n\nDowód\n\\begin{enumerate}\n    \\item Mamy enumerator E. Chcemy pokazać, że \\( L(E) \\in RE \\)\n\\end{enumerate}\n\nMT \\( n \\): \\( L(n) = L(E) \\)"
+  },
+  {
+    "file": "frame_000440_t00880.jpg",
+    "timestamp": 880.0,
+    "text": "### Slide Content:\n\n#### Strona 20\n**Układ 3**\n\n**Maszyna Turinga z dwukawką (enumerator)**\n\n1. **Tasma robocza**\n2. **Tasma drukarki**\n\n**Jest to zwykła maszyna 2-tasmowa, ale:**\n- nie ma stanu akceptującego/korzystającego\n- ma dodatkowy stan \\( q_E \\) (stan wyliczenia)\n- na drugiej tasmie można wytyczyć zapisywanie symboli z alfabetu \\( \\Sigma \\) (lub nieprzecinające głowicy)\n- gdy enumerator uchodzi w stan wyliczenia:\n  - zatrzymać drugą tasmy (pierwsze stwo z \\( \\Sigma^* \\))\n  - zostaje \"wyliczone\"\n- druga taśma jest maszna a głowica wraca na początek\n\n**E - enumerator**\n- \\( L(E) \\) - zbiór stow wyliczanych przez \\( E \\) uruchomiony na pustym wejściu\n\n**Tu \\( L \\in RE \\) utw. gdy istnieje enumerator \\( E \\) t.i., \\( L(E) = L \\)**\n\n**Dowód:**\n1. **Mamy enumeratora \\( E \\). Chcemy pokazać, że \\( L(E) \\in RE \\).**\n\n   **M(x):**\n   ```plaintext\n   for y \\in E():\n       if x = y: accept\n       reject\n   ```\n\n   **MT \\( n \\): \\( L(n) = L(E) \\)**"
+  },
+  {
+    "file": "frame_000469_t00938.jpg",
+    "timestamp": 938.0,
+    "text": "### Slide Content:\n\n#### Strona 20\n**Układ 3**\n\n**Maszyna Turinga z dwukartą (enumerator)**\n\n1. **Tasma robocza**\n2. **Tasma drukarki**\n\nJest to zwykła maszyna 2-tasmowa, ale:\n- nie ma stanu akceptującego/odcierającego\n- ma dodatkowy stan \\( q_E \\) (stan wyliczenia)\n- na drugiej taśmie można wytyczyć zapisywanie symboli z alfabetu \\( \\Sigma \\) (lub nieprzecięte głowicy)\n- gdy enumerator uchodzi w stan wyliczenia\n  - zawsze drugiej taśmy (pierwsze stwo z \\( \\Sigma^* \\)) zostaje \"wyliczone\"\n  - druga taśma jest maszyną a głowica wraca na początek\n\n#### E - enumerator\n\\( L(E) \\) - zbiór słów wyliczanych przez \\( E \\) uruchomiony na pustym wejściu\n\nTu \\( L \\in RE \\) utw. gdy istnieje enumerator \\( E \\) t.i., \\( L(E) = L \\)\n\n**Dowód**\n\n1. **Mamy enumeratora \\( E \\). Chcemy pokazać, że \\( L(E) \\in RE \\)**\n\n   \\[\n   M(x):\n   \\]\n   \\[\n   \\text{for } y \\in E():\n   \\]\n   \\[\n   \\text{if } x = y: \\text{ accept}\n   \\]\n   \\text{reject}\n\n2. **Mamy \\( L \\in RE \\) i mamy enumeratora \\( E \\)**\n\n   \\text{MT } n: L(n) = L(E)"
+  },
+  {
+    "file": "frame_000473_t00946.jpg",
+    "timestamp": 946.0,
+    "text": "TO:20\nUkład 3\n\nMaszyna Turinga z dwukartą (enumerator)\n\n\\begin{itemize}\n    \\item Taśma wózka\n    \\item Taśma drukarki\n\\end{itemize}\n\nJest to zwykła maszyna 2-taśmowa, ale:\n- nie ma stanu akceptującego/odcierającego\n- ma dodatkowy stan \\( q_E \\) (stan wyliczenia)\n- na drugiej taśmie można wytyczyć zapisywanie symboli z alfabetu \\( \\Sigma \\) (lub nieprzerwane głowicy)\n- gdy enumerator wychodzi w stan wyliczenia\n    - zatrzymuje drugą taśmę (puste stwo z \\( \\Sigma^* \\))\n    - druga taśma jest marana a głowica wraca na początek\n    - taśma wózka jest w stanie akceptacji\n\nE - enumerator\n\\( L(E) \\) - zbiór stow wyliczanych przez E uruchomiony na pustym wejściu\n\nTu \\( L \\in RE \\) utw. gdy istnieje enumerator E t.i., \\( L(E) = L \\)\n\nDowód\n\\begin{enumerate}\n    \\item Mamy enumeratora E. Chcemy pokazać, że \\( L(E) \\in RE \\)\n        \\begin{itemize}\n            \\item Mamy \\( L \\in RE \\) i nukamy enumeratora\n        \\end{itemize}\n\\end{enumerate}\n\n\\begin{tabular}{l l}\n    M(x): & \\\\\n    \\multicolumn{2}{c}{for \\( y \\in E() \\):} \\\\\n    \\multicolumn{2}{c}{if \\( x = y \\): accept} \\\\\n    \\multicolumn{2}{c}{reject} \\\\\n\\end{tabular}"
+  },
+  {
+    "file": "frame_000496_t00992.jpg",
+    "timestamp": 992.0,
+    "text": "### Slide Content:\n\n#### Strona 20\n**Układ 3**\n\n**Maszyna Turinga z dwukawką (enumerator)**\n\n1. **Tasma robocza**\n2. **Tasma drukarki**\n\n**Jest to zwykła maszyna 2-tasmowa, ale:**\n- nie ma stanu akceptującego/korzystającego\n- ma dodatkowy stan \\( q_E \\) (stan wyliczenia)\n- na drugiej taśmie można wytyczyć zapisywanie symboli z alfabetu \\( \\Sigma \\) (lub nieprzerwane głowicy)\n- gdy enumerator uładowa w stan wyliczenia\n  - zatrzymać drugą taśmę (pewne stwo z \\( \\Sigma^* \\))\n  - zostaje \"wyliczone\"\n- druga taśma jest maszyną głowica wraca na początek\n\n**E - enumerator**\n- \\( L(E) \\) - zbiór stow wyliczanych przez E uzupełniony na pustym rejestrze\n\n**Tu \\( L \\in RE \\) utw. gdy istnieje enumerator E t.i., \\( L(E) \\in RE \\)**\n\n**Dowód:**\n1. **Mamy enumeratora E. Chcemy pokazać, że \\( L(E) \\in RE \\)**\n\n   \\[\n   M(x):\n   \\]\n   \\[\n   \\text{for } y \\in E():\n   \\]\n   \\[\n   \\text{if } x = y: \\text{ accept}\n   \\]\n   \\text{reject}\n\n2. **Mamy \\( L \\in RE \\) i pokazujemy**\n\n   \\text{for } x \\in \\Sigma^*:\n\n#### Dodatkowe notatki:\n- \\( nT \\): \\( L(n) = L(E) \\) enumeratora wyliczającego \\( L \\)"
+  },
+  {
+    "file": "frame_000514_t01028.jpg",
+    "timestamp": 1028.0,
+    "text": "### Slide Content:\n\n#### Strona 20\n**Układ 3**\n\n**Maszyna Turinga z dwukawką (enumerator)**\n\n1. **Tasoma robocza**\n2. **Tasoma drukarki**\n\n**Jest to zwykła maszyna 2-tasmowa, ale:**\n- nie ma stanu akceptującego/korzystającego\n- ma dodatkowy stan \\( q_E \\) (stan wyliczenia)\n- na drugiej tasmie można wytyczyć zapisywanie symboli z alfabetu \\( \\Sigma \\) (lub nieprzeciętej głowicy)\n- gdy enumerator uchodzi w stan wyliczenia\n  - zatrzymać drugą tasmy (pewne stwo z \\( \\Sigma^* \\)) zostaje \"wyliczone\"\n  - druga tasma jest maszna a głowica wraca na początek\n\n**E - enumerator**\n- \\( L(E) \\) - zbiór stow wyliczanych przez \\( E \\) uuchodzący na pustym rejestrze\n\n**Tu \\( L \\in RE \\) utw. gdy istnieje enumerator \\( E \\) t.i., \\( L(E) = L \\)**\n\n**Dowód:**\n1. **Mamy enumeratora \\( E \\). Chcemy pokazać, że \\( L(E) \\in RE \\)**\n\n   \\[\n   M(x):\n   \\]\n   \\[\n   \\text{for } y \\in E(); \\quad \\text{if } x = y: \\text{accept} \\quad \\text{reject}\n   \\]\n\n2. **Mamy \\( L \\in RE \\) i mamy enumeratora \\( E \\)**\n\n   \\[\n   \\text{for } x \\in \\Sigma^*:\n   \\]\n   \\text{for } l = 0 \\text{ to } 8: \\quad \\text{for } x \\in \\Sigma^l:\n\n### Transcription:\n\n**Strona 20**\n**Układ 3**\n\n**Maszyna Turinga z dwukawką (enumerator)**\n\n1. **Tasoma robocza**\n2. **Tasoma drukarki**\n\n**Jest to zwykła maszyna 2-tasmowa, ale:**\n- nie ma stanu akceptującego/korzystającego\n- ma dodatkowy stan \\( q_E \\) (stan wyliczenia)\n- na drugiej tasmie można wytyczyć zapisywanie symboli z alfabetu \\( \\Sigma \\) (lub nieprzeciętej głowicy)\n- gdy enumerator uchodzi w stan wyliczenia\n  - zatrzymać drugą tasmy (pewne stwo z \\( \\Sigma^* \\)) zostaje \"wyliczone\"\n  - druga tasma jest maszna a głowica wraca na początek\n\n**E - enumerator**\n- \\( L(E) \\) - zbiór stow wyliczanych przez \\( E \\) uuchodzący na pustym rejestrze\n\n**Tu \\( L \\in RE \\) utw. gdy istnieje enumerator \\( E \\) t.i., \\( L(E) = L \\)**\n\n**Dowód:**\n1. **Mamy enumeratora \\( E \\). Chcemy pokazać, że \\( L(E) \\in RE \\)**\n\n   M(x):\n   \\text{for } y \\in E(); \\quad \\text{if } x = y: \\text{accept"
+  },
+  {
+    "file": "frame_000517_t01034.jpg",
+    "timestamp": 1034.0,
+    "text": "### Slide Content:\n\n#### Wykład 3\n**Maszyna Turinga z dwukartą (enumerator)**\n\n1. **Tryb precyzyjny**\n   - **E - enumerator**\n   - **L(E) - język stworzony przez E uruchomiony na pustym wejściu**\n\n2. **Dowód**\n   - **Mamy enumerator E. Chcemy pokazać, że L(E) ∈ RE.**\n   - **M(x):**\n     - **for y ∈ E():**\n       - **if x = y: accept**\n       - **reject**\n   - **E():**\n     - **for x ∈ Σ*:**\n       - **if N(x):**\n\n#### Diagram:\n- **Tasoma wolna**\n- **Tasoma drukarki**\n\n#### Listy:\n- **Jest to zwykła maszyna 2-tasowa, ale:**\n  - **nie ma stanu akceptującego/łaczenia**\n  - **ma dodatkowy stan qE (stan wyliczenia)**\n  - **na drugiej tasmie można wytyczyć zapisywać symbole z alfabetu Σ (lub nieprzecięci głowicy)**\n  - **gdy enumerator uruchomi w stan wyliczenia:**\n    - **zawartość drugiej tasmy (pełne stwo z Σ*) zostaje \"wyliczone\"**\n    - **druga tasma jest marana a głowica wraca na początek**\n\n#### Notatki:\n- **Tu L ∈ RE utw. gdy istnieje enumerator E t.z., L(E) = L**\n- **MT N: L(n) = L(E)**"
+  },
+  {
+    "file": "frame_000520_t01040.jpg",
+    "timestamp": 1040.0,
+    "text": "### Slide Content:\n\n#### Wykład 3\n**Maszyna Turinga z dwukartą (enumerator)**\n\n1. **Tasoma wolna**\n2. **Tasoma drukarki**\n\nJest to zwykła maszyna 2-tasowa, ale:\n- nie ma stanu akceptującego/kończącego\n- ma dodatkowy stan \\( q_E \\) (stan wyliczenia)\n- na drugiej tasmie można wylicznie zapisywać symbole z alfabetu \\( \\Sigma \\) (lub nieprzecięte głowicy)\n- gdy enumerator uładowu w stan wyliczenia\n  - zawsze drugiej tasmy (pewne stwo z \\( \\Sigma^* \\)) zostaje \"wyliczone\"\n  - druga tasma jest maszyną głowica wraca na początek\n\n#### Definicje:\n- \\( E \\) - enumerator\n- \\( L(E) \\) - język stow wyliczanych przez \\( E \\) uładowany na pustym wejściu\n\n#### Twierdzenie:\n- Jeśli istnieje enumerator \\( E \\) taki, że \\( L(E) \\in RE \\)\n\n#### Dowód:\n1. **Mamy enumeratora \\( E \\). Chcemy pokazać, że \\( L(E) \\in RE \\)**\n\n   \\[\n   M(x):\n   \\]\n   \\[\n   \\text{for } y \\in E():\n   \\]\n   \\[\n   \\text{if } x = y: \\text{ accept}\n   \\]\n   \\text{reject}\n\n2. **Mamy \\( L \\in RE \\) i mamy enumeratora \\( E \\) taki, że \\( L(E) = L \\)**\n\n   \\text{for } x \\in \\Sigma^*:\n   \\text{if } M(x) \\text{ akceptuje:}\n\n#### Algorytm:\n- for \\( l = 0 \\) to \\( 8 \\):\n  - for \\( x \\in \\Sigma^l \\):"
+  },
+  {
+    "file": "frame_000523_t01046.jpg",
+    "timestamp": 1046.0,
+    "text": "### Slide Content:\n\n#### 1. Namy enumerator E. Chcemy pokazać, że L(E) ∈ RE i że:\n   - **M(x):**\n     - for y ∈ E():\n       - if x = y: accept\n       - reject\n   - **E():**\n     - for x ∈ Σ*:\n       - if M(x) akceptuje: enumerate\n\n#### 2. Mamy L ∈ RE i że:\n   - **MT M:**\n     - L(M) = L"
+  },
+  {
+    "file": "frame_000577_t01154.jpg",
+    "timestamp": 1154.0,
+    "text": "### Slide Content:\n\n#### Strona 20\n**Układ 3**\n\n**Maszyna Turinga z dwukawką (enumerator)**\n\n1. **Tasma robocza**\n2. **Tasma drukarki**\n\n**Jest to zwykła maszyna 2-tasmowa, ale:**\n- nie ma stanu akceptującego/korzystającego\n- ma dodatkowy stan \\( q_E \\) (stan wyliczenia)\n- na drugiej tasmie można wytyczyć zapisywanie symboli z alfabetu \\( \\Sigma \\) (lub nieprzeciętej głowicy)\n- gdy enumerator uchodzi w stan wyliczenia\n  - zatrzymać drugą taszę (puste stwo z \\( \\Sigma^* \\))\n  - zostaje \"wyliczone\"\n- druga tasma jest marana a głowica wraca na początek\n\n**E - enumerator**\n- \\( L(E) \\) - zbiór stow wyliczanych przez E uzupełniony na pustym rejestrze\n\n**Tu \\( L \\in RE \\) utw. gdy istnieje enumerator E t.i., \\( L(E) = L \\)**\n\n**Dowód:**\n1. **Mamy enumeratora E. Chcemy pokazać, że \\( L(E) \\in RE \\):**\n   - \\( M(x) \\):\n     - for \\( y \\in E() \\):\n       - if \\( x = y \\): accept\n       - reject\n   - \\( E() \\): enumerate \\( x \\)\n\n2. **Mamy \\( L \\in RE \\) i nukamy:**\n   - \\( n \\in L(n) = L \\) enumeratora wyliczającego \\( L \\)"
+  },
+  {
+    "file": "frame_000580_t01160.jpg",
+    "timestamp": 1160.0,
+    "text": "Tu LEKE utu. gdy istnieje enumerator E:\n\nDavid\n\n1. Namy enumerator E. chcemy pokazać, że\n\nM(x):\n    for y ∈ E():\n        if x = y: accept\n        reject\n\nE():\n    for k:\n\nnieczytelne"
+  },
+  {
+    "file": "frame_000594_t01188.jpg",
+    "timestamp": 1188.0,
+    "text": "### Slide Content:\n\n#### Wykład 3\n**Maszyna Turinga z dwukartą (enumerator)**\n\n1. **Tasoma wolna**\n2. **Tasoma drukarki**\n\nJest to zwykła maszyna 2-tasowa, ale:\n- nie ma stanu akceptującego/kończącego\n- ma dodatkowy stan \\( q_E \\) (stan wyliczenia)\n- na drugiej tasmie można wytyczyć zapisywanie symboli z alfabetu \\( \\Sigma \\) (lub nieprzeciętej głowicy)\n- gdy enumerator uchodzi w stan wyliczenia\n  - zatrzymuje drugą taszę (puste stwo z \\( \\Sigma^* \\))\n  - zostaje \"wyliczone\"\n- druga tasma jest marana a głowica wraca na początek\n\n#### E - enumerator\n\\( L(E) \\) - zbiór stów wyliczonych przez \\( E \\) uzupełnionych na pustym rejestrze\n\n#### Tryb precyzyjny\nTu \\( L \\in RE \\) tu, gdy istnieje enumerator \\( E \\) t.i., \\( L(E) = L \\)\n\n#### Dowód\n1. **Mamy enumeratora \\( E \\). Chcemy pokazać, że \\( L(E) \\in RE \\)**\n\n   \\[\n   M(x):\n   \\]\n   \\[\n   \\text{for } y \\in E():\n   \\]\n   \\[\n   \\text{if } x = y: \\text{ accept}\n   \\]\n   \\text{reject}\n\n2. **Mamy \\( L \\in RE \\) i nukamy**\n\n   \\text{for } k = 1 \\text{ to } \\infty:\n   \\text{for } x \\in \\Sigma^k:\n   \\text{enumerate } x\n\n#### Dodatkowe notatki:\n- \\( M(x) \\) jest maszyną Turinga, która akceptuje \\( x \\) jeśli \\( x \\in L(E) \\).\n- \\( L(E) \\) jest zbiorem stów wyliczonych przez enumeratora \\( E \\).\n- \\( RE \\) oznacza język rozpoznawalny."
+  },
+  {
+    "file": "frame_000597_t01194.jpg",
+    "timestamp": 1194.0,
+    "text": "### Slide Content:\n\n#### Wykład 3\n**Maszyna Turinga z dwukartą (enumerator)**\n\n1. **Tryb precyzyjny**\n   - **E - enumerator**\n   - **L(E) - zbiór stów wyliwanych przez E uruchomiony na pustym wejściu**\n\n2. **Tu L ∈ RE utw. gdy istnieje enumerator E t.z., L(E) = L**\n   - **Dowód**\n     1. **Mamy enumerator E. Chcemy pokazać, że L(E) ∈ RE**\n        - **M(x):**\n          - **for y ∈ E():**\n            - **if x = y: accept**\n            - **reject**\n        - **E():**\n          - **for k = 1 to ∞:**\n            - **for x ∈ Σ^≤k:**\n              - **if M(x):**\n                - **enumerate x**\n\n#### Diagram:\n- **Tasma robocza**\n- **Tasma drukarki**\n\n#### Opis:\n- Jest to zwykła maszyna 2-tasowa, ale:\n  - nie ma stanu akceptującego/kończącego\n  - ma dodatkowy stan q_E (stan wyliwienia)\n  - na drugiej taśmie można wytyczyć zapisywanie symboli z alfabetu Σ (lub nieprzerwane głowicy)\n  - gdy enumerator uruchomiony w stan wyliwienia:\n    - zatrzymuje drugą taśmę (puste stwo z Σ*)\n    - zostaje \"wyliwione\"\n  - druga taśma jest marana a głowica wraca na początek"
+  },
+  {
+    "file": "frame_000606_t01212.jpg",
+    "timestamp": 1212.0,
+    "text": "### Slide Content:\n\n#### Strona 20\n**Układ 3**\n\n**Maszyna Turinga z dwukawką (enumerator)**\n\n1. **Tasoma wolna**\n2. **Tasoma drukarki**\n\n**Jest to zwykła maszyna 2-tasowa, ale:**\n- nie ma stanu akceptującego/korzystnego\n- ma dodatkowy stan \\( q_E \\) (stan wyliczenia)\n- na drugiej tasmie można wytyczyć zapisywanie symboli z alfabetu \\( \\Sigma \\) (lub nieprzecięci: głowicy)\n- gdy enumerator uchodzi w stan wyliczenia\n  - zatrzymać drugą tasmy (pierwsze stwo z \\( \\Sigma^* \\))\n  - zostaje \"wyliczone\"\n- druga tasma jest maszna a głowica wraca na początek\n\n**E - enumerator**\n- \\( L(E) \\) - zbiór stow wyliczanych przez \\( E \\) uzupełniony na pustym wejściu\n\n**Tu \\( L \\in RE \\) utw. gdy istnieje enumerator \\( E \\) t.i., \\( L(E) \\in L \\)**\n\n**Dowód:**\n1. **Mamy enumeratora \\( E \\). Chcemy pokazać, że \\( L(E) \\in RE \\).**\n   - \\( M(x) \\):\n     - for \\( y \\in E() \\):\n       - if \\( x = y \\): accept\n       - reject\n   - \\( E() \\):\n     - for \\( k = 1 \\) to \\( \\infty \\):\n       - for \\( x \\in \\Sigma^{<k} \\):\n         - if \\( M(x) \\) akc. w \\( k \\) kroku: enumerate \\( x \\)\n\n**MT \\( M \\): \\( L(M) = L(E) \\)**"
+  },
+  {
+    "file": "frame_000615_t01230.jpg",
+    "timestamp": 1230.0,
+    "text": "TO:20\nUkład 3\n\nMaszyna Turinga z dwukawką (enumerator)\n\n\\begin{itemize}\n    \\item Jest to zwykła maszyna 2-tasowa, ale\n    \\begin{itemize}\n        \\item nie ma stanu akceptującego/korzystającego\n        \\item ma dodatkowy stan \\( q_E \\) (stan wyliczenia)\n        \\item na drugiej taśmie można wytyczyć zapisywanie symboli z alfabetu \\( \\Sigma \\) (lub niepierwsze głowicy)\n        \\item gdy enumerator uchodzi w stan wyliczenia\n            \\begin{itemize}\n                \\item zanotować drugą taśmę (pierwsze stwo z \\( \\Sigma^* \\)) zostaje \"wyliczone\"\n                \\item druga taśma jest maszna a głowica wraca na początek\n            \\end{itemize}\n    \\end{itemize}\n\\end{itemize}\n\nE - enumerator\n\\( L(E) \\) - zbiór stow wyliczanych przez E uzupełniony na pustym rejestrze\n\nTu \\( L \\in \\text{RE} \\) utw. gdy istnieje enumerator \\( E \\) t.i., \\( L(E) = L \\)\n\nDowód:\n\\begin{enumerate}\n    \\item Mamy enumeratora \\( E \\). Chcemy pokazać, że \\( L(E) \\in \\text{RE} \\)\n            \\item Mamy \\( L \\in \\text{RE} \\) i nukamy\n                    \\item \\( n \\in \\text{L}(n) = L \\)\n\\end{enumerate}\n\nM(x):\n    \\item for \\( y \\in E() \\);\n    \\item if \\( x = y \\): accept\n    \\item reject\n\nE():\n    \\item for \\( k = 1 \\) to \\( \\infty \\):\n    \\item for \\( x \\in \\Sigma^{\\leq k} \\):\n        \\item if \\( M(x) \\) akc. w k krokach:\n            \\item enumerate \\( x \\)"
+  },
+  {
+    "file": "frame_000617_t01234.jpg",
+    "timestamp": 1234.0,
+    "text": "### Slide Content:\n\n#### TO:20\n#### Wykład 3\n#### Maszyna Turinga z dwukaską (enumerator)\n\n\\begin{itemize}\n    \\item Jest to zwykła maszyna 2-tasowa, ale:\n        \\begin{itemize}\n            \\item nie ma stanu akceptującego/kończącego\n            \\item ma dodatkowy stan \\( q_E \\) (stan wyliczenia)\n            \\item na drugiej taśmie można wytyczone zapisywać symbole z alfabetu \\( \\Sigma \\) (lub niepierwsze głowicy)\n            \\item gdy enumerator ujednoodnosi w stan wyliczenia\n                \\begin{itemize}\n                    \\item zawsze drugą taśmę (pierwsze stwo z \\( \\Sigma^* \\)) zostaje \"wyliczone\"\n                    \\item druga taśma jest maszyną głowica wraca na początek\n                \\end{itemize}\n        \\end{itemize}\n\\end{itemize}\n\n    \\item E - enumerator\n    \\item \\( L(E) \\) - zbiór stów wyliczanych przez E uuchodzący na pustym wejściu\n\n    \\item Tu \\( L \\in RE \\) utw. gdy istnieje enumerator E t.z. \\( L(E) = L \\)\n\n    \\item David\n        \\begin{enumerate}\n            \\item Mamy enumerator E. Chcemy pokazać, że \\( L(E) \\in RE \\)\n                    \\item Mamy \\( L \\in RE \\) i nukamy\n                            \\item \\( n \\in L(n) = L \\) enumeratora wyliczającego L\n            \\item Mamy \\( L \\in RE \\) i nukamy\n                    \\item \\( n \\in L(n) = L \\) enumeratora wyliczającego L\n        \\end{enumerate}\n\n    \\item E():\n            \\item for \\( k = 1 \\) to \\( \\infty \\):\n                    \\item for \\( x \\in \\Sigma^{\\leq k} \\):\n                            \\item if M(x) akc. w k krokach:\n                                    \\item enumerate x"
+  },
+  {
+    "file": "frame_000682_t01364.jpg",
+    "timestamp": 1364.0,
+    "text": "### Slide Content:\n\n#### Strona 20\n**Układ 3**\n\n**Maszyna Turinga z dwukawką (enumerator)**\n\n1. **Tasma robocza**\n2. **Tasma drukarki**\n\n**Jest to zwykła maszyna 2-tasmowa, ale:**\n- nie ma stanu akceptującego/korzystającego\n- ma dodatkowy stan \\( q_E \\) (stan wyliczenia)\n- na drugiej tasmie można wytyczyć zapisywanie symboli z alfabetu \\( \\Sigma \\) (lub nieprzeciętej głowicy)\n- gdy enumerator uładowu w stan wyliczenia\n  - zatrzymać drugą tasmy (pierwsze stwo z \\( \\Sigma^* \\)) zostaje \"wyliczone\"\n  - druga tasma jest maszna a głowica wraca na początek\n\n**E - enumerator**\n- \\( L(E) \\) - zbiór stow wyliczanych przez E uzupełniony na pustym rejestrze\n\n**Tu \\( L \\in RE \\) utw. gdy istnieje enumerator E t.z., \\( L(E) \\in RE \\)**\n\n**Dowód:**\n1. **Mamy enumeratora E. Chcemy pokazać, że \\( L(E) \\in RE \\)**\n\n   \\[\n   M(x):\n   \\]\n   \\[\n   \\text{for } y \\in E():\n   \\]\n   \\[\n   \\text{if } x = y: \\text{ accept}\n   \\]\n   \\text{reject}\n\n2. **Mamy \\( L \\in RE \\) i mówimy**\n\n   \\text{for } n: L(n) = L(E)\n\n   \\text{for } k = 1 \\text{ to } \\infty:\n   \\text{for } x \\in \\Sigma^{\\leq k}:\n   \\text{if } M(x) \\text{ akc. w k krokach:}\n   \\text{enumerate } x\n\n**Liniowa 2**\n\n**Liniowa 3**\n\n**Długość stow**\n\n**Liniowa 2**\n\n**Liniowa 3**\n\n**Liniowa 2**\n\n**Liniowa"
+  },
+  {
+    "file": "frame_000708_t01416.jpg",
+    "timestamp": 1416.0,
+    "text": "Nie ma żadnych tekstów, formuł matematycznych ani kodu na tej stronie."
+  },
+  {
+    "file": "frame_000791_t01582.jpg",
+    "timestamp": 1582.0,
+    "text": "Tu język L∈R utw. gdy istnieje enumerator wyliczający go, wyliczający ston w kolejności niemakających drugości.\n\nUłasności: R, RE, coRE\n\nA, B∈RE ⇒ A∪B∈RE\nA∩B∈RE"
+  },
+  {
+    "file": "frame_000802_t01604.jpg",
+    "timestamp": 1604.0,
+    "text": "tu język L∈R utw. gdy istnieje\nenumerator wyliczający go, wyliczający\nstosownie w kolejności niemaksymalnej\ndługości\n\n\\textbf{Ułasności:}\nR, RE, coRE\n\nA,B∈RE ⇒\nA∪B∈RE\nA∩B∈RE\nAB∈RE\nA*∈RE"
+  },
+  {
+    "file": "frame_000840_t01680.jpg",
+    "timestamp": 1680.0,
+    "text": "Tryb precyzyjny\n\n\\begin{itemize}\n    \\item Ułasności: \\( R \\), \\( RE \\), \\( coRE \\)\n    \\item \\( A, B \\in RE \\Rightarrow \\)\n        \\begin{itemize}\n            \\item \\( A \\cup B \\in RE \\)\n            \\item \\( A \\cap B \\in RE \\)\n            \\item \\( AB \\in RE \\)\n            \\item \\( A^* \\in RE \\)\n        \\end{itemize}\n    \\item [nieczytelne] zachodzi dla \\( R \\), \\( coRE \\)\n    \\item \\( A \\in R \\Rightarrow \\overline{A} \\in R \\)\n\\end{itemize}"
+  },
+  {
+    "file": "frame_000866_t01732.jpg",
+    "timestamp": 1732.0,
+    "text": "Tu język L ∈ R utw. gdy istnieje enumerator wyliczający go, wyliczający ston w kolejności niemalgnych długości.\n\n\\begin{itemize}\n    \\item Ułasności: R, RE, coRE\n    \\item A, B ∈ RE ⇒ A ∪ B ∈ RE\n    \\item A, B ∈ RE ⇒ A ∩ B ∈ RE\n    \\item A, B ∈ RE ⇒ AB ∈ RE\n    \\item A* ∈ RE\n\\end{itemize}\n\nTo samo zachodzi dla R, coRE\n\nA ∈ R ⇒ A̅ ∈ R\n\n\\begin{tikzpicture}\n    \\draw (0,0) circle (1.5cm);\n    \\draw (3,0) circle (1.5cm);\n    \\draw[fill=black] (0,0) circle (0.1cm);\n    \\draw[fill=black] (3,0) circle (0.1cm);\n    \\draw[fill=black] (1.5,0) circle (0.1cm);\n    \\draw[fill=black] (1.5,1.5) circle (0.1cm);\n    \\draw[fill=black] (1.5,-1.5) circle (0.1cm);\n    \\draw[fill=black] (0,1.5) circle (0.1cm);\n    \\draw[fill=black] (0,-1.5) circle (0.1cm);\n    \\draw[fill=black] (3,1.5) circle (0.1cm);\n    \\draw[fill=black] (3,-1.5) circle (0.1cm);\n    \\draw[fill=black] (1.5,0) circle (0.1cm);\n    \\draw[fill=black] (1.5,1.5) circle (0.1cm);\n    \\draw[fill=black] (1.5,-1.5) circle (0.1cm);\n    \\draw[fill=black] (0,1.5) circle (0.1cm);\n    \\draw[fill=black] (0,-1.5) circle (0.1cm);\n    \\draw[fill=black] (3,1.5) circle (0.1cm);\n    \\draw[fill=black] (3,-1.5) circle (0.1cm);\n    \\draw[fill=black] (1.5,0) circle (0.1cm);\n    \\draw[fill=black] (1.5,1.5) circle (0.1cm);\n    \\draw[fill=black] (1.5,-1.5) circle (0.1cm);\n    \\draw[fill=black] (0,1.5) circle (0.1cm);\n    \\draw[fill=black] (0,-1.5) circle (0.1cm);\n    \\draw[fill=black] (3,1.5) circle (0.1cm);\n    \\draw[fill=black] (3,-1.5) circle (0.1cm);\n    \\draw[fill=black] (0,-1.5) circle (0.1"
+  },
+  {
+    "file": "frame_000878_t01756.jpg",
+    "timestamp": 1756.0,
+    "text": "Tu język \\( L \\in R \\) utw. gdy istnieje\nenumerator wyliczający go, wyliczający\nstowarzyszony w kolejności niemalże\ndugosici\n\n\\section*{Własności:}\n\\( R, RE, coRE \\)\n\\( A, B \\in RE \\Rightarrow \\)\n\\( A \\cup B \\in RE \\)\n\\( A \\cap B \\in RE \\)\n\\( AB \\in RE \\)\n\\( A^* \\in RE \\)\n\n\\section*{To samo zachodzi dla \\( R, coRE \\)}\n\\( A \\in R \\Rightarrow \\overline{A} \\in R \\)\n\n\\[\n\\frac{tu}{R} = RE \\cap coRE\n\\]\n\n\\begin{tikzpicture}[scale=0.5]\n\\draw[fill=black] (0,0) circle (0.1);\n\\node at (0.5,0.5) {$R$};\n\\draw[fill=black] (3,0) circle (0.1);\n\\node at (3.5,0.5) {$\\overline{R}$};\n\\draw[fill=black] (1.5,1.5) circle (0.1);\n\\node at (2,2) {$RE$};\n\\draw[fill=black] (1.5,-1.5) circle (0.1);\n\\node at (2,-1) {$coRE$};\n\\draw[thick] (0,0) -- (3,0);\n\\draw[thick] (0,0) -- (0,1.5);\n\\draw[thick] (0,0) -- (0,-1.5);\n\\draw[thick] (3,0) -- (3,1.5);\n\\draw[thick] (3,0) -- (3,-1.5);\n\\draw[thick] (0,1.5) -- (3,1.5);\n\\draw[thick] (0,-1.5) -- (3,-1.5);\n\\draw[thick] (0,0) -- (1.5,1.5);\n\\draw[thick] (0,0) -- (1.5,-1.5);\n\\draw[thick] (3,0) -- (1.5,1.5);\n\\draw[thick] (3,0) -- (1.5,-1.5);\n\\draw[thick] (1.5,1.5) -- (1.5,-1.5);\n\\draw[thick] (1.5,1.5) -- (3,1.5);\n\\end{tikzpicture}"
+  },
+  {
+    "file": "frame_000883_t01766.jpg",
+    "timestamp": 1766.0,
+    "text": "Tu język \\( L \\in R \\) utw. gdy istnieje enumerator wyliczający go, wyliczający ston w kolejności niemalgorytmicznej.\n\n\\section*{Ułasności \\( R \\), \\( RE \\), \\( coRE \\)}\n\n\\begin{itemize}\n    \\item \\( A, B \\in RE \\Rightarrow A \\cup B \\in RE \\)\n    \\item \\( A, B \\in RE \\Rightarrow A \\cap B \\in RE \\)\n    \\item \\( A, B \\in RE \\Rightarrow AB \\in RE \\)\n    \\item \\( A^* \\in RE \\)\n\\end{itemize}\n\nTo samo zachodzi dla \\( R \\), \\( coRE \\)\n\n\\begin{itemize}\n    \\item \\( A \\in R \\Rightarrow \\overline{A} \\in R \\)\n\\end{itemize}\n\n\\section*{Tryb precyzyjny}\n\n\\begin{equation}\n\\frac{tu}{R} = RE \\cap coRE\n\\end{equation}\n\nJeśli \\( L, \\overline{L} \\in RE \\) t."
+  },
+  {
+    "file": "frame_000908_t01816.jpg",
+    "timestamp": 1816.0,
+    "text": "Tu język \\( L \\in R \\) utw. gdy istnieje\nenumerator wyliczający go, wyliczający\nstosu w kolejności niemaksymalnej\nMogosii\n\n\\section*{Własności \\( R \\), \\( RE \\), \\( coRE \\)}\n\n\\( A, B \\in RE \\Rightarrow \\)\n\\( A \\cup B \\in RE \\)\n\\( A \\cap B \\in RE \\)\n\\( AB \\in RE \\)\n\\( A^* \\in RE \\)\n\n\\section*{to samo zachodzi dla \\( R \\), \\( coRE \\)}\n\n\\( A \\in R \\Rightarrow \\overline{A} \\in R \\)\n\n\\[\n\\frac{tu}{R} = RE \\cap coRE\n\\]\n\nJeśli \\( L, \\overline{L} \\in RE \\) to \\( L \\in R \\)"
+  },
+  {
+    "file": "frame_000955_t01910.jpg",
+    "timestamp": 1910.0,
+    "text": "Tu język \\( L \\in R \\) utw. gdy istnieje\nenumerator wyliczający go, wyliczający\nstowarzyszony w kolejności niemakających\ndrugosici\n\n\\section*{Własności \\( R \\), \\( RE \\), \\( coRE \\)}\n\n\\( A, B \\in RE \\Rightarrow \\)\n\\( A \\cup B \\in RE \\)\n\\( A \\cap B \\in RE \\)\n\\( AB \\in RE \\)\n\\( A^* \\in RE \\)\n\nTo samo zachodzi dla \\( R \\), \\( coRE \\)\n\n\\( A \\in R \\Rightarrow \\overline{A} \\in R \\)\n\n\\[\n\\frac{tu}{R} = RE \\cap coRE\n\\]\n\nJeśli \\( L, \\overline{L} \\in RE \\) to \\( L \\in R \\)"
+  },
+  {
+    "file": "frame_001012_t02024.jpg",
+    "timestamp": 2024.0,
+    "text": "Niestety, na tej stronie nie ma żadnych tekstów, formuł matematycznych ani kodu. Jest tylko napis \"Uniwersalna maszyna Turinga\" w języku polskim."
+  },
+  {
+    "file": "frame_001090_t02180.jpg",
+    "timestamp": 2180.0,
+    "text": "Uniwersalna maszyna Turinga\n\n\\( M = (\\Sigma, \\Gamma, Q, \\delta, q_s, q_y, q_n, \\square) \\)\n\nustalamy \\(\\Sigma = \\{0, 1, \\# \\}\\)\n\nKodowanie\n\n\\(\\langle \\Gamma \\rangle = \\langle |\\Gamma| \\rangle = \\ln(|\\Gamma|)\\)\n\n\\(\\langle Q \\rangle = \\langle |Q| \\rangle = \\ln(|Q|)\\)\n\n\\(\\{ Q = \\{0, 1, 2, \\ldots, |Q|_{-1} \\}\\)\n\n\\( q_s = 0, \\quad q_y = 1, \\quad q_n = 2 \\)"
+  },
+  {
+    "file": "frame_001095_t02190.jpg",
+    "timestamp": 2190.0,
+    "text": "### Slide Content\n\n#### Uniwersalna maszyna Turinga\n\n\\[\nM = (\\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_M, \\square)\n\\]\n\nustalamy \\(\\Sigma = \\{0, 1, \\#\\}\\)\n\nKodowanie\n\n\\[\n\\langle \\Gamma \\rangle = \\langle |\\Gamma| \\rangle = \\ln(|\\Gamma|)\n\\]\n\n\\[\n\\langle Q \\rangle = \\langle |Q| \\rangle = \\ln(|Q|)\n\\]\n\n\\begin{cases}\nQ = \\{0, 1, 2, \\ldots, |Q|_{-1}\\} \\\\\nq_S = 0, \\quad q_Y = 1, \\quad q_M = 2\n\\end{cases}"
+  },
+  {
+    "file": "frame_001169_t02338.jpg",
+    "timestamp": 2338.0,
+    "text": "### Slide Content\n\n#### Uniwersalna maszyna Turinga\n\n\\[\nM = \\left( \\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_M, \\square \\right)\n\\]\n\nustalamy \\(\\Sigma = \\{0, 1, \\#\\}\\)\n\n#### Kodowanie\n\n\\[\n\\langle \\Gamma \\rangle = \\langle |\\Gamma| \\rangle = \\ln(|\\Gamma|)\n\\]\n\n\\[\n\\langle Q \\rangle = \\langle |Q| \\rangle = \\ln(|Q|)\n\\]\n\n\\left\\{\n\\begin{array}{l}\nQ = \\{0, 1, 2, \\ldots, |Q| - 1\\} \\\\\nq_S = 0, \\quad q_Y = 1, \\quad q_M = 2\n\\end{array}\n\\right.\n\nJeśli \\(\\delta(q, a) = (q', b, m)\\), \\(m \\in \\{<, \\rightarrow\\}\\)\n\n\\langle \\delta(q, a) \\rangle = \\# \\langle q \\rangle \\# \\langle a \\rangle \\# \\langle q' \\rangle \\# \\langle b \\rangle \\# \\langle m \\rangle\n\n\\langle \\delta \\rangle = \\# \\langle \\delta(0, a) \\rangle \\# \\langle \\delta(1, a) \\rangle \\# \\ldots \\# \\langle \\delta(|Q| - 1, a) \\rangle"
+  },
+  {
+    "file": "frame_001191_t02382.jpg",
+    "timestamp": 2382.0,
+    "text": "### Universalna maszyna Turinga\n\n\\[\nM = \\left( \\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square \\right)\n\\]\n\nustalamy \\(\\Sigma = \\{0, 1, \\# \\}\\)\n\nKodowanie\n\n\\[\n\\langle \\Gamma \\rangle = \\langle |\\Gamma| \\rangle = \\ln(|\\Gamma|)\n\\]\n\n\\[\n\\langle Q \\rangle = \\langle |Q| \\rangle = \\ln(|Q|)\n\\]\n\n\\left\\{\n\\begin{array}{l}\nQ = \\{0, 1, 2, \\ldots, |Q| - 1\\} \\\\\nq_S = 0, \\quad q_Y = 1, \\quad q_N = 2\n\\end{array}\n\\right.\n\nJeśli \\(\\delta(q, a) = (q', b, m)\\), \\(m \\in \\{<, \\rightarrow\\}\\)\n\n\\langle \\delta(q, a) \\rangle = \\# \\langle q \\rangle \\# \\langle a \\rangle \\# \\langle q' \\rangle \\# \\langle b \\rangle \\# \\langle m \\rangle\n\n\\langle \\delta \\rangle = \\# \\langle \\delta(0, a) \\rangle \\# \\langle \\delta(1, a) \\rangle \\# \\ldots \\# \\langle \\delta(|Q| - 1, a) \\rangle"
+  },
+  {
+    "file": "frame_001209_t02418.jpg",
+    "timestamp": 2418.0,
+    "text": "### Slide Content\n\n#### Uniwersalna maszyna Turinga\n\n\\[\nM = \\left( \\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_M, \\square \\right)\n\\]\n\nustalamy \\(\\Sigma = \\{0, 1, \\#\\}\\)\n\nKodowanie\n\n\\[\n\\langle \\Gamma \\rangle = \\langle |\\Gamma| \\rangle = \\ln(|\\Gamma|)\n\\]\n\n\\[\n\\langle Q \\rangle = \\langle |Q| \\rangle = \\ln(|Q|)\n\\]\n\n\\left\\{\n\\begin{array}{l}\nQ = \\{0, 1, 2, \\ldots, |Q| - 1\\} \\\\\nq_S = 0, \\quad q_Y = 1, \\quad q_M = 2\n\\end{array}\n\\right.\n\nJeśli \\(\\delta(q, a) = (q', b, m)\\), \\(m \\in \\{<, \\rightarrow\\}\\)\n\n\\langle \\delta(q, a) \\rangle = \\# \\langle q \\rangle \\# \\langle a \\rangle \\# \\langle q' \\rangle \\# \\langle b \\rangle \\# \\langle m \\rangle\n\n\\langle \\delta \\rangle = \\# \\langle \\delta(0, a) \\rangle \\# \\langle \\delta(1, a) \\rangle \\# \\ldots \\# \\langle \\delta(|Q| - 1, a) \\rangle\n\n\\left\\{\n\\begin{array}{l}\n\\text{myślimy, że symbole z } \\Sigma \\text{ pomiedzy } q \\text{ z } \\Gamma, \\square \\text{ ma}\n\\end{array}\n\\right."
+  },
+  {
+    "file": "frame_001218_t02436.jpg",
+    "timestamp": 2436.0,
+    "text": "### Slide Content in Polish\n\n#### Uniwersalna maszyna Turinga\n\n\\[\nM = (\\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_M, \\square)\n\\]\n\nustalamy \\(\\Sigma = \\{0, 1, \\#\\}\\)\n\nKodowanie\n\n\\[\n\\langle \\Gamma \\rangle = \\langle |\\Gamma| \\rangle = \\ln(|\\Gamma|)\n\\]\n\n\\[\n\\langle Q \\rangle = \\langle |Q| \\rangle = \\ln(|Q|)\n\\]\n\n\\left\\{\n\\begin{array}{l}\nQ = \\{0, 1, 2, \\ldots, |Q| - 1\\} \\\\\nq_S = 0, \\quad q_Y = 1, \\quad q_M = 2\n\\end{array}\n\\right.\n\nJeśli \\(\\delta(q, a) = (q', b, m)\\), \\(m \\in \\{<, \\rightarrow\\}\\)\n\n\\langle \\delta(q, a) \\rangle = \\# \\langle q \\rangle \\# \\langle a \\rangle \\# \\langle q' \\rangle \\# \\langle b \\rangle \\# \\langle m \\rangle\n\n\\langle \\delta \\rangle = \\# \\langle \\delta(0, a) \\rangle \\# \\langle \\delta(1, a) \\rangle \\# \\ldots \\# \\langle \\delta(|Q| - 1, a) \\rangle\n\n\\left\\{\n\\begin{array}{l}\n\\text{myślimy, że symbole z } \\Sigma \\text{ pomiędzy } \\Gamma, \\square \\text{ ma nieniety wymiar}\n\\end{array}\n\\right."
+  },
+  {
+    "file": "frame_001257_t02514.jpg",
+    "timestamp": 2514.0,
+    "text": "### Universalna maszyna Turinga\n\n\\[\nM = (\\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square)\n\\]\n\nustalamy \\(\\Sigma = \\{0, 1, \\#\\}\\)\n\nKodowanie\n\n\\[\n\\langle \\Gamma \\rangle = \\langle |\\Gamma| \\rangle = \\ln(|\\Gamma|)\n\\]\n\n\\[\n\\langle Q \\rangle = \\langle |Q| \\rangle = \\ln(|Q|)\n\\]\n\n\\left\\{\n\\begin{array}{l}\nQ = \\{0, 1, 2, \\ldots, |Q| - 1\\} \\\\\nq_S = 0, \\quad q_Y = 1, \\quad q_N = 2\n\\end{array}\n\\right.\n\nJeśli \\(\\delta(q, a) = (q', b, m)\\), \\(m \\in \\{<, \\rightarrow\\}\\)\n\n\\langle \\delta(q, a) \\rangle = \\# \\langle q \\rangle \\# \\langle a \\rangle \\# \\langle q' \\rangle \\# \\langle b \\rangle \\# \\langle m \\rangle\n\n\\langle \\delta \\rangle = \\# \\langle \\delta(0, a) \\rangle \\# \\langle \\delta(1, a) \\rangle \\# \\ldots \\# \\langle \\delta(|Q| - 1, a) \\rangle\n\n\\left\\{\n\\begin{array}{l}\n\\text{myślimy, że symbole z } \\Sigma \\text{ pomiędzy } \\Gamma, \\square \\text{ ma niewpływ mniej}\n\\end{array}\n\\right.\n\n\\langle M \\rangle = \\langle \\Gamma \\rangle \\# \\langle Q \\rangle \\# \\langle \\delta \\rangle \\# \\#"
+  },
+  {
+    "file": "frame_001264_t02528.jpg",
+    "timestamp": 2528.0,
+    "text": "### Slide Content\n\n#### Uniwersalna maszyna Turinga\n\nTryb precyzyjny\n\n\\[\nM = \\left( \\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square \\right)\n\\]\n\nustalamy \\(\\Sigma = \\{0, 1, \\#\\}\\)\n\nKodowanie\n\n\\[\n\\langle \\Gamma \\rangle = \\langle |\\Gamma| \\rangle = \\ln(|\\Gamma|)\n\\]\n\n\\[\n\\langle Q \\rangle = \\langle |Q| \\rangle = \\ln(|Q|)\n\\]\n\n\\left\\{\n\\begin{array}{l}\nQ = \\{0, 1, 2, \\ldots, |Q| - 1\\} \\\\\nq_S = 0, \\quad q_Y = 1, \\quad q_N = 2\n\\end{array}\n\\right.\n\nJeśli \\(\\delta(q, a) = (q', b, m)\\), \\(m \\in \\{<, \\rightarrow\\}\\)\n\n\\langle \\delta(q, a) \\rangle = \\# \\langle q \\rangle \\# \\langle a \\rangle \\# \\langle q' \\rangle \\# \\langle b \\rangle \\# \\langle m \\rangle\n\n\\langle \\delta \\rangle = \\# \\langle \\delta(0, a) \\rangle \\# \\langle \\delta(1, a) \\rangle \\# \\ldots \\# \\langle \\delta(|Q| - 1, a) \\rangle\n\n\\left\\{\n\\begin{array}{l}\n\\text{mogimy wiersz, że symbole z} \\Sigma \\text{poprzedzają te z} \\Gamma, \\square \\text{ma najniższy numer}\n\\end{array}\n\\right.\n\n\\langle M \\rangle = \\langle \\Gamma \\rangle \\# \\langle Q \\rangle \\# \\langle \\delta \\rangle \\# \\#\n\n#### Uniwersalna maszyna\n\n\\text{Uniwersalna maszyna}"
+  },
+  {
+    "file": "frame_001265_t02530.jpg",
+    "timestamp": 2530.0,
+    "text": "Universzalna maszyna."
+  },
+  {
+    "file": "frame_001313_t02626.jpg",
+    "timestamp": 2626.0,
+    "text": "### Slide Content\n\n#### Uniwersalna maszyna Turinga\n\n\\[\nM = (\\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_M, \\square)\n\\]\n\nustalamy \\(\\Sigma = \\{0, 1, \\#\\}\\)\n\nKodowanie\n\n\\[\n\\begin{aligned}\n\\langle \\Gamma \\rangle &= \\langle |\\Gamma| \\rangle = \\ln(|\\Gamma|) \\\\\n\\langle Q \\rangle &= \\langle |Q| \\rangle = \\ln(|Q|) \\\\\nQ &= \\{0, 1, 2, \\ldots, |Q| - 1\\} \\\\\nq_S &= 0, \\quad q_Y = 1, \\quad q_M = 2\n\\end{aligned}\n\\]\n\nJeśli \\(\\delta(q, a) = (q', b, m)\\), \\(m \\in \\{<, \\rightarrow\\}\\)\n\n\\[\n\\langle \\delta(q, a) \\rangle = \\# \\langle q \\rangle \\# \\langle a \\rangle \\# \\langle q' \\rangle \\# \\langle b \\rangle \\# \\langle m \\rangle\n\\]\n\n\\langle \\delta \\rangle = \\# \\langle \\delta(0, a) \\rangle \\# \\langle \\delta(1, a) \\rangle \\# \\ldots \\# \\langle \\delta(|Q| - 1, a) \\rangle\n\nModel komputera z programem i pamięcią\n\n\\langle M \\rangle = \\langle \\Gamma \\rangle \\# \\langle Q \\rangle \\# \\langle \\delta \\rangle \\# \\#\n\n#### Uniwersalna maszyna Turinga to maszyna, która mając na wejściu napis \\(\\langle M, x \\rangle\\) wykonuje (symuluje) obliczenie \\(M(x)\\)."
+  },
+  {
+    "file": "frame_001314_t02628.jpg",
+    "timestamp": 2628.0,
+    "text": "### Slide Content\n\n#### Universalna maszyna Turinga\n\n\\[\nM = (\\Sigma, \\Gamma, Q, \\delta, q_S, q_H, q_N, \\square)\n\\]\n\nustalamy \\(\\Sigma = \\{0, 1, \\#\\}\\)\n\nKodowanie\n\n\\[\n\\begin{aligned}\n\\langle \\Gamma \\rangle &= \\langle |\\Gamma| \\rangle = \\ln(|\\Gamma|) \\\\\n\\langle Q \\rangle &= \\langle |Q| \\rangle = \\ln(|Q|) \\\\\nQ &= \\{0, 1, 2, \\ldots, |Q| - 1\\} \\\\\nq_S &= 0, \\quad q_H = 1, \\quad q_N = 2\n\\end{aligned}\n\\]\n\nJeśli \\(\\delta(q, a) = (q', b, m)\\), \\(m \\in \\{<, \\rightarrow\\}\\)\n\n\\[\n\\langle \\delta(q, a) \\rangle = \\# \\langle q \\rangle \\# \\langle a \\rangle \\# \\langle q' \\rangle \\# \\langle b \\rangle \\# \\langle m \\rangle\n\\]\n\n\\langle \\delta \\rangle = \\# \\langle \\delta(0, a) \\rangle \\# \\langle \\delta(1, a) \\rangle \\# \\ldots \\# \\langle \\delta(|Q| - 1, z) \\rangle\n\n\\langle M \\rangle = \\langle \\Gamma \\rangle \\# \\langle Q \\rangle \\# \\langle \\delta \\rangle \\# \\#\n\n#### Model komputera z programem i pamięcią\n\nUniverszalna maszyna Turinga to maszyna, która mając na wejściu napis \\(\\langle M, x \\rangle\\) wykonuje (symuluje) obliczenie \\(M(x)\\)."
+  },
+  {
+    "file": "frame_001327_t02654.jpg",
+    "timestamp": 2654.0,
+    "text": "### Slide Content:\n\n#### Strona 20\n**Układ 3**\n\n**Maszyna Turinga z dwukawką (enumerator)**\n\n1. **Tasma robocza**\n2. **Tasma drukarki**\n\n**Jest to zwykła maszyna 2-tasmowa, ale:**\n- nie ma stanu akceptującego/korzystającego\n- ma dodatkowy stan \\( q_E \\) (stan wyliczenia)\n- na drugiej tasmie można wytyczone zapisywać symbole z alfabetu \\( \\Sigma \\) (lub nieprzecięte: głowicy)\n- gdy enumerator uchodzi w stan wyliczenia\n  - zatrzymać drugą tasmy (pierwsze stwo z \\( \\Sigma^* \\)) zostaje \"wyliczone\"\n  - druga tasma jest maszna a głowica wraca na początek\n\n**E - enumerator**\n- \\( L(E) \\) - zbiór stow wyliczanych przez \\( E \\) uzupełniony na pustym rejestrze\n\n**Tu \\( L \\in \\mathcal{RE} \\) utw. gdy istnieje enumerator \\( E \\) t.i., \\( L(E) \\in \\mathcal{RE} \\)**\n\n**Dowód:**\n1. **Mamy enumeratora \\( E \\). Chcemy pokazać, że \\( L(E) \\in \\mathcal{RE} \\)**\n\n   \\[\n   M(x):\n   \\]\n   \\[\n   \\text{for } y \\in E():\n   \\]\n   \\[\n   \\text{if } x = y: \\text{ accept}\n   \\]\n   \\text{reject}\n\n2. **Mamy \\( L \\in \\mathcal{RE} \\) i mówimy:**\n\n   \\text{for } k = 1 \\text{ to } \\infty:\n   \\text{for } x \\in \\Sigma^{\\leq k}:\n   \\text{if } M(x) \\text{ akc. w } k \\text{ krokach:}\n   \\text{enumerate } x\n\n**Linia:**\n1. 1\n2. 2\n3. 3\n\n**Długość stow:**\n1. 1\n2. 2\n3. 3"
+  },
+  {
+    "file": "frame_001353_t02706.jpg",
+    "timestamp": 2706.0,
+    "text": "### Universalna maszyna Turinga\n\n\\( M = (\\Sigma, \\Gamma, Q, \\delta, q_S, q_H, q_N, \\square) \\)\n\nustalamy \\(\\Sigma = \\{0, 1, \\# \\}\\)\n\nKodowanie\n\n\\[\n\\langle \\Gamma \\rangle = \\langle |\\Gamma| \\rangle = \\ln(|\\Gamma|)\n\\]\n\n\\[\n\\langle Q \\rangle = \\langle |Q| \\rangle = \\ln(|Q|)\n\\]\n\n\\[\n\\left\\{\n\\begin{array}{l}\nQ = \\{0, 1, 2, \\ldots, |Q| - 1\\} \\\\\nq_S = 0, \\quad q_H = 1, \\quad q_N = 2\n\\end{array}\n\\right.\n\\]\n\nJeśli \\(\\delta(q, a) = (q', b, m)\\), \\(m \\in \\{<, \\rightarrow\\}\\)\n\n\\langle \\delta(q, a) \\rangle = \\# \\langle q \\rangle \\# \\langle a \\rangle \\# \\langle q' \\rangle \\# \\langle b \\rangle \\# \\langle m \\rangle\n\n\\langle \\delta \\rangle = \\# \\langle \\delta(0, a) \\rangle \\# \\langle \\delta(1, a) \\rangle \\# \\ldots \\# \\langle \\delta(|Q| - 1, a) \\rangle\n\n\\left\\{\n\\begin{array}{l}\n\\text{myślimy, że symbole z } \\Sigma \\text{ pomiedzy } \\Gamma \\text{ i } \\square \\text{ ma nienajwy mienie}\n\\end{array}\n\\right.\n\n\\langle M \\rangle = \\langle \\Gamma \\rangle \\# \\langle Q \\rangle \\# \\langle \\delta \\rangle \\# \\#\n\n### Universalna maszyna Turinga to maszyna, która mając na wejściu napis \\(\\langle M, x \\rangle\\) wykonuje (symuluje) obliczenie \\(M(x)\\).\n\nModel komputera z programem w pamięci"
+  },
+  {
+    "file": "frame_001365_t02730.jpg",
+    "timestamp": 2730.0,
+    "text": "### Universalna maszyna Turinga\n\nM = (Σ, Γ, Q, δ, qS, qY, qN, □)\n\nustalamy Σ = {0, 1, #}\n\nKodowanie\n\n⟨Γ⟩ = ⟨|Γ|⟩ = ln(|Γ|)\n\n⟨Q⟩ = ⟨|Q|⟩ = ln(|Q|)\n\nQ = {0, 1, 2, ..., |Q| - 1}\n\nqS = 0, qY = 1, qN = 2\n\nJeśli δ(q, a) = (q', b, m), m ∈ {0, 1}\n\nto ⟨δ(q, a)⟩ = #⟨q⟩#⟨a⟩#⟨q'⟩#⟨b⟩#⟨m⟩\n\n⟨δ⟩ = #⟨δ(0, a)⟩#⟨δ(1, a)⟩#...#⟨δ(|Q| - 1, z)⟩\n\n{myślimy, że symbole z Σ pomiedzy q i Γ, □ ma najwięcej wierszy}\n\n⟨M⟩ = ⟨Γ⟩#⟨Q⟩#⟨δ⟩##\n\n\n### Tryb precyzyjny\n\nUniversalna maszyna Turinga to maszyna, która mając na wejściu napis ⟨M, x⟩ wykonuje (symuluje) obliczenie M(x).\n\nModel komputera z programem w pamięci\n\n### Obserwacje\n\n- maszyn Turinga"
+  },
+  {
+    "file": "frame_001400_t02800.jpg",
+    "timestamp": 2800.0,
+    "text": "### Slide Content Transcription\n\n#### Universalna maszyna Turinga\n\n\\[\nM = (\\Sigma, \\Gamma, Q, \\delta, q_S, q_H, q_N, \\square)\n\\]\n\nustalamy \\(\\Sigma = \\{0, 1, \\#\\}\\)\n\nKodowanie\n\n\\[\n\\langle \\Gamma \\rangle = \\langle |\\Gamma| \\rangle = \\text{lin}(|\\Gamma|)\n\\]\n\n\\[\n\\langle Q \\rangle = \\langle |Q| \\rangle = \\text{lin}(|Q|)\n\\]\n\n\\left\\{\n\\begin{array}{l}\nQ = \\{0, 1, 2, \\ldots, |Q| - 1\\} \\\\\nq_S = 0, \\quad q_H = 1, \\quad q_N = 2\n\\end{array}\n\\right.\n\nJeśli \\(\\delta(q, a) = (q', b, m)\\), \\(m \\in \\{<, \\rightarrow\\}\\)\n\n\\langle \\delta(q, a) \\rangle = \\# \\langle q \\rangle \\# \\langle a \\rangle \\# \\langle q' \\rangle \\# \\langle b \\rangle \\# \\langle m \\rangle\n\n\\langle \\delta \\rangle = \\# \\langle \\delta(0, a) \\rangle \\# \\langle \\delta(1, a) \\rangle \\# \\ldots \\# \\langle \\delta(|Q| - 1, z) \\rangle\n\n\\left\\{\n\\begin{array}{l}\n\\text{myślimy, że symbole z } \\Sigma \\text{ pomiedzy } \\Gamma \\text{ i } \\square \\text{ ma niewyraźny znaczenie}\n\\end{array}\n\\right.\n\n\\langle M \\rangle = \\langle \\Gamma \\rangle \\# \\langle Q \\rangle \\# \\langle \\delta \\rangle \\# \\#\n\n#### Obserwacje\n\n- maszyn Turinga jest tyle co linia naturalna,\n\n#### Model komputera z programem i pamięcią"
+  },
+  {
+    "file": "frame_001409_t02818.jpg",
+    "timestamp": 2818.0,
+    "text": "### Slide Content\n\n#### Uniwersalna maszyna Turinga\n\n\\[\nM = (\\Sigma, \\Gamma, Q, \\delta, q_S, q_H, q_N, \\square)\n\\]\n\nustalamy \\(\\Sigma = \\{0, 1, \\#\\}\\)\n\nKodowanie\n\n\\[\n\\begin{aligned}\n\\langle \\Gamma \\rangle &= \\langle |\\Gamma| \\rangle = \\ln(|\\Gamma|) \\\\\n\\langle Q \\rangle &= \\langle |Q| \\rangle = \\ln(|Q|) \\\\\nQ &= \\{0, 1, 2, \\ldots, |Q| - 1\\} \\\\\nq_S &= 0, \\quad q_H = 1, \\quad q_N = 2\n\\end{aligned}\n\\]\n\nJeśli \\(\\delta(q, a) = (q', b, m)\\), \\(m \\in \\{<, \\rightarrow\\}\\)\n\n\\[\n\\langle \\delta(q, a) \\rangle = \\# \\langle q \\rangle \\# \\langle a \\rangle \\# \\langle q' \\rangle \\# \\langle b \\rangle \\# \\langle m \\rangle\n\\]\n\n\\langle \\delta \\rangle = \\# \\langle \\delta(0, a) \\rangle \\# \\langle \\delta(1, a) \\rangle \\# \\ldots \\# \\langle \\delta(|Q| - 1, z) \\rangle\n\n\\langle M \\rangle = \\langle \\Gamma \\rangle \\# \\langle Q \\rangle \\# \\langle \\delta \\rangle \\# \\#\n\n#### Uniwersalna maszyna Turinga to maszyna, która mając na wejściu napis \\(\\langle M, x \\rangle\\) wykonuje (symuluje) obliczenie \\(M(x)\\).\n\n#### Model komputera z programem w pamięci\n\n#### Obserwacje\n- maszyn Turinga jest tyle co linia naturalna,\n- języków jest tyle"
+  },
+  {
+    "file": "frame_001414_t02828.jpg",
+    "timestamp": 2828.0,
+    "text": "### Slide Content in Polish\n\n#### Universalna maszyna Turinga\n\n- **M = (Σ, Γ, Q, δ, qS, qY, qN, □)**\n\n- **Ustalamy Σ = {0, 1, #}**\n\n- **Kodowanie**\n  - `<Γ>` = `<|Γ|>` = ln(|Γ|)\n  - `<Q>` = `<|Q|>` = ln(|Q|)\n  - `{ Q = {0, 1, 2, ..., |Q| - 1} }`\n  - `{ qS = 0, qY = 1, qN = 2 }`\n\n- **Jeśli δ(q, a) = (q', b, m) , m ∈ {0, 1}**\n  - `to <δ(q, a)> = #<q>#<a>#<q'#<b>#<m>`\n\n- `<δ> = #<δ(0, a)>#<δ(1, a)>#...#<δ(|Q| - 1, z)>`\n  - `{ mniej więcej, że symbole z Σ pomiedzy q i Γ, □ ma następujący wzór }`\n  - `<M> = <Γ>#<Q>#<δ>##`\n\n#### Obserwacje\n- **Maszyn Turinga jest tyle co linia naturalna**\n- **Języków jest tyle co podziałów lub**\n\n#### Model komputera z programem i pamięcią\n\n- **Tryb precyzyjny**"
+  },
+  {
+    "file": "frame_001435_t02870.jpg",
+    "timestamp": 2870.0,
+    "text": "### Slide Content in Polish\n\n#### Uniwersalna maszyna Turinga\n\n- **M = (Σ, Γ, Q, δ, qS, qH, qN, □)**\n\n  - **ustalamy Σ = {0, 1, #}**\n\n  - **Kodowanie**\n    - `<Γ>` = `<|Γ|>` = `ln(|Γ|)`\n    - `<Q>` = `<|Q|>` = `ln(|Q|)`\n    - `{ Q = {0, 1, 2, ..., |Q| - 1} }`\n    - `{ qS = 0, qH = 1, qN = 2 }`\n\n  - Jeśli δ(q, a) = (q', b, m), m ∈ {<, →}\n    - to `<δ(q, a)> = #<q>#<a>#<q'#<b>#<m>`\n\n  - `<δ> = #<δ(0, a)>#<δ(1, a)>#...#<δ(|Q| - 1, z)>`\n    - `{ mniej więcej, że symbole z Σ pomijają tu z Γ, □ ma natężony znaczenie }`\n\n  - `<M> = <Γ>#<Q>#<δ>##`\n\n#### Uniwersalna maszyna Turinga to maszyna, która mając na wejściu napis `<M, x>` wykonuje (symuluje) obliczenie M(x).\n\n#### Model komputera z programem i pamięcią\n\n#### Obserwacje\n- maszyn Turinga jest tyle co linia naturalnych,\n- języków jest tyle co podzbiory linii naturalnych\n\n#### ↓"
+  },
+  {
+    "file": "frame_001440_t02880.jpg",
+    "timestamp": 2880.0,
+    "text": "Slide content:\n\n1) \n2) \n3) \n4) \n5) \n6) \n7) \n8) \n9) \n10) \n11) \n12) \n13) \n14) \n15) \n16) \n17) \n18) \n19) \n20) \n21) \n22) \n23) \n24) \n25) \n26) \n27) \n28) \n29) \n30) \n31) \n32) \n33) \n34) \n35) \n36) \n37) \n38) \n39) \n40) \n41) \n42) \n43) \n44) \n45) \n46) \n47) \n48) \n49) \n50) \n51) \n52) \n53) \n54) \n55) \n56) \n57) \n58) \n59) \n60) \n61) \n62) \n63) \n64) \n65) \n66) \n67) \n68) \n69) \n70) \n71) \n72) \n73) \n74) \n75) \n76) \n77) \n78) \n79) \n80) \n81) \n82) \n83) \n84) \n85) \n86) \n87) \n88) \n89) \n90) \n91) \n92) \n93) \n94) \n95) \n96) \n97) \n98) \n99) \n100) \n101) \n102) \n103) \n104) \n105) \n106) \n107) \n108) \n109) \n110) \n111) \n112) \n113) \n114) \n115) \n116) \n117) \n118) \n119) \n120) \n121) \n122) \n123) \n124) \n125) \n126) \n127) \n128) \n129) \n130) \n131) \n132) \n133) \n134) \n135) \n136) \n137) \n138) \n139) \n140) \n141) \n142) \n143) \n144) \n145) \n146) \n147) \n148) \n149) \n150) \n151) \n152) \n153) \n154) \n155) \n156) \n157) \n158) \n159) \n160) \n161) \n162) \n163) \n164) \n165) \n166) \n167) \n168) \n169) \n170) \n171) \n172) \n173) \n174) \n175) \n176) \n177) \n178) \n179) \n180) \n181)"
+  },
+  {
+    "file": "frame_001466_t02932.jpg",
+    "timestamp": 2932.0,
+    "text": "### Slide Content in Polish\n\n#### Uniwersalna maszyna Turinga\n\n- **M = (Σ, Γ, Q, δ, qS, qH, qN, □)**\n\n- **Ustalamy Σ = {0, 1, #}**\n\n- **Kodowanie**\n  - `<Γ>` = `<|Γ|>` = `ln(|Γ|)`\n  - `<Q>` = `<|Q|>` = `ln(|Q|)`\n  - `{ Q = {0, 1, 2, ..., |Q| - 1} }`\n  - `{ qS = 0, qH = 1, qN = 2 }`\n\n- **Jeśli δ(q, a) = (q', l, m) , m ∈ [←, →]**\n  - `<δ(q, a)> = #<q>#<a>#<q'#<l>#<m>`\n\n- `<δ> = #<δ(0, a)>#<δ(1, a)>#...#<δ(|Q| - 1, z)>`\n  - `{ mniejmy, że symbole z Σ pomiedzy q i Γ, □ ma następujące znaczenia }`\n  - `<M> = `<M>`#<Q>#<δ>##`\n\n#### Uniwersalna maszyna Turinga to maszyna, która mając na wejściu napis `<M, x>` wykonuje (symuluje) obliczenie M(x).\n\n#### Model komputera z programem w pamięci\n\n#### Obserwacje\n- **Maszyn Turinga jest tyle co linia naturalna,**\n- **Języków jest tyle co podzbiory linii naturalnych**\n  - `<M>` = `<M>`#<Q>#<δ>##"
+  },
+  {
+    "file": "frame_001472_t02944.jpg",
+    "timestamp": 2944.0,
+    "text": "### Universalna maszyna Turinga\n\n\\[\nM = \\left( \\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square \\right)\n\\]\n\nustalamy \\(\\Sigma = \\{0, 1, \\#\\}\\)\n\nKodowanie\n\n\\[\n\\begin{aligned}\n\\langle \\Gamma \\rangle &= \\langle |\\Gamma| \\rangle = \\ln(|\\Gamma|) \\\\\n\\langle Q \\rangle &= \\langle |Q| \\rangle = \\ln(|Q|) \\\\\n&\\left\\{\n\\begin{array}{l}\nQ = \\{0, 1, 2, \\ldots, |Q| - 1\\} \\\\\nq_S = 0, \\quad q_Y = 1, \\quad q_N = 2\n\\end{array}\n\\right.\n\\end{aligned}\n\\]\n\nJeśli \\(\\delta(q, a) = (q', b, m)\\), \\(m \\in \\{<, \\rightarrow\\}\\)\n\n\\[\n\\langle \\delta(q, a) \\rangle = \\# \\langle q \\rangle \\# \\langle a \\rangle \\# \\langle q' \\rangle \\# \\langle b \\rangle \\# \\langle m \\rangle\n\\]\n\n\\langle \\delta \\rangle = \\# \\langle \\delta(0, a) \\rangle \\# \\langle \\delta(1, a) \\rangle \\# \\ldots \\# \\langle \\delta(|Q| - 1, z) \\rangle\n\n\\left\\{\n\\begin{array}{l}\n\\text{mogimy mieni, że symbole z } \\Sigma \\text{ pomiedzy } \\Gamma, \\square \\text{ ma nienying wmen} \\\\\n\\langle M \\rangle = \\langle \\Gamma \\rangle \\# \\langle Q \\rangle \\# \\langle \\delta \\rangle \\# \\#\n\\end{array}\n\\right.\n\n### Model komputera z programem i pamięcią\n\n\\section*{Obserwacje}\n\n- maszyn Turinga jest tyle co linia naturalnych,\n- języków jest tyle co podziałów linii naturalnych\n\n\\Downarrow\n\n- języków jest więcej niż maszyn Turinga\n\n\\text{(prawie wszystkie języki)}"
+  },
+  {
+    "file": "frame_001528_t03056.jpg",
+    "timestamp": 3056.0,
+    "text": "### Slide Content in Polish\n\n#### Universalna maszyna Turinga\n\n\\[\nM = (\\Sigma, \\Gamma, Q, \\delta, q_S, q_H, q_N, \\square)\n\\]\n\nustalamy \\(\\Sigma = \\{0, 1, \\#\\}\\)\n\nKodowanie\n\n\\[\n\\langle \\Gamma \\rangle = \\langle |\\Gamma| \\rangle = \\ln(|\\Gamma|)\n\\]\n\n\\[\n\\langle Q \\rangle = \\langle |Q| \\rangle = \\ln(|Q|)\n\\]\n\n\\left\\{\n\\begin{array}{l}\nQ = \\{0, 1, 2, \\ldots, |Q| - 1\\} \\\\\nq_S = 0, \\quad q_H = 1, \\quad q_N = 2\n\\end{array}\n\\right.\n\nJeśli \\(\\delta(q, a) = (q', b, m)\\), \\(m \\in \\{<, \\rightarrow\\}\\)\n\n\\langle \\delta(q, a) \\rangle = \\# \\langle q \\rangle \\# \\langle a \\rangle \\# \\langle q' \\rangle \\# \\langle b \\rangle \\# \\langle m \\rangle\n\n\\langle \\delta \\rangle = \\# \\langle \\delta(0, a) \\rangle \\# \\langle \\delta(1, a) \\rangle \\# \\ldots \\# \\langle \\delta(|Q| - 1, z) \\rangle\n\n\\left\\{\n\\begin{array}{l}\n\\text{myślimy, że symbole z } \\Sigma \\text{ pomiedzy } \\Gamma \\text{ i } \\square \\text{ ma nieniety wymiar}\n\\end{array}\n\\right.\n\n\\langle M \\rangle = \\langle \\Gamma \\rangle \\# \\langle Q \\rangle \\# \\langle \\delta \\rangle \\# \\#\n\n#### Model komputera z programem i pamięcią\n\n\\section*{Obserwacje}\n\n- Maszyn Turinga jest tyle co linia naturalna,\n- Języków jest tyle co podziałów linii naturalnych\n\n\\Downarrow\n\n- Języków jest więcej niż maszyn Turinga\n(prawie wszystkie języki są nieoczystygalne)\n\n### Transcription in LaTeX\n\n#### Universalna maszyna Turinga\n\nM = (\\Sigma, \\Gamma, Q, \\delta, q_S, q_H, q_N, \\square)\n\nustalamy \\(\\Sigma = \\{0, 1, \\#\\}\\)\n\nKodowanie\n\n\\langle \\Gamma \\rangle = \\langle |\\Gamma| \\rangle = \\ln(|\\Gamma|)\n\n\\langle Q \\rangle = \\langle |Q| \\rangle = \\ln(|Q|)\n\n\\left\\{\n\\begin{array}{l}\nQ = \\{0, 1, 2, \\ldots, |Q| - 1\\} \\\\\nq_S = 0, \\quad q_H = 1, \\quad q_N = 2\n\\end{array}\n\\right.\n\nJeśli \\(\\delta(q, a) = (q', b, m)\\), \\(m \\in \\{<, \\rightarrow\\}\\)\n\n\\langle \\delta(q, a) \\rangle = \\# \\langle q \\rangle \\# \\langle a \\rangle \\# \\langle q' \\rangle \\# \\langle b \\rangle \\# \\langle m \\rangle\n\n\\langle \\delta \\rangle = \\# \\langle \\delta("
+  },
+  {
+    "file": "frame_001545_t03090.jpg",
+    "timestamp": 3090.0,
+    "text": "\\[\nL = \\{ \\varepsilon, a, aba, oala, \\ldots \\}\n\\]"
+  },
+  {
+    "file": "frame_001561_t03122.jpg",
+    "timestamp": 3122.0,
+    "text": "\\[\nL = \\{ \\varepsilon, a, a\\alpha, a\\alpha a, a\\alpha a\\alpha, \\ldots\n\\]\n\\[\n\\downarrow \\quad \\downarrow\n\\]\n\\[\n1 \\quad 10 \\quad 1010 \\quad 10010 \\quad \\ldots\n\\]\n1, 2, 10, 17, \\ldots"
+  },
+  {
+    "file": "frame_001591_t03182.jpg",
+    "timestamp": 3182.0,
+    "text": "\\[\nL = \\{ \\varepsilon, a, a \\varepsilon a, \\varepsilon a \\varepsilon a, \\ldots \\}\n\\]\n\\[\n\\begin{array}{c}\n\\downarrow \\quad \\downarrow \\\\\n1 \\quad 10 \\quad 1010 \\quad 10010 \\quad \\ldots\n\\end{array}\n\\]"
+  },
+  {
+    "file": "frame_001652_t03304.jpg",
+    "timestamp": 3304.0,
+    "text": "### Slide Content in Polish\n\n#### Uniwersalna maszyna Turinga\n\n- **M = (Σ, Γ, Q, δ, qS, qH, qN, □)**\n\n  - **ustalamy Σ = {0, 1, #}**\n\n  - **Kodowanie**\n    - `<Γ>` = `<|Γ|>` = `lin(|Γ|)`\n    - `<Q>` = `<|Q|>` = `lin(|Q|)`\n    - `{ Q = {0, 1, 2, ..., |Q|-1} }`\n    - `{ qS = 0, qH = 1, qN = 2 }`\n\n  - **Jeśli δ(q, a) = (q', l, m) , m ∈ [←, →]**\n    - `<δ(q, a)> = #<q>#<a>#<q'#><l>#<m>`\n\n  - `<δ> = #<δ(0, a)>#<δ(1, a)>#...#<δ(|Q|-1, z)>`\n    - `{ mniejmy, że symbole z Σ pomiedzy tu z Γ, □ ma nieniży wiersz }`\n    - `<M> = <Γ>#<Q>#<δ>##`\n\n#### Uniwersalna maszyna Turinga to maszyna, która mając na wejściu napis `<M, x>` wykonuje (symuluje) obliczenie M(x).\n\n#### Model komputera z programem i pamięcią\n\n#### Obserwacje\n- **maszyn Turinga jest tyle co linia naturalnych,**\n- **języków jest tyle co podzbiory linii naturalnych**\n- **języków jest więcej niż maszyn Turinga**\n  (prawie wszystkie języki są nieoczystygalne)\n\n### LaTeX Transcription\n\n#### Uniwersalna maszyna Turinga\n\n- **M = (Σ, Γ, Q, δ, qS, qH, qN, □)**\n\n  - **ustalamy Σ = {0, 1, #}**\n\n  - **Kodowanie**\n    - `<Γ>` = `<|Γ|>` = `lin(|Γ|)`\n    - `<Q>` = `<|Q|>` = `lin(|Q|)`\n    - `{ Q = {0, 1, 2, ..., |Q|-1} }`\n    - `{ qS = 0, qH = 1, qN = 2 }`\n\n  - **Jeśli δ(q, a) = (q', l, m) , m ∈ [←, →]**\n    - `<δ(q, a)> = #<q>#<a>#<q'#><l>#<m>`\n\n  - `<δ> = #<δ(0, a)>#<δ(1, a)>#...#<δ(|Q|-1, z)>`\n    - `{ mniejmy, że symbole z Σ pomiedzy tu z Γ, □ ma nieniży wiersz }`\n    - `<M> = <Γ>#<Q>#<δ>##`\n\n#### Uniwersalna maszyna Turinga to maszyna, która mając na wejściu napis `<M, x>` wykonuje (symuluje) obliczenie M(x).\n\n#### Model komputera z programem i pamięcią\n\n#### Obserwacje\n- **maszyn Turinga jest tyle co linia naturalnych,**\n- **języków jest tyle co podzbiory linii naturalnych**\n- **języków jest więcej niż"
+  },
+  {
+    "file": "frame_001759_t03518.jpg",
+    "timestamp": 3518.0,
+    "text": "### Slide Content in Polish\n\n#### Universalna maszyna Turinga\n\n\\[\nM = \\left( \\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square \\right)\n\\]\n\nustalamy \\(\\Sigma = \\{0, 1, \\#\\}\\)\n\nKodowanie\n\n\\[\n\\begin{aligned}\n\\langle \\Gamma \\rangle &= \\langle |\\Gamma| \\rangle = \\ln(|\\Gamma|) \\\\\n\\langle Q \\rangle &= \\langle |Q| \\rangle = \\ln(|Q|) \\\\\nQ &= \\{0, 1, 2, \\ldots, |Q|_{-1}\\} \\\\\nq_S &= 0, \\quad q_Y = 1, \\quad q_N = 2\n\\end{aligned}\n\\]\n\nJeśli \\(\\delta(q, a) = (q', b, m)\\), \\(m \\in \\{<, \\rightarrow\\}\\)\n\n\\[\n\\langle \\delta(q, a) \\rangle = \\# \\langle q \\rangle \\# \\langle a \\rangle \\# \\langle q' \\rangle \\# \\langle b \\rangle \\# \\langle m \\rangle\n\\]\n\n\\langle \\delta \\rangle = \\# \\langle \\delta(0, a) \\rangle \\# \\langle \\delta(1, a) \\rangle \\# \\ldots \\# \\langle \\delta(|Q|_{-1}, z) \\rangle\n\nJeśli mamy jemy, że symbole z \\(\\Sigma\\) pomiędzy \\(\\Gamma\\) i \\(\\square\\) ma następują numer\n\n\\langle M \\rangle = \\langle \\Gamma \\rangle \\# \\langle Q \\rangle \\# \\langle \\delta \\rangle \\# \\#\n\n#### Model komputera z programem w pamięci\n\n\\text{Obserwacje}\n\n- Maszyn Turinga jest tyle co język naturalny,\n- Języków jest tyle co podzbiory liczb naturalnych\n\n\\downarrow\n\n- Języków jest więcej niż maszyn Turinga (prawie wszystkie języki są nieoczystygalne)\n\n### Transcription in LaTeX\n\n#### Universalna maszyna Turinga\n\nM = \\left( \\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square \\right)\n\nustalamy \\(\\Sigma = \\{0, 1, \\#\\}\\)\n\nKodowanie\n\n\\begin{aligned}\n\\langle \\Gamma \\rangle &= \\langle |\\Gamma| \\rangle = \\ln(|\\Gamma|) \\\\\n\\langle Q \\rangle &= \\langle |Q| \\rangle = \\ln(|Q|) \\\\\nQ &= \\{0, 1, 2, \\ldots, |Q|_{-1}\\} \\\\\nq_S &= 0, \\quad q_Y = 1, \\quad q_N = 2\n\\end{aligned}\n\nJeśli \\(\\delta(q, a) = (q', b, m)\\), \\(m \\in \\{<, \\rightarrow\\}\\)\n\n\\langle \\delta(q, a) \\rangle = \\# \\langle q \\rangle \\# \\langle a \\rangle \\# \\langle q' \\rangle \\# \\langle b \\rangle \\# \\langle m \\rangle\n\n\\langle \\delta \\rangle = \\# \\langle \\delta(0, a) \\rangle \\# \\langle \\delta(1, a) \\rangle \\# \\ldots \\# \\langle \\delta(|Q|_{-1}, z) \\rangle\n\nJeśli m"
+  },
+  {
+    "file": "frame_001809_t03618.jpg",
+    "timestamp": 3618.0,
+    "text": "Problem stopu\n\nH = {<n, x> | M(x) akceptuje}"
+  },
+  {
+    "file": "frame_001810_t03620.jpg",
+    "timestamp": 3620.0,
+    "text": "\\[\nH = \\left\\{ \\langle n, x \\rangle \\mid M(x) \\text{ akceptuje} \\right\\}\n\\]"
+  },
+  {
+    "file": "frame_001844_t03688.jpg",
+    "timestamp": 3688.0,
+    "text": "Tryb precyzyjny\n\n$$H = \\{ \\langle M, x \\rangle \\mid M(x) \\text{ akceptuje} \\}$$\n\n\"tw. o rekuwacji\"\n\nIstnieje maszyna Turinga M, która uruchomiona z pustym wejściem wypisuje $\\langle M \\rangle$"
+  },
+  {
+    "file": "frame_001901_t03802.jpg",
+    "timestamp": 3802.0,
+    "text": "Problem stopu\n\nH = {⟨N, x⟩ | M(x) akceptuje}\n\n\"tw. o rekuwacji\"\nIstnieje maszyna Turinga M, która uruchomiona z pustym wejściem wypisuje ⟨M⟩\n\n\"dowód\"\nWypisz poniżej dwa razy, drugi raz w cudzysłówie\n\"wyślij poniżej dwa razy, drugi raz w cudzysłówie\""
+  },
+  {
+    "file": "frame_001923_t03846.jpg",
+    "timestamp": 3846.0,
+    "text": "Tryb precyzyjny\n\n1. Maszyna Turinga M, która wychomiona z pustym wejściem wypisuje $\\langle M\\rangle$\n\n2. \"dowód\"\n\n3. Wypisz poniżej dwa razy, drugi raz w cudzysłowie: \"wypisz poniżej dwa razy, drugi raz w cudzysłowie\"\n\n4. Tu o rekursji generalizuje się $\\rightarrow$ kiedy maszynę Turinga można zmodyfikować tak, że wypisuje otwór."
+  },
+  {
+    "file": "frame_001966_t03932.jpg",
+    "timestamp": 3932.0,
+    "text": "Problem stopu\n\nH = {⟨N, x⟩ | M(x) akceptuje}\n\n\"tw. o rekurwji\"\n\nIstnieje maszyna Turinga M, która uruchomiona z pustym wejściem wypisuje ⟨M⟩\n\n\"dowód\"\n\nwypisz poniżej dwa razy, drugi raz w cudzysłówie \"wypisz poniżej dwa razy, drugi raz w cudzysłówie\"\n\nTu o rekurwji generalizuje się → każdą maszynę Turinga można zmodyfikować tak, że wypisuje utarty opis (klodowanie) i umieszcza je na swoim wejściu"
+  },
+  {
+    "file": "frame_001983_t03966.jpg",
+    "timestamp": 3966.0,
+    "text": "Tryb precyzyjny\n\ntu \\( H \\notin \\mathbb{R} \\)\n\nDowiedz się, że [nieczytelne]\n\nzakładamy nie uprosz."
+  },
+  {
+    "file": "frame_001992_t03984.jpg",
+    "timestamp": 3984.0,
+    "text": "tu H∈R\n\nDowód\nzakładamy nie uprost, że H∈R (skąd inaczej nie da się [nieczytelne])"
+  },
+  {
+    "file": "frame_002017_t04034.jpg",
+    "timestamp": 4034.0,
+    "text": "Problem stopu\n\n\\[\nH = \\{ \\langle N, x \\rangle \\mid M(x) \\text{ akceptuje} \\}\n\\]\n\ntu H ∉ R\n\nDowód\n\nzaktadamy nie uprost, że H ∈ R (skąd inny, że HERE)\n\n\"tw. o rekuwacji\"\n\nIstnieje maszyna Turinga M, która uruchomiona z pustym wejściem wypisuje ⟨M⟩\n\n\"dowód\"\n\nwypisz poniżej dwa razy, drugi raz w cudzystowie \"wypisz poniżej dwa razy, drugi raz w cudzystowie\"\n\nTu o rekuwacji generalizuje się → każdą maszynę Turinga można zmodyfikować tak, że wypisuje utwory opis (kodowanie) i umieszcza je na swoim wejściu"
+  },
+  {
+    "file": "frame_002032_t04064.jpg",
+    "timestamp": 4064.0,
+    "text": "Problem stopu\n\nH = {<N, x> | M(x) akceptuje}\n\ntu H ∉ R\n\nDowód\n\nIstnieje maszyna Turinga M, która uruchomiona z pustym wejściem wypisuje <M>\n\ndowód\n\nwypisz poniżej dwa razy, drugi raz w cudzysłówie \"wypisz poniżej dwa razy, drugi raz w cudzysłówie\"\n\nTu o rekursji generalizuje się → każdą maszynę Turinga można zmodyfikować tak, że wypisuje utarty opis (klodowanie) i umieszcza je na swoim wejściu"
+  },
+  {
+    "file": "frame_002039_t04078.jpg",
+    "timestamp": 4078.0,
+    "text": "Tryb precyzyjny\n\nzakładamy nie uprost, że H ∈ R (skł [nieczytelne])\n\nKonstruuję nową maszynę M:\n\nM(x):\nif <M, x> ∈ H\n\nkiedy maszyna [nieczytelne]"
+  },
+  {
+    "file": "frame_002101_t04202.jpg",
+    "timestamp": 4202.0,
+    "text": "Problem stopu\n\nH = {<N, x> | M(x) akceptuje}\n\ntu H ∉ R\n\nDowód\n\nzakładamy nie uprощ, że H ∈ R (skąd inny, że HERE)\n\nKonstruuję nową maszynę M:\n\nM(x):\nif <M, x> ∈ H:\n\ntu o rekurwji generalizuje się → każdą maszynę Turinga można zmodyfikować tak, że wypisuje utwory opis (kodowanie) i umieszcza je na swoim wejściu"
+  },
+  {
+    "file": "frame_002107_t04214.jpg",
+    "timestamp": 4214.0,
+    "text": "Problem stopu\n\nH = {⟨M, x⟩ | M(x) akceptuje}\n\ntu H ∉ R\n\nDowód\nzakładamy nie uprost, że H ∈ R (skąd inny, że HERE)\n\nKonstruuję nową maszynę M:\nM(x):\nif ⟨M, x⟩ ∈ H:\n    reject\nelse:\n    accept"
+  },
+  {
+    "file": "frame_002113_t04226.jpg",
+    "timestamp": 4226.0,
+    "text": "Tryb precyzyjny\n\nKonstruuję nową maszynę M:\n\n\\begin{itemize}\n    \\item \\textbf{M(x):}\n        \\begin{itemize}\n            \\item \\textbf{if} \\textless M, x \\textgreater \\in H:\n                \\begin{itemize}\n                    \\item \\textbf{reject}\n                \\end{itemize}\n            \\item \\textbf{else:}\n                    \\item \\textbf{accept}\n                \\end{itemize}\n        \\end{itemize}\n\n\\textbf{Spomnieni! Jeśli M:}\n\n    \\item \\textbf{drugi raz w cudzystowie}\n    \\item \\textbf{drugi raz w cudzystowie}\n    \\item \\textbf{kaidą maszynę}\n    \\item \\textbf{i tak, że wypisuje otamy}\n    \\item \\textbf{je na swoim wejśiu}"
+  },
+  {
+    "file": "frame_002118_t04236.jpg",
+    "timestamp": 4236.0,
+    "text": "### Problem stopu\n\n\\[\nH = \\{ \\langle M, x \\rangle \\mid M(x) \\text{ akceptuje} \\}\n\\]\n\n\"Tw. o rekurwacji\"\n\nIstnieje maszyna Turinga \\( M \\), która uruchomiona z pustym wejściem wypisuje \\( \\langle M \\rangle \\)\n\n\" dowód\"\n\nWypisz poniżej dwa wazy, drugi raz w cudzysłówie \"wypisz poniżej dwa wazy, drugi raz w cudzysłówie\"\n\nTu o rekurwacji generalizuje się \\(\\rightarrow\\) każdą maszynę Turinga można zmodyfikować tak, że wypisuje utarty opis (łukowanie) i umieszcza je na swoim wejściu\n\n\\[\n\\text{tu } H \\notin R\n\\]\n\n\\[\n\\text{Dowód}\n\\]\n\n\\text{zał. Tadmury nie upust, że } H \\in R \\text{ (skądin wicmy, że HERE)}\n\nKonstruuję nową maszynę \\( M \\):\n\nM(x):\n\n\\begin{aligned}\n& \\text{if } \\langle M, x \\rangle \\in H: \\\\\n& \\quad \\text{reject} \\\\\n& \\text{else:} \\\\\n& \\quad \\text{accept}\n\\end{aligned}\n\nSpneczność! Jeśli \\( M(x) \\) akceptuje to \\( \\langle M, x \\rangle \\in H \\)"
+  },
+  {
+    "file": "frame_002124_t04248.jpg",
+    "timestamp": 4248.0,
+    "text": "### Problem stopu\n\n\\[\nH = \\{ \\langle M, x \\rangle \\mid M(x) \\text{ akceptuje} \\}\n\\]\n\n\"Tu o rekurwacji\"\n\nIstnieje maszyna Turinga \\( M \\), która uruchomiona z pustym wejściem wypisuje \\( \\langle M \\rangle \\)\n\n\"dowód\"\n\nWypisz poniżej dwa wazy, drugi raz w cudzystowie \"wypisz poniżej dwa wazy, drugi raz w cudzystowie\"\n\nTu o rekurwacji generalizuje się \\(\\rightarrow\\) każdą maszynę Turinga można zmodyfikować tak, że wypisuje utarty opis (kodowanie) i umieszcza je na swoim wejściu.\n\n\\[\n\\begin{aligned}\n&\\text{Tu } H \\notin R \\\\\n&\\text{Dowód} \\\\\n&\\text{zaktadamy nie upust, że } H \\in R \\text{ (skądin wicmy, że } H \\in R \\text{)}\n\\end{aligned}\n\\]\n\n\\[\n\\begin{aligned}\n&\\text{Konstruuj nową maszynę } M: \\\\\n&M(x): \\\\\n&\\quad \\text{if } \\langle M, x \\rangle \\in H: \\\\\n&\\quad \\quad \\text{reject} \\\\\n&\\quad \\text{else:} \\\\\n&\\quad \\quad \\text{accept}\n\\end{aligned}\n\\]\n\n\\text{Spnawności! Jeśli } M(x) \\text{ akceptuje to } \\langle M, x \\rangle \\notin H \\text{ czyli } M \\text{ nie akceptuje } x"
+  },
+  {
+    "file": "frame_002129_t04258.jpg",
+    "timestamp": 4258.0,
+    "text": "Problem stopu\n\n$$H = \\{ \\langle M, x \\rangle \\mid M(x) \\text{ akceptuje} \\}$$\n\n\"tw. o rekurwencji\"\n\nIstnieje maszyna Turinga M, która uruchomiona z pustym wejściem wypisuje $\\langle M \\rangle$\n\n\"dowód\"\n\nWypisz poniżej dwa wazy, drugi raz w cudzysłówie \"wypisz poniżej dwa wazy, drugi raz w cudzysłówie\"\n\nTu o rekurwencji generalizuje się $\\rightarrow$ każdą maszynę Turinga można zmodyfikować tak, że wypisuje utarty opis (kodowanie) i umieszcza je na swoim wejściu\n\ntu $H \\notin R$\n\nDowód\n\nZałatwamy nie upom, że $H \\in R$ (skąd inny, że HERE)\n\nKonstruuję nową maszynę M:\n\n\\begin{align*}\nM(x): \\\\\n\\text{if } \\langle M, x \\rangle \\in H: \\\\\n\\quad \\text{reject} \\\\\n\\text{else:} \\\\\n\\quad \\text{accept}\n\\end{align*}\n\nSporeczność! Jeśli M(x) akceptuje to $\\langle M, x \\rangle \\notin H$ czyli M nie akc. x\n\nJeśli M(x) nie akc. tr."
+  },
+  {
+    "file": "frame_002132_t04264.jpg",
+    "timestamp": 4264.0,
+    "text": "### Problem stopu\n\n\\[\nH = \\{ \\langle M, x \\rangle \\mid M(x) \\text{ akceptuje} \\}\n\\]\n\n\"tw. o rekurwacji\"\n\nIstnieje maszyna Turinga \\( M \\), która uruchomiona z postym wejściem wypisuje \\( \\langle M \\rangle \\)\n\n\"dowód\"\n\nWypisz poniżej dwa wazy, drugi raz w cudzysłowie \"wypisz poniżej dwa wazy, drugi raz w cudzysłowie\"\n\nTu o rekurwacji generalizuje się \\(\\rightarrow\\) każdą maszynę Turinga można zmodyfikować tak, że wypisuje otumy opis (klodowanie) i umieszcza je na swoim wejściu\n\n\\[\n\\text{tu } H \\notin R\n\\]\n\n\\[\n\\text{Dowód}\n\\]\n\n\\text{załTadamy nie uprost, że } H \\in R \\text{ (skądin wicmy, że } H \\in R \\text{)}\n\nKonstruuję nową maszynę \\( M \\):\n\n\\begin{aligned}\n&M(x): \\\\\n&\\quad \\text{if } \\langle M, x \\rangle \\in H: \\\\\n&\\qquad \\text{reject} \\\\\n&\\quad \\text{else:} \\\\\n&\\qquad \\text{accept}\n\\end{aligned}\n\nSpneczności! Jeśli \\( M(x) \\) akceptuje to \\( \\langle M, x \\rangle \\notin H \\) czyli \\( M \\) nie akc. \\( x \\)\n\nJeśli \\( M(x) \\) nie akc. to \\( \\langle M, x \\rangle \\in H \\)."
+  },
+  {
+    "file": "frame_002135_t04270.jpg",
+    "timestamp": 4270.0,
+    "text": "Problem stopu\n\nH = {⟨M, x⟩ | M(x) akceptuje}\n\n\"tw. o rekurwacji\"\nIstnieje maszyna Turinga M, która uruchomiona z pustym wejściem wypisuje ⟨M⟩\n\n\"dowód\"\nWypisz poniżej dwa razy, drugi raz w cudzysłówie \"wypisz poniżej dwa razy, drugi raz w cudzysłówie\"\n\nTu o rekurwacji generalizuje się → każdą maszynę Turinga można zmodyfikować tak, że wypisuje utarty opis (klodowanie) i umieszcza je na swoim wejściu\n\nTu H ∉ R\nDowód\nZałóżmy nie uprost, że H ∈ R (skąd inny, że H ∈ R)\n\nKonstruuję nową maszynę M:\n\nM(x):\nif ⟨M, x⟩ ∈ H:\n    reject\nelse:\n    accept\n\nSpniewność! Jeśli M(x) akceptuje to ⟨M, x⟩ ∉ H, czyli M(x) nie akc.\nJeśli M(x) nie akc. to ⟨M, x⟩ ∈ H, czyli M(x) akc."
+  },
+  {
+    "file": "frame_002153_t04306.jpg",
+    "timestamp": 4306.0,
+    "text": "Problem stopu\n\n$H = \\{ \\langle N, x \\rangle \\mid M(x) \\text{ akceptuje} \\}$\n\ntu H ∉ R\n\nDowód\n\nzał. H ∈ R (skąd inny, że HERE)\n\nKonstruuj nową maszynę M:\n\nM(x):\nif ⟨M⟩, x⟩ ∈ H:\n    reject\nelse:\n    accept\n\nSpneczność! Jeśli M(x) akceptuje to ⟨M, x⟩ ∉ H, czyli M(x) nie akc.\nJeśli M(x) nie akc. to ⟨M, x⟩ ∈ H, czyli M(x) akc.\n\ntu o rekursji\nIstnieje maszyna Turinga M, która uruchomiona z pustym wejściem wypisuje ⟨M⟩\n\ndowód\nwypisz poniżej dwa razy, drugi raz w cudzysłówie\n\"wypisz poniżej dwa razy, drugi raz w cudzysłówie\"\n\nTu o rekursji generalizuje się → każdą maszynę Turinga można zmodyfikować tak, że wypisuje utarty opis (klodowanie) i umieszcza je na swoim wejściu"
+  },
+  {
+    "file": "frame_002221_t04442.jpg",
+    "timestamp": 4442.0,
+    "text": "Problem stopu\n\nH = {⟨M, x⟩ | M(x) akceptuje}\n\ntu H ∉ R\n\nDowód\nzaktadamy nie uprost, że H ∈ R (skąd inny, że HERE)\n\nKonstruuj nową maszynę M:\n\nM(x):\nif ⟨M, x⟩ ∈ H:\n    reject\nelse:\n    accept\n\nTu o rekursji generalizuje się → każdą maszynę Turinga można zmodyfikować tak, że wypisuje utarny opis (klodowanie) i umieszcza je na swoim wejściu ∑\n\nSpneczność! Jeśli M(x) akceptuje to ⟨M, x⟩ ∉ H, czyli M(x) akc. x\nJeśli M(x) nie akc. to ⟨M, x⟩ ∈ H, czyli M(x) akc."
+  },
+  {
+    "file": "frame_002263_t04526.jpg",
+    "timestamp": 4526.0,
+    "text": "Ten sam dowód można przeprowadzić bez odwołania do tw. o rekursji.\n\nZakładamy, że \\( H \\in \\mathbb{R} \\).\n\nTrzymamy marzenie \\( M \\):\n\n\\[ M(x): \\]"
+  },
+  {
+    "file": "frame_002284_t04568.jpg",
+    "timestamp": 4568.0,
+    "text": "Ten sam dowód można przeprowadzić bez odwołania do tw. o rekursji\n\nzakładamy, że \\( H \\in \\mathbb{R} \\)\n\ntworzymy maszynę \\( M \\):\n\n\\[\nM(x):\n\\]\n\n\\[\n\\text{if } \\langle x, x \\rangle \\in H:\n\\]\n\n\\[\n\\text{reject}\n\\]\n\n\\text{else:}\n\n\\text{accept}"
+  },
+  {
+    "file": "frame_002301_t04602.jpg",
+    "timestamp": 4602.0,
+    "text": "Ten sam dowód można przeprowadzić bez odwołania do tw. o rekurzji.\n\nZakładamy, że \\( H \\in \\mathbb{R} \\).\n\nTrzymamy maszynę \\( M \\):\n\n\\[\n\\begin{aligned}\nM(x): & \\\\\n\\text{if } \\langle x, x \\rangle \\in H: & \\quad \\text{rejekt} \\\\\n\\text{else:} & \\quad \\text{akceptuj}\n\\end{aligned}\n\\]\n\nCzy \\( M \\) akceptuje stowarzyszenie \\( \\langle M \\rangle \\)?\n\nL> jeśli tak, to zwaną że \\( \\langle M, M \\rangle \\)"
+  },
+  {
+    "file": "frame_002309_t04618.jpg",
+    "timestamp": 4618.0,
+    "text": "Ten sam dowód można przeprowadzić bez odwołania do tw. o rekurzji\n\nzakładamy, że \\( H \\in \\mathbb{R} \\)\n\ntworzymy maszynę \\( M \\):\n\n\\[\nM(x):\n\\]\n\n\\[\n\\text{if } \\langle x, x \\rangle \\in H:\n\\]\n\n\\[\n\\text{reject}\n\\]\n\n\\text{else:}\n\n\\text{accept}\n\nCzy \\( M \\) akceptuje słowo \\( \\langle M \\rangle \\)?\n\n\\text{L} \\rightarrow \\text{jeśli tak, to znamy że } \\langle M, M \\rangle \\in H, \\text{ wtedy } M \\text{ odnosi } \\langle M \\rangle."
+  },
+  {
+    "file": "frame_002318_t04636.jpg",
+    "timestamp": 4636.0,
+    "text": "Ten sam dowód można przeprowadzić bez odwołania do tw. o rekurzji.\n\nZakładamy, że \\( H \\in \\mathbb{R} \\).\n\nTrzymamy maszynę \\( M \\):\n\n\\[\nM(x):\n\\]\n\\[\n\\text{if } \\langle x, x \\rangle \\in H:\n\\]\n\\[\n\\text{reject}\n\\]\n\\text{else:}\n\\text{accept}\n\nCzy \\( M \\) akceptuje stworzony \\( \\langle M \\rangle \\)?\n\n\\begin{aligned}\n&\\text{L} \\rightarrow \\text{jeśli tak, to znamy że } \\langle M, M \\rangle \\in H, \\text{ wtedy } M \\text{ odrzuca } \\langle M \\rangle \\\\\n&\\text{L} \\rightarrow \\text{jeśli nie, to znamy że } \\langle M, M \\rangle\n\\end{aligned}"
+  },
+  {
+    "file": "frame_002322_t04644.jpg",
+    "timestamp": 4644.0,
+    "text": "Tryb precyzyjny\n\n\\begin{itemize}\n    \\itemczytelne M akceptuje stowarzyszenie \\langle M \\rangle?\n    \\begin{itemize}\n        \\itemczytelne jeśli tak, to znany jest \\langle M, M \\rangle \\in H, czyli M oddaje \\langle M, M \\rangle.\n        \\itemczytelne jeśli nie, to znany jest \\langle M, M \\rangle \\notin H, czyli M.\n    \\end{itemize}\n\\end{itemize}"
+  },
+  {
+    "file": "frame_002326_t04652.jpg",
+    "timestamp": 4652.0,
+    "text": "M akceptuje stowr <M>?\n\nJeśli tak, to znamy że <M, M> ∈ H, czyli M odnosi <M>\n\nJeśli nie, to znamy że <M, M> ∉ H, czyli M akceptuje <1>."
+  },
+  {
+    "file": "frame_002333_t04666.jpg",
+    "timestamp": 4666.0,
+    "text": "Ten sam dowód można przeprowadzić bez odwołania do tw. o rekurzji.\n\nZakładamy, że \\( H \\in \\mathbb{R} \\).\n\nTrzymamy maszynę \\( M \\):\n\n\\[\nM(x):\n\\]\n\\[\n\\text{if } \\langle x, x \\rangle \\in H: \\quad \\text{(czy } M \\text{ akceptuje stowarzyszenie } \\langle M \\rangle \\text{?)}\n\\]\n\\[\n\\text{reject} \\quad \\text{L} \\rightarrow \\text{jeśli tak, to znamy że } \\langle M, M \\rangle \\in H, \\text{ czyli } M \\text{ odmawia } \\langle M \\rangle\n\\]\n\\text{else:} \\quad \\text{L} \\rightarrow \\text{jeśli nie, to znamy że } \\langle M, M \\rangle \\notin H, \\text{ czyli } M \\text{ akceptuje } \\langle M \\rangle\n\\text{accept}\n\n\\Downarrow\n\n\\text{Sporność!}"
+  },
+  {
+    "file": "frame_002338_t04676.jpg",
+    "timestamp": 4676.0,
+    "text": "Problem stopu\n\n$H = \\{ \\langle M, x \\rangle \\mid M(x) \\text{ akceptuje} \\}$\n\ntu $H \\notin R$\n\nDowód\n\nzał. nie upust, że $H \\in R$ (skąd inny, że HERE)\n\nKonstruuję nową maszynę $M$:\n\n$M(x):$\n\nif $\\langle M, x \\rangle \\in H:$\n\nreject\n\nelse:\n\naccept\n\nSporeczność! Jeśli $M(x)$ akceptuje to $\\langle M, x \\rangle \\notin H$, czyli $M(x)$ nie akc.\n\nJeśli $M(x)$ nie akc. to $\\langle M, x \\rangle \\in H$, czyli $M(x)$ akc.\n\ntu o rekursji\n\nIstnieje maszyna Turinga $M$, która uruchomiona z pustym wejściem wypisuje $\\langle M \\rangle$\n\ndowód\n\nwypisz poniżej dwa razy, drugi raz w cudzysłówie\n\n\"wyślij poniżej dwa razy, drugi raz w cudzysłówie\"\n\nTu o rekursji generalizuje się $\\rightarrow$ każdą maszynę Turinga można zmodyfikować tak, że wypisuje utarty opis (klodowanie) i umieszcza je na swoim wejściu $\\overline{\\text{czyli}}$\n\n$H \\notin R$!"
+  },
+  {
+    "file": "frame_002366_t04732.jpg",
+    "timestamp": 4732.0,
+    "text": "Ten sam dowód można przeprowadzić bez odwołania do tw. o rekurzji\n\nZakładamy, że \\( H \\in \\mathbb{R} \\)\n\nTworzymy maszynę \\( M \\):\n\n\\[\nM(x):\n\\]\n\\[\n\\text{if } \\langle x, x \\rangle \\in H:\n\\]\n\\[\n\\text{reject}\n\\]\n\\text{else:}\n\\text{accept}\n\nCzy \\( M \\) akceptuje słowo \\( \\langle M \\rangle \\)?\n\n\\begin{aligned}\n&\\text{L} \\rightarrow \\text{jeśli tak, to znamy że } \\langle M, M \\rangle \\in H, \\text{ czyli } M \\text{ odnosi } \\langle M \\rangle \\\\\n&\\text{L} \\rightarrow \\text{juli nie, to znamy że } \\langle M, M \\rangle \\notin H, \\text{ czyli } M \\text{ akceptuje } \\langle M \\rangle\n\\end{aligned}\n\n\\Downarrow\n\n\\text{Sporność!}"
+  },
+  {
+    "file": "frame_002374_t04748.jpg",
+    "timestamp": 4748.0,
+    "text": "Problem stopu\n\n$H = \\{ \\langle M, x \\rangle \\mid M(x) \\text{ akceptuje} \\}$\n\ntu $H \\notin R$\n\n\"tw. o rekurwji\"\n\nIstnieje maszyna Turinga $M$, która uruchomiona z pustym wejściem wypisuje $\\langle M \\rangle$\n\n\"dowód\"\n\nwypisz poniżej dwa wazy, drugi raz w cudzysłówie \"wypisz poniżej dwa wazy, drugi raz w cudzysłówie\"\n\nTu o rekurwji generalizuje się $\\rightarrow$ każdą maszynę Turinga można zmodyfikować tak, że wypisuje utarty opis (klodowanie) i umieszcza je na swoim wejściu $\\overline{H \\notin R}$\n\ntu $H \\notin R$\n\nDowód\n\nzaktadamy nie uprost, że $H \\in R$ (skąd inny, że HERE)\n\nKonstruuj nową maszynę $M$:\n\n$M(x):$\n\nif $\\langle M, x \\rangle \\in H:$\n\nreject\n\nelse:\n\naccept\n\nSpneczność! Jeśli $M(x)$ akceptuje to $\\langle M, x \\rangle \\notin H$, czyli $M(x)$ nie akc.\n\nJeśli $M(x)$ nie akc. to $\\langle M, x \\rangle \\in H$, czyli $M(x)$ akc."
+  },
+  {
+    "file": "frame_002391_t04782.jpg",
+    "timestamp": 4782.0,
+    "text": "Ten sam dowód można przeprowadzić bez odwołania do tw. o rekurzji\n\nZakładamy, że \\( H \\in \\mathbb{R} \\)\n\nTworzymy maszynę \\( M \\):\n\n\\[\nM(x):\n\\]\n\\[\n\\text{if } \\langle x, x \\rangle \\in H:\n\\]\n\\[\n\\text{reject}\n\\]\n\\text{else:}\n\\text{accept}\n\nCzy \\( M \\) akceptuje słowo \\( \\langle M \\rangle \\)?\n\n\\begin{aligned}\n&\\text{L} \\rightarrow \\text{jeśli tak, to znamy że } \\langle M, M \\rangle \\in H, \\text{ czyli } M \\text{ odrzuca } \\langle M \\rangle \\\\\n&\\text{L} \\rightarrow \\text{juli nie, to znamy że } \\langle M, M \\rangle \\notin H, \\text{ czyli } M \\text{ akceptuje } \\langle M \\rangle\n\\end{aligned}\n\n\\Downarrow\n\n\\text{Sperenność!}"
+  },
+  {
+    "file": "frame_002393_t04786.jpg",
+    "timestamp": 4786.0,
+    "text": "Problem stopu\n\nH = {<M, x> | M(x) akceptuje}\n\ntu H ∉ R\n\nDowód\nzakładamy nie uprost, że H ∈ R (skąd inny, że HERE)\n\nKonstruuję nową maszynę M:\n\nM(x):\n    if <M, x> ∈ H:\n        reject\n    else:\n        accept\n\ntu o rekursji generalizuje się → każdą maszynę Turinga można zmodyfikować tak, że wypisuje utarty opis (klodowanie) i umieszcza je na swoim wejściu ∑, czyli H ∉ R!\n\nSporenoś! Jeśli M(x) akceptuje to <M, x> ∉ H, czyli M(x) akc.\nJeśli M(x) nie akc. to <M, x> ∈ H, czyli M(x) akc."
+  },
+  {
+    "file": "frame_002438_t04876.jpg",
+    "timestamp": 4876.0,
+    "text": "Ten sam dowód można przeprowadzić bez odwołania do tw. o rekurzji.\n\nZakładamy, że \\( H \\in \\mathbb{R} \\).\n\nTrzymamy maszynę \\( M \\):\n\n\\[\nM(x):\n\\]\n\\[\n\\text{if } \\langle x, x \\rangle \\in H:\n\\]\n\\[\n\\text{reject}\n\\]\n\\text{else: accept}\n\nCzy \\( M \\) akceptuje słowo \\( \\langle M \\rangle \\)?\n\n\\begin{aligned}\n&\\text{L} \\rightarrow \\text{jeśli tak, to znamy że } \\langle M, M \\rangle \\in H, \\text{ czyli } M \\text{ odnosi } \\langle M \\rangle \\\\\n&\\text{L} \\rightarrow \\text{jeśli nie, to znamy że } \\langle M, M \\rangle \\notin H, \\text{ czyli } M \\text{ akceptuje } \\langle M \\rangle\n\\end{aligned}\n\n\\Downarrow\n\n\\text{Sporność!}"
+  },
+  {
+    "file": "frame_002455_t04910.jpg",
+    "timestamp": 4910.0,
+    "text": "Ten sam dowód można przeprowadzić bez odwołania do tw. o rekurzji\n\nzaktadamy, że H ∈ R\n\ntworzymy maszynę M:\n\nM(x):\n    if ⟨x, x⟩ ∈ H:\n        reject\n    else:\n        accept\n\nCzy M akceptuje stwór ⟨M⟩?\n    Jeśli tak, to znamy że ⟨M, M⟩ ∈ H, czyli M odnosi ⟨M⟩\n    Jeśli nie, to znamy że ⟨M, M⟩ ∉ H, czyli M akceptuje ⟨M⟩\n\nodnosi uprost\nSporność!"
+  },
+  {
+    "file": "frame_002478_t04956.jpg",
+    "timestamp": 4956.0,
+    "text": "Ten sam dowód moim pomyślnym przeprowadzić bez odwołania do tw. o rekurzji\n\nZaktadamy, że \\( H \\in \\mathbb{R} \\)\n\nTrzymamy maszynę \\( M \\):\n\n\\[\nM(x):\n\\]\n\\[\n\\begin{cases}\n\\text{if } \\langle x, x \\rangle \\in H: & M_H(\\langle x, x \\rangle) \\text{ akceptuje} \\\\\n\\text{reject} & \\text{następuje wzrostygać o } H \\\\\n\\text{else:} & \\text{accept}\n\\end{cases}\n\\]\n\nCzy \\( M \\) akceptuje stwór \\( \\langle M \\rangle \\)?\n\n\\[\n\\begin{cases}\n\\text{jesli tak, to znamy że } \\langle M, M \\rangle \\in H, \\text{ czyli } M \\text{ odnosi } \\langle M \\rangle \\\\\n\\text{juli nie, to znamy że } \\langle M, M \\rangle \\notin H, \\text{ czyli } M \\text{ akceptuje } \\langle M \\rangle\n\\end{cases}\n\\]\n\n\\Downarrow\n\n\\text{Symetryczność!}"
+  },
+  {
+    "file": "frame_002480_t04960.jpg",
+    "timestamp": 4960.0,
+    "text": "Problem stopu\n\n$H = \\{ \\langle M, x \\rangle \\mid M(x) \\text{ akceptuje} \\}$\n\ntu $H \\notin R$\n\nDowód\n\nzał. $H \\in R$ (skąd inny, że HERE)\n\nKonstruuję nową maszynę $M$:\n\n$M(x):$\n\nif $\\langle M, x \\rangle \\in H:$\n\nreject\n\nelse:\n\naccept\n\nTu o rekurencji generalizuje się $\\rightarrow$ każdą maszynę Turinga można zmodyfikować tak, że wypisuje utarty opis (kodowanie) i umieszcza je na swoim wejściu $\\overline{\\text{czyli}}$ $H \\notin R$!\n\nSporenoś! Jeśli $M(x)$ akceptuje to $\\langle M, x \\rangle \\notin H$, czyli $M(x)$ nie akc.\n\nJeśli $M(x)$ nie akc. to $\\langle M, x \\rangle \\in H$, czyli $M(x)$ akc."
+  },
+  {
+    "file": "frame_002481_t04962.jpg",
+    "timestamp": 4962.0,
+    "text": "Problem stopu\n\n$H = \\{ \\langle M, x \\rangle \\mid M(x) \\text{ akceptuje} \\}$\n\ntu $H \\notin R$\n\nDowód\n\nzał. H ∈ R (skąd inny, że HERE)\n\nKonstruuję nową maszynę M:\n\nM(x):\nif $\\langle M, x \\rangle \\in H$:\n    reject\nelse:\n    accept\n\ntu o rekursji generalizuje się → każdą maszynę Turinga można zmodyfikować tak, że wypisuje utarty opis (klodowanie) i umieszcza je na swoim wejściu $\\overline{H} \\notin R$!\n\nSpnenność! Jeśli M(x) akceptuje to $\\langle M, x \\rangle \\notin H$, czyli M(x) nie akc.\nJeśli M(x) nie akc. to $\\langle M, x \\rangle \\in H$, czyli M(x) akc."
+  },
+  {
+    "file": "frame_002487_t04974.jpg",
+    "timestamp": 4974.0,
+    "text": "Problem stopu\n\nH = {<M, x> | M(x) akceptuje}\n\ntu H ∉ R\n\nDowód\nZaktadamy nie uprost, że H ∈ R (skądinaczymy, że HERE)\n\nKonstruuj nową maszynę M:\nM(x):\n    if <M, x> ∈ H:\n        reject\n    else:\n        accept\n\nTu o rekursji generalizuje się → każda maszyna Turinga można zmodyfikować tak, że wypisuje utarny opis (klodowanie) i umieszcza je na swoim wejściu ∑\n\nSpneczność! Jeśli M(x) akceptuje to <M, x> ∉ H, czyli M(x) akc. x\nJeśli M(x) nie akc. to <M, x> ∈ H, czyli M(x) akc."
+  },
+  {
+    "file": "frame_002497_t04994.jpg",
+    "timestamp": 4994.0,
+    "text": "Ten sam dowód moim pomyślnym przeprowadzić bez odwołania do tw. o rekurzji\n\nZaktadamy, że \\( H \\in \\mathbb{R} \\)\n\nTrzymamy maszynę \\( M \\):\n\n\\[\nM(x):\n\\]\n\\[\n\\begin{cases}\n\\text{if } \\langle x, x \\rangle \\in H: & M_H(\\langle x, x \\rangle) \\text{ akceptuje} \\\\\n\\text{reject} & \\text{następna rozszyfrowana o } H \\\\\n\\text{else:} & \\text{accept}\n\\end{cases}\n\\]\n\nCzy \\( M \\) akceptuje stworzony \\( \\langle M \\rangle \\)?\n\n\\[\n\\begin{cases}\n\\text{jeśli tak, to znaczy że } \\langle M, M \\rangle \\in H, \\text{ czyli } M \\text{ odnosi } \\langle M \\rangle \\\\\n\\text{jeśli nie, to znaczy że } \\langle M, M \\rangle \\notin H, \\text{ czyli } M \\text{ akceptuje } \\langle M \\rangle\n\\end{cases}\n\\]\n\n\\text{odnosi uprost}\n\n\\text{Symetria!}"
+  },
+  {
+    "file": "frame_002525_t05050.jpg",
+    "timestamp": 5050.0,
+    "text": "Metoda diagonalizacji\n\n\\(\\varepsilon\\) 0 1\n\n00 01 10 11 000 ...\n\nTryb precyzyjny"
+  },
+  {
+    "file": "frame_002543_t05086.jpg",
+    "timestamp": 5086.0,
+    "text": "Metoda diagonalizacji\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c"
+  },
+  {
+    "file": "frame_002548_t05096.jpg",
+    "timestamp": 5096.0,
+    "text": "### Slide Content in Polish\n\n#### Universalna maszyna Turinga\n\n- **M = (Σ, Γ, Q, δ, qS, qH, qN, □)**\n\n  - **ustalamy Σ = {0, 1, #}**\n\n  - **Kodowanie**\n    - `<Γ>` = `<|Γ|>` = `ln(|Γ|)`\n    - `<Q>` = `<|Q|>` = `ln(|Q|)`\n    - `{ Q = {0, 1, 2, ..., |Q| - 1} }`\n    - `{ qS = 0, qH = 1, qN = 2 }`\n\n  - **Jeśli δ(q, a) = (q', b, m) , m ∈ [←, →]**\n    - `<δ(q, a)> = #<q>#<a>#<q'#><b>#<m>`\n\n  - `<δ> = #<δ(0, a)>#<δ(1, a)>#...#<δ(|Q| - 1, z)>`\n\n  - `{ myślimy, że symbole z Σ pomiedzy q i Γ, □ ma następujący numer }`\n    - `<M> = <Γ>#<Q>#<δ>#`\n\n#### Obserwacje\n- **maszyn Turinga jest tyle co linia naturalna**\n- **języków jest tyle co podzbiory linii naturalnych**\n- **języki są więcej niż maszyny Turinga**\n  - (prawie wszystkie języki są nieoczystygalne)\n\n#### Model komputera z programem i pamięcią"
+  },
+  {
+    "file": "frame_002549_t05098.jpg",
+    "timestamp": 5098.0,
+    "text": "### Slide Content in Polish\n\n#### Universalna maszyna Turinga\n\n- **M = (Σ, Γ, Q, δ, qS, qH, qN, □)**\n\n  - **ustalamy Σ = {0, 1, #}**\n\n  - **Kodowanie**\n    - `<Γ>` = `<|Γ|>` = `ln(|Γ|)`\n    - `<Q>` = `<|Q|>` = `ln(|Q|)`\n    - `{ Q = {0, 1, 2, ..., |Q|-1} }`\n    - `{ qS = 0, qH = 1, qN = 2 }`\n\n  - **Jeśli δ(q, a) = (q', b, m) , m ∈ [←, →]**\n    - `<δ(q, a)> = #<q>#<a>#<q'#<b>#<m>`\n\n  - `<δ> = #<δ(0, a)>#<δ(1, a)>#...#<δ(|Q|-1, z)>`\n\n  - `{ myślimy, że symbole z Σ pomiedzy q i Γ, □ ma następujący wzór }`\n    - `<M> = <Γ>#<Q>#<δ>#`\n\n#### Obserwacje\n- **maszyn Turinga jest tyle co linia naturalnych**\n- **języków jest tyle co podzbiory linii naturalnych**\n- **języki są więcej niż maszyny Turinga**\n  - (prawie wszystkie języki są nieoczystygalne)\n\n#### Model komputera z programem i pamięcią"
+  },
+  {
+    "file": "frame_002551_t05102.jpg",
+    "timestamp": 5102.0,
+    "text": "Metoda diagonalizacji\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c"
+  },
+  {
+    "file": "frame_002554_t05108.jpg",
+    "timestamp": 5108.0,
+    "text": "Metoda diagonalizacji\n\nTryb precyzyjny\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c"
+  },
+  {
+    "file": "frame_002582_t05164.jpg",
+    "timestamp": 5164.0,
+    "text": "Tryb precyzyjny\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}\n\\hline\n & \\(\\varepsilon\\) & 0 & 1 & 00 & 01 & 10 & 11 & 000 \\\\\n\\hline\n\\(M_1\\) & \\(\\varepsilon\\) & A & A & A & A & A & A & A \\\\\n\\(M_2\\) & 0 & R & R & A & R & A & A & A \\\\\n\\(M_3\\) & 1 & R & R & A & R & R & R & A \\\\\n\\(M_4\\) & 00 & A & R & A & R & A & R & A \\\\\n\\(M_5\\) & 01 & & & & & & & \\\\\n\\(M_6\\) & 10 & & & & & & & \\\\\n\\(M_7\\) & 11 & & & & & & & \\\\\n\\(M_8\\) & 000 & & & & & & & \\\\\n\\hline\n\\end{tabular}"
+  },
+  {
+    "file": "frame_002607_t05214.jpg",
+    "timestamp": 5214.0,
+    "text": "Metoda diagonalizacji\n\n\\begin{tabular}{|c|c c c c c c c c c|}\n\\hline\n & \\(\\varepsilon\\) & 0 & 1 & 00 & 01 & 10 & 11 & 000 & \\(\\cdots\\) \\\\\n\\hline\n\\(M_1\\) & \\(\\varepsilon\\) & A & R & A & A & A & A & A & A \\\\\n\\(M_2\\) & 0 & R & R & A & R & A & A & A & R \\\\\n\\(M_3\\) & 1 & R & R & A & R & R & R & A & A \\\\\n\\(M_4\\) & 00 & A & R & A & R & A & R & R & A \\\\\n\\(M_5\\) & 01 & & & & & & & & \\\\\n\\(M_6\\) & 10 & & & & & & & & \\\\\n\\(M_7\\) & 11 & & & & & & & & \\\\\n\\(M_8\\) & 000 & & & & & & & & \\\\\n\\hline\n\\end{tabular}"
+  },
+  {
+    "file": "frame_002631_t05262.jpg",
+    "timestamp": 5262.0,
+    "text": "Metoda diagonalizacji\n\n\\begin{tabular}{|c|c c c c c c c c c|}\n\\hline\n & ε & 0 & 1 & 00 & 01 & 10 & 11 & 000 & ... \\\\\n\\hline\nM_1 & ε & A & R & A & A & A & A & A & A \\\\\nM_2 & 0 & R & R & A & R & A & A & A & R \\\\\nM_3 & 1 & R & R & A & R & R & R & A & A \\\\\nM_4 & 00 & A & R & A & A & R & R & R & A \\\\\n\\hline\nM_5 & 01 & & & & & & & & \\\\\nM_6 & 10 & & & & & & & & \\\\\nM_7 & 11 & & & & & & & & \\\\\nM_8 & 000 & & & & & & & & \\\\\n\\end{tabular}\n\n\\begin{itemize}\n\\item \\textbf{R} - niezależny\n\\item \\textbf{A} - zależny\n\\end{itemize}\n\n\\textbf{Ten język jest nieoznaczony}"
+  },
+  {
+    "file": "frame_002646_t05292.jpg",
+    "timestamp": 5292.0,
+    "text": "Tryb precyzyjny\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c"
+  },
+  {
+    "file": "frame_002676_t05352.jpg",
+    "timestamp": 5352.0,
+    "text": "Metoda diagonalizacji\n\n\\begin{tabular}{|c|c c c c c c c c c c|}\n\\hline\n & ε & 0 & 1 & 00 & 01 & 10 & 11 & 000 & \\ldots \\\\\n\\hline\nM_1 & ε & A & R & A & A & A & A & A & A \\\\\nM_2 & 0 & R & R & A & R & A & A & A & R \\\\\nM_3 & 1 & R & R & A & R & R & R & A & A \\\\\nM_4 & 00 & A & R & A & A & R & R & R & A \\\\\n\\hline\nM_5 & 01 & & & & & & & & \\\\\nM_6 & 10 & & & & & & & & \\\\\nM_7 & 11 & & & & & & & & \\\\\nM_8 & 000 & & & & & & & & \\\\\n\\end{tabular}\n\n\\begin{itemize}\n    \\item tutaj M_3 poprzednia (tąd, więc na pewno nie wzrasta o 0 \"odwrotnej zmienionej\")\n    \\item ten język jest nieoznaczony\n\\end{itemize}"
+  },
+  {
+    "file": "frame_002687_t05374.jpg",
+    "timestamp": 5374.0,
+    "text": "Metoda diagonalizacji\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c"
+  },
+  {
+    "file": "frame_002703_t05406.jpg",
+    "timestamp": 5406.0,
+    "text": "Metoda diagonalizacji\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|c|c|}\n\\hline\n & \\(\\varepsilon\\) & 0 & 1 & 00 & 01 & 10 & 11 & 000 & \\(\\cdots\\) \\\\\n\\hline\n\\(M_1\\) & \\(\\varepsilon\\) & A & R & A & A & A & A & A & A \\\\\n\\(M_2\\) & 0 & R & R & A & R & A & A & A & R \\\\\n\\(M_3\\) & 1 & R & R & A & R & R & R & A & A \\\\\n\\(M_4\\) & 00 & A & R & A & A & R & R & R & A \\\\\n\\(M_5\\) & 01 & & & & & & & & \\\\\n\\(M_6\\) & 10 & & & & & & & & \\\\\n\\(M_7\\) & 11 & & & & & & & & \\\\\n\\(M_8\\) & 000 & & & & & & & & \\\\\n\\hline\n\\end{tabular}\n\n\\[\nL = \\left\\{ \\langle M \\rangle \\mid M \\text{ nie akceptuje } \\langle M \\rangle \\right\\}\n\\]\n\n\\begin{itemize}\n    \\item tutaj \\(M_7\\) poprzednia (tąd, więc na pewno nie rozstępują o \"odwrotnej jmełnistej\")\n    \\item tut jenyk jest nierozstępugalny\n\\end{itemize}"
+  },
+  {
+    "file": "frame_002708_t05416.jpg",
+    "timestamp": 5416.0,
+    "text": "Metoda diagonalizacji\n\n\\begin{tabular}{|c|c c c c c c c c c c|}\n\\hline\n & E & 0 & 1 & 00 & 01 & 10 & 11 & 000 & \\ldots \\\\\n\\hline\nM_1 & E & A & R & A & A & A & A & A & A \\\\\nM_2 & 0 & R & R & A & R & A & A & A & R \\\\\nM_3 & 1 & R & R & A & R & R & R & A & A \\\\\nM_4 & 00 & A & R & A & A & A & R & R & A \\\\\n\\hline\nM_5 & 01 & & & & & & & & \\\\\nM_6 & 10 & & & & & & & & \\\\\nM_7 & 11 & & & & & & & & \\\\\nM_8 & 000 & & & & & & & & \\\\\n\\end{tabular}\n\nTryb precyzyjny\n\n\\begin{equation}\nL = \\{ \\langle M \\rangle \\mid M \\text{ nie akceptuje } \\langle M \\rangle \\}\n\\end{equation}\n\n\\begin{equation}\n\\overline{L} = \\{ \\langle n \\rangle \\}\n\\end{equation}\n\n\\begin{itemize}\n\\item tutaj M_3 poprzednia ciąg, więc na pewno nie wzrostnyga o \"odwrotnej zmienność\"\n\\end{itemize}"
+  },
+  {
+    "file": "frame_002714_t05428.jpg",
+    "timestamp": 5428.0,
+    "text": "Metoda diagonalizacji\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|c|c|}\n\\hline\n & ε & 0 & 1 & 00 & 01 & 10 & 11 & 000 & \\ldots &  \\\\\n\\hline\nM_1 & ε & A & R & A & A & A & A & A & A & A \\\\\n\\hline\nM_2 & 0 & R & R & A & R & A & A & A & A & R \\\\\nM_3 & 1 & R & R & A & R & R & R & A & A & A \\\\\nM_4 & 00 & A & R & A & A & R & R & R & A & A \\\\\nM_5 & 01 & & & & & & & & & \\\\\nM_6 & 10 & & & & & & & & & \\\\\nM_7 & 11 & & & & & & & & & \\\\\nM_8 & 000 & & & & & & & & & \\\\\n\\end{tabular}\n\nL = \\{ \\langle M \\rangle \\mid M \\text{ nie akceptuje } \\langle M \\rangle \\}\n\n\\overline{L} = \\{ \\langle M \\rangle \\mid M \\text{ akceptuje } \\langle M \\rangle \\}\n\ntutaj M_7 niepotrzebna (tąd, więc na pewno nie wzrasta o \"odwrotnej jmełnictwie\")\n\ntut jemyk jest nierozstrzygalny"
+  },
+  {
+    "file": "frame_002718_t05436.jpg",
+    "timestamp": 5436.0,
+    "text": "Tryb precyzyjny\n\n\\[\n\\begin{array}{c}\n\\text{R} \\\\\n\\text{R} \\\\\n\\text{A} \\\\\n\\text{A} \\\\\n\\end{array}\n\\]\n\n\\[\nL = \\{ \\langle M \\rangle \\mid M \\text{ nie akceptuje } \\langle M \\rangle \\}\n\\]\n\n\\[\n\\overline{L} = \\{ \\langle n \\rangle \\mid M \\text{ akceptuje } \\langle n \\rangle \\}\n\\]\n\nH = \\{ \\langle M_{1, \\times} \\rangle \\}\n\n\\text{Jezyk jest nierozstrzygalny}"
+  },
+  {
+    "file": "frame_002787_t05574.jpg",
+    "timestamp": 5574.0,
+    "text": "Metoda diagonalizacji\n\n\\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|c|}\n\\hline\n & ε & 0 & 1 & 00 & 01 & 10 & 11 & 000 & \\ldots \\\\\n\\hline\nM_1 & ε & A & R & A & A & A & A & A & A \\\\\n\\hline\nM_2 & 0 & R & R & A & R & A & A & A & R \\\\\nM_3 & 1 & R & R & A & R & R & R & A & A \\\\\nM_4 & 00 & A & R & A & A & R & R & R & A \\\\\nM_5 & 01 & & & & & & & & \\\\\nM_6 & 10 & & & & & & & & \\\\\nM_7 & 11 & & & & & & & & \\\\\nM_8 & 000 & & & & & & & & \\\\\n\\end{tabular}\n\n\\begin{itemize}\n\\item tutaj M_7 popętia (tąd, więc na pewno nie rozstygga o \"odwrotnej pętli\")\n\\item ten język jest nierozstyggalny\n\\end{itemize}\n\n$L = \\{ \\langle M \\rangle \\mid M \\text{ nie akceptuje } \\langle M \\rangle \\}$\n\n$\\overline{L} = \\{ \\langle M \\rangle \\mid M \\text{ akceptuje } \\langle M \\rangle \\}$\n\n$H = \\{ \\langle M, x \\rangle \\mid M(x) \\text{ akceptuje } \\}$\n\n// M akceptuje x //"
+  },
+  {
+    "file": "frame_002913_t05826.jpg",
+    "timestamp": 5826.0,
+    "text": "Problem stopu\n\nH = {<M, x> | M(x) akceptuje}\n\ntu H ∉ R\n\nDowód\nzakładamy nie uproszcz, że H ∈ R (skąd inny, że HERE)\n\nKonstruuję nową maszynę M:\n\nM(x):\nif <M, x> ∈ H:\n    reject\nelse:\n    accept\n\ntu o rekursji generalizuje się → każdą maszynę Turinga można zmodyfikować tak, że wypisuje utarty opis (kodowanie) i umieszcza je na swoim wejściu ∑, czyli H ∉ R!\n\nSpnenność! Jeśli M(x) akceptuje to <M, x> ∉ H, czyli M(x) nie akc.\nJeśli M(x) nie akc. to <M, x> ∈ H, czyli M(x) akc."
+  },
+  {
+    "file": "frame_002922_t05844.jpg",
+    "timestamp": 5844.0,
+    "text": "### Slide Content:\n\n#### Strona 20\n**Układ 3**\n\n**Maszyna Turinga z dwukawką (enumerator)**\n\n1. **Tasma robocza**\n2. **Tasma drukarki**\n\n**Jest to zwykła maszyna 2-tasmowa, ale:**\n- nie ma stanu akceptującego/\n- ma dodatkowy stan \\( q_E \\) (stan wyliczenia)\n- na drugiej tasmie można wytyczyć zapisywanie symboli z alfabetu \\( \\Sigma \\) (lub niepierwsze głowicy)\n- gdy enumerator uchodzi w stan wyliczenia\n  - zatrzymać drugą tasmy (pierwsze stwo z \\( \\Sigma^* \\)) zostaje \"wyliczone\"\n  - druga tasma jest maszyną głowica wraca na początek\n\n**E - enumerator**\n- \\( L(E) \\) - zbiór stow wyliczanych przez E uzupełniony na pustym rejestrze\n\n**Tu \\( L \\in \\text{RE} \\) utw. gdy istnieje enumerator E t.i., \\( L(E) \\in \\text{RE} \\)**\n\n**Dowód:**\n1. **Mamy enumeratora E. Chcemy pokazać, że \\( L(E) \\in \\text{RE} \\)**\n\n   \\[\n   M(x):\n   \\]\n   \\[\n   \\text{for } y \\in E():\n   \\]\n   \\[\n   \\text{if } x = y: \\text{ accept}\n   \\]\n   \\text{reject}\n\n2. **Mamy \\( L \\in \\text{RE} \\) i mówimy**\n\n   \\text{for } n: L(n) = L(E)\n\n   \\text{enumeratora wyliczającego } L\n\n   \\text{for } k = 1 \\text{ to } \\infty:\n   \\text{for } x \\in \\Sigma^{\\leq k}:\n   \\text{if } M(x) \\text{ akc. w k krokach:}\n   \\text{enumerate } x\n\n**Liczba kroków**\n- 1\n- 2\n- 3\n\n**Długość stow**\n- 1\n- 2\n- 3"
+  },
+  {
+    "file": "frame_002942_t05884.jpg",
+    "timestamp": 5884.0,
+    "text": "### Slide Content:\n\n#### Strona 20\n**Układ 3**\n\n**Maszyna Turinga z dwukawką (enumerator)**\n\n1. **Tasoma wolna**\n2. **Tasoma drukarki**\n\n**Jest to zwykła maszyna 2-tasmowa, ale:**\n- nie ma stanu akceptującego/odmawiającego\n- ma dodatkowy stan \\( q_E \\) (stan wyliczenia)\n- na drugiej tasmie można wylicznie zapisywać symbole z alfabetu \\( \\Sigma \\) (lub niepierwsze głowicy)\n- gdy enumerator uchodzi w stan wyliczenia\n  - zatrzymać drugą tasmy (pierwsze stwo z \\( \\Sigma^* \\))\n  - zostaje \"wyliczone\"\n- druga tasma jest marana a głowica wraca na początek\n\n**E - enumerator**\n- \\( L(E) \\) - zbiór stow wyliczanych przez \\( E \\) uzupełniony na pustym rejestrze\n\n**Tu \\( L \\in RE \\) utw. gdy istnieje enumerator \\( E \\) t.i., \\( L(E) \\in RE \\)**\n\n**Dowód:**\n1. **Mamy enumeratora \\( E \\). Chcemy pokazać, że \\( L(E) \\in RE \\)**\n\n   \\[\n   M(x):\n   \\]\n   \\[\n   \\text{for } y \\in E():\n   \\]\n   \\[\n   \\text{if } x = y: \\text{ accept}\n   \\]\n   \\text{reject}\n\n2. **Mamy \\( L \\in RE \\) i mamy**\n\n   \\text{for } n: L(n) = L(E)\n\n   \\text{for } k = 1 \\text{ to } \\infty:\n   \\text{for } x \\in \\Sigma^{\\leq k}:\n   \\text{if } M(x) \\text{ akc. w } k \\text{ krokach:}\n   \\text{enumerate } x\n\n**Liniowa**\n1. **1**\n2. **2**\n3. **3**\n\n**Długość stow**\n\n**Liniowa**\n1. **1**\n2. **2**\n3. **3**\n\n**Liniowa**\n1. **1**\n2. **2**\n3. **3**"
+  }
+]

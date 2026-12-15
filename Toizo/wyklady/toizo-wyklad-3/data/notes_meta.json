@@ -1,0 +1,8 @@
+{
+  "chunks": 10,
+  "degraded_chunks": [],
+  "retried_chunks": [],
+  "dropped_duplicate_sections": 0,
+  "summary_omitted": false,
+  "model": "qwen2.5:7b-instruct"
+}

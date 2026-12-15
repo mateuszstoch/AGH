@@ -1,0 +1,4 @@
+{"file": "frame_000013_t00026.jpg", "timestamp": 26.0, "error": ""}
+{"file": "frame_000029_t00058.jpg", "timestamp": 58.0, "text": "Slajd jest pusty."}
+{"file": "frame_000112_t00224.jpg", "timestamp": 224.0, "text": "To i zo\nWykład 6\n\ntu\nJzyk A należy do klasy RE wtedy gdy istnieje B∈L:\nA = {x∈Σ* | (∃y∈Σ*)[⟨x,y⟩∈B]}\n\nDowód\n@ Jeśli A jest taki jak w tu, to A∈RE\n\nTworzymy MA akceptującą A\nMA(x):"}
+{"file": "frame_000135_t00270.jpg", "timestamp": 270.0, "text": "To: ZO\nWykład 6\n\ntu\nJzyk A należy do klasy RE wtedy gdy istnieje B∈L:\nA = {x ∈ Σ* | (∃y ∈ Σ*)[(x, y) ∈ B]}\n\nDowód\n@ Jeśli A jest takiej jak w tu, to A∈RE\n\nTworzymy MA akceptującą A\nMA(x):\n    dla y ∈ Σ*:\n        if (x, y) ∈ B:\n            accept"}

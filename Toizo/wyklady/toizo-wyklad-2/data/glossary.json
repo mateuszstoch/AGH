@@ -1,0 +1,58 @@
+{
+  "terms": [
+    {
+      "term": "Maszyna Turinga",
+      "definition": "Formalny model obliczeń opisany jako zestaw stanów, alfabetu wejściowego, alfabetu roboczego, funkcji przejścia, stanu początkowego, stanów akceptujących i odrzucających oraz symbolu pustego."
+    },
+    {
+      "term": "Konfiguracja maszyny Turinga",
+      "definition": "Napis postaci \\(\\alpha q \\beta\\), gdzie \\(\\alpha, \\beta \\in \\Gamma^*\\), \\(q \\in Q\\), \\(\\alpha\\) i \\(\\beta\\) to ciągi symboli na taśmie, a \\(q\\) to bieżący stan maszyny."
+    },
+    {
+      "term": "Relacja \\(\\mathbf{1}_M\\)",
+      "definition": "Definiuje relację między konfiguracjami maszyny Turinga, gdy maszyna wykonuje krok w lewo."
+    },
+    {
+      "term": "Relacja \\(\\overline{t_M}\\)",
+      "definition": "Definiuje relację między konfiguracjami maszyny Turinga, gdy maszyna wykonuje krok w prawo."
+    },
+    {
+      "term": "Akceptowanie języka przez maszynę Turinga",
+      "definition": "Proces, w którym maszyna Turinga akceptuje słowo z danego języka, zwracając stan akceptujący."
+    },
+    {
+      "term": "Rozstrzyganie języka przez maszynę Turinga",
+      "definition": "Proces, w którym maszyna Turinga akceptuje każde słowo z języka i odrzuca każde słowo spoza języka."
+    },
+    {
+      "term": "Klasa RE",
+      "definition": "Zbiór języków, które są rekurncyjnie przeliczalne, tzn. istnieje maszyna Turinga, która akceptuje język."
+    },
+    {
+      "term": "Klasa R",
+      "definition": "Zbiór języków, które są rekurncyjne, tzn. istnieje maszyna Turinga, która rozstrzyga o języku."
+    },
+    {
+      "term": "Teza Turinga-Churcha",
+      "definition": "Teza stwierdzająca, że pojęcie maszyny Turinga jest równoważne intuicyjnemu pojęciu algorytmu."
+    },
+    {
+      "term": "Problem stopu",
+      "definition": "Zadanie polegające na sprawdzeniu, czy dana maszyna Turinga na danym słowie się zatrzyma."
+    },
+    {
+      "term": "Schemat dowodu",
+      "definition": "Procedura, która pokazuje równoważność wielotaśmowej maszyny Turinga i jednostronną maszynę Turinga."
+    },
+    {
+      "term": "Konwersja wejść",
+      "definition": "Proces przekształcenia wejścia wielotaśmowej maszyny Turinga na format, który może być symulowany przez jednostronną maszynę Turinga."
+    },
+    {
+      "term": "Problem zapętlenia",
+      "definition": "Zadanie wykrywania, gdy symulacja maszyny Turinga wpada w nieskończoną pętlę."
+    }
+  ],
+  "model": "qwen2.5:7b-instruct",
+  "ts": 1793713752.7671893
+}

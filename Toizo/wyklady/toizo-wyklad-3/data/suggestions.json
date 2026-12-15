@@ -1,0 +1,25 @@
+{
+  "keywords": [
+    "maszyna Turinga z drukarką",
+    "enumerator",
+    "taśma drukarka",
+    "stan wyliczenia",
+    "klasa RE",
+    "maszyna Turinga z dwukartą",
+    "uniwersalna maszyna Turinga",
+    "problem stopu",
+    "kodowanie maszyny Turinga",
+    "diagonalizacja"
+  ],
+  "questions": [
+    "Jak działa maszyna Turinga z drukarką (enumerator) i dlaczego nie ma stanu akceptującego/koncowego?",
+    "Czy maszyna Turinga z dwukartą jest równoważna maszynie Turinga z drukarką w kontekście języków rozstrzygalnych?",
+    "Jakie są kluczowe cechy uniwersalnej maszyny Turinga i dlaczego jest ona tak ważna w teorii obliczeń?",
+    "Czy język H stopu jest rozstrzygalny? Jak to dowodzi się z użyciem metody diagonalizacji?",
+    "Jakie są różnice między klasą RE a KRE, a dlaczego język nierozstrzygalny w RE jest istotny dla teorii obliczeń?",
+    "Czy maszyna Turinga z dwukartą może wykonywać te same zadania co zwykła maszyna Turinga, i dlaczego to jest ważne?"
+  ],
+  "source": "model",
+  "model": "qwen2.5:7b-instruct",
+  "ts": 1793712434.0567853
+}

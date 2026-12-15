@@ -1,0 +1,163 @@
+{
+  "chats": [
+    {
+      "id": "99d855a5",
+      "title": "Jakie są najważniejsze definicje?",
+      "created": 1793639768.9487898,
+      "updated": 1793639803.3381128,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Jakie są najważniejsze definicje?",
+          "ts": 1793639773.4701078
+        },
+        {
+          "role": "assistant",
+          "content": "Najważniejsze definicje z podanego materiału to:\n\n1. **Definicja maszyny Turinga**:\n   $$ M = (\\Sigma, \\Gamma, Q, \\delta, q_S, q_Y, q_N, \\square) $$\n   - $\\Sigma$ - alfabet wejściowy ($\\square \\notin \\Sigma$)\n   - $\\Gamma$ - alfabet roboczy ($\\square \\in \\Gamma$), $\\Sigma \\subseteq \\Gamma$\n   - $\\square$ - symbol pusty\n   - $Q$ - skończony zbiór stanów ($q_S, q_Y, q_N \\in Q$)\n   - $q_S$ - stan początkowy\n   - $q_Y$ - stan akceptujący\n   - $q_N$ - stan odrzucający\n   - $\\delta: \\left( \\Gamma \\times Q \\right) \\rightarrow \\left( \\Gamma \\times Q \\times \\{ \\leftarrow, \\rightarrow \\} \\right)$ - funkcja przejścia\n\n2. **Definicja konfiguracji maszyny Turinga**:\n   $$ \\alpha q \\beta $$\n   gdzie:\n   - $\\alpha, \\beta \\in \\Gamma^*$\n   - $|\\beta| \\geq 1$\n   - $q \\in Q$\n\n3. **Definicja relacji $\\stackrel{M}{\\rightarrow}$**:\n   - Jeśli $\\delta(l, q) = (c, q', \\leftarrow)$ to\n     $$ \\alpha q l \\beta \\stackrel{M}{\\rightarrow} \\alpha q' \\alpha c \\beta $$\n   - Jeśli $\\delta(l, q) = (c, q', \\rightarrow)$ to\n     $$ \\alpha q l \\beta \\stackrel{M}{\\rightarrow} \\alpha c q' \\beta \\square $$\n   - Jeśli $\\delta(l, q) = (c, q', \\leftarrow)$ to\n     $$ \\varepsilon q l \\beta \\stackrel{M}{\\rightarrow} \\varepsilon q' c \\beta \\square $$\n\n4. **Definicja relacji $\\stackrel{M}{\\rightarrow}^*$**:\n   Definiujemy relację $\\stackrel{M}{\\rightarrow}^*$ między konfiguracjami $M$ w następujący sposób:\n   - Jeśli istnieje ciąg konfiguracji\n     $$ \\alpha_0 q_0 \\beta_0, \\alpha_1 q_1 \\beta_1, \\ldots, \\alpha_t q_t \\beta_t, $$\n     także:\n     - $\\alpha_0 q_0 \\beta_0 = \\alpha q \\beta$\n     - $\\alpha_t q_t \\beta_t = x q' y$\n     - dla $i \\in \\{1, \\ldots, t\\}$: $\\alpha_{i-1} q_{i-1} \\beta_{i-1} \\stackrel{M}{\\rightarrow} \\alpha_i q_i \\beta_i$\n\n5. **Definicja akceptacji słowa**:\n   Maszyna Turinga $M$ akceptuje słowo $x \\in \\Sigma^*$ jeśli:\n   $$ q_S \\stackrel{M}{\\rightarrow}^* q_Y \\beta \\quad \\text{lub} \\quad q_S \\stackrel{M}{\\rightarrow}^* q_N \\beta, $$\n   gdzie $\\alpha \\in \\Gamma^*$, $\\beta \\in \\Gamma^+$.\n\n6. **Definicja języka akceptowanego przez maszynę Turinga**:\n   - \\( L \\) jest językiem akceptowanym przez maszynę Turinga \\( M \\), jeśli \\( q_S x \\stackrel{M}{\\rightarrow}^* q_Y \\beta \\) dla każdego \\( x \\in L \\).\n\n7. **Definicje klas złożoności obliczeniowej**:\n   - \\( \\text{RE} = \\left\\{ L \\subseteq \\Sigma^* \\middle| (\\exists M \\in \\mathcal{N}) \\left[ L(M) = L \\right] \\right\\} \\) - recursively enumerable\n   - \\( \\text{R} = \\left\\{ L \\subseteq \\Sigma^* \\middle| (\\exists M \\in \\mathcal{N}) \\left[ M \\text{ rozstrzyga o języku } L \\right] \\right\\} \\) - recursive\n\n8. **Definicja maszyny Turinga z drukarką (enumerator)**:\n   - Maszyna Turinga z drukarką to dwutaśmowa maszyna, która na pustym wejściu wypisuje w jakiejś kolejności słowa z języka.\n\nTe definicje stanowią podstawę dla zrozumienia teorii maszyn Turinga i klas złożoności obliczeniowej.",
+          "ts": 1793639803.3361883,
+          "sources": [
+            {
+              "kind": "notes",
+              "label": "Notatki (całość)"
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 00:00:00",
+              "t": 0.53
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 00:01:22",
+              "t": 82.23
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 00:02:38",
+              "t": 158.65
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 00:04:02",
+              "t": 242.26
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 00:09:51",
+              "t": 591.11
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 00:12:37",
+              "t": 757.11
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 00:13:54",
+              "t": 834.2
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 00:16:30",
+              "t": 990.72
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 00:17:49",
+              "t": 1069.3
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 00:24:14",
+              "t": 1454.98
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 00:25:31",
+              "t": 1531.5
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 00:26:49",
+              "t": 1609.94
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 00:28:14",
+              "t": 1694.92
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 00:31:06",
+              "t": 1866.7
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 00:32:42",
+              "t": 1962.48
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 00:38:04",
+              "t": 2284.37
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 00:39:20",
+              "t": 2360.36
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 00:40:39",
+              "t": 2439.34
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 00:47:12",
+              "t": 2832.36
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 00:48:27",
+              "t": 2907.42
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 01:26:54",
+              "t": 5214.3
+            },
+            {
+              "kind": "transcript",
+              "label": "Mowa 01:28:10",
+              "t": 5290.87
+            },
+            {
+              "kind": "board",
+              "label": "Tablica 00:14:44",
+              "t": 884.0
+            },
+            {
+              "kind": "board",
+              "label": "Tablica 00:18:32",
+              "t": 1112.0
+            },
+            {
+              "kind": "board",
+              "label": "Tablica 00:31:00",
+              "t": 1860.0
+            },
+            {
+              "kind": "board",
+              "label": "Tablica 01:02:52",
+              "t": 3772.0
+            }
+          ],
+          "model": "qwen2.5:7b-instruct"
+        }
+      ],
+      "summary": "",
+      "summarized_upto": 0,
+      "model": "qwen2.5:7b-instruct",
+      "auto_title": true
+    }
+  ]
+}

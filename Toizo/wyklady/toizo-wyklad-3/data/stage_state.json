@@ -1,0 +1,26 @@
+{
+  "asr": {
+    "status": "done",
+    "config": "c095f743772d5de3",
+    "input": "",
+    "seconds": 144.2
+  },
+  "frames": {
+    "status": "done",
+    "config": "7b815d58b2168cf3",
+    "input": "",
+    "seconds": 126.7
+  },
+  "vlm": {
+    "status": "done",
+    "config": "bf8c96b9c255cf71",
+    "input": "91124f959997a3a5",
+    "seconds": 603.5
+  },
+  "llm": {
+    "status": "done",
+    "config": "48f565653ab0428a",
+    "input": "a617cd0a623f1f0b32ad0338bcb5e0d5",
+    "seconds": 201.9
+  }
+}

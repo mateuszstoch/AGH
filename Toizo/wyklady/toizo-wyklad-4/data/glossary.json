@@ -1,0 +1,46 @@
+{
+  "terms": [
+    {
+      "term": "Własność języka",
+      "definition": "Zbiór języków, które spełniają określone cechy. Na przykład, język, który zawiera słowo 'hello'."
+    },
+    {
+      "term": "Twierdzenie Rice'a",
+      "definition": "Twierdzenie stwierdzające, że dowolna nietrywialna własność języka akceptowanego przez maszynę Turinga jest nierozstrzygalna."
+    },
+    {
+      "term": "Definicja redukcji języków",
+      "definition": "Definicja redukcji języka A do języka B jako istnienie obliczalnej funkcji f, takiej że dla każdego x ∈ Σ*, x ∈ A wtedy i tylko wtedy, gdy f(x) ∈ B."
+    },
+    {
+      "term": "Redukcja many-one",
+      "definition": "Typ redukcji języków, gdzie funkcja redukcji jest obliczalna i zachowuje relację 'jest w' między językami."
+    },
+    {
+      "term": "Klasa RE",
+      "definition": "Klasa języków, które są rozstrzygalne przez maszynę Turinga."
+    },
+    {
+      "term": "Klasa coRE",
+      "definition": "Klasa języków, których dopełnienia należą do klasy RE."
+    },
+    {
+      "term": "Język pusty",
+      "definition": "Język, który nie zawiera żadnych słów."
+    },
+    {
+      "term": "Język z całą alfabetem",
+      "definition": "Język, który zawiera wszystkie możliwe słowa z danego alfabetu."
+    },
+    {
+      "term": "Trudniejszy język",
+      "definition": "Język A jest trudniejszy od języka B jeśli A redukuje się do B, ale nieprawda, że B redukuje się do A."
+    },
+    {
+      "term": "Redukcja języków",
+      "definition": "Narzędzie służące do porównywania trudności rozwiązywania problemów przez maszyny Turinga."
+    }
+  ],
+  "model": "qwen2.5:7b-instruct",
+  "ts": 1793714458.1094487
+}
